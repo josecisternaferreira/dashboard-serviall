@@ -1,19 +1,19 @@
 {
-  "timestamp": "30/11/2026 10:01",
+  "timestamp": "30/11/2026 10:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "6",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "91.5 %",
+      "valor": "91.6 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -134,6 +134,10 @@
     {
       "label": "28-11",
       "valor": 5.0
+    },
+    {
+      "label": "30-11",
+      "valor": 6.0
     }
   ],
   "cumplimiento": [
@@ -225,7 +229,7 @@
     },
     {
       "label": "NOV",
-      "valor": 3136.0
+      "valor": 3142.0
     }
   ],
   "promedio_ruta": [
@@ -325,7 +329,7 @@
     },
     {
       "label": "NOV",
-      "valor": 1289.0
+      "valor": 1290.0
     }
   ],
   "fillrate_mensual": [
@@ -397,17 +401,17 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1343",
+      "total": "1349",
       "porcentaje": "13.4 %"
     }
   ],
   "semana_actual": [
     {
-      "region": "",
-      "usuario": "",
-      "tareas": "",
-      "unidades": "",
-      "ordenes": ""
+      "region": "BODEGA SANTIAGO",
+      "usuario": "DGANDO",
+      "tareas": "6",
+      "unidades": "47",
+      "ordenes": "4"
     }
   ],
   "ocupacion": [
@@ -488,9 +492,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "473",
-      "disponibles": "220",
-      "porcentaje": "68.3 %"
+      "ocupadas": "465",
+      "disponibles": "228",
+      "porcentaje": "67.1 %"
     }
   ]
 }

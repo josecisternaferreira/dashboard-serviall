@@ -1,19 +1,19 @@
 {
-  "timestamp": "30/11/2026 16:01",
+  "timestamp": "30/11/2026 17:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "20",
+      "valor": "23",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "112",
+      "valor": "119",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "91.6 %",
+      "valor": "91.7 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "25",
+      "valor": "36",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "41",
+      "valor": "45",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "162",
+      "valor": "174",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -137,7 +137,7 @@
     },
     {
       "label": "30-11",
-      "valor": 112.0
+      "valor": 119.0
     }
   ],
   "cumplimiento": [
@@ -183,7 +183,7 @@
     },
     {
       "label": "NOV",
-      "valor": 90.4
+      "valor": 90.5
     }
   ],
   "picking_mensual": [
@@ -229,7 +229,7 @@
     },
     {
       "label": "NOV",
-      "valor": 3254.0
+      "valor": 3261.0
     }
   ],
   "promedio_ruta": [
@@ -329,7 +329,7 @@
     },
     {
       "label": "NOV",
-      "valor": 1313.0
+      "valor": 1323.0
     }
   ],
   "fillrate_mensual": [
@@ -401,24 +401,24 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1397",
+      "total": "1404",
       "porcentaje": "13.8 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
+      "usuario": "DGANDO",
+      "tareas": "61",
+      "unidades": "25137",
+      "ordenes": "40"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
       "tareas": "58",
       "unidades": "5694",
       "ordenes": "46"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "DGANDO",
-      "tareas": "54",
-      "unidades": "23016",
-      "ordenes": "35"
     }
   ],
   "ocupacion": [
@@ -454,9 +454,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "872",
-      "disponibles": "202",
-      "porcentaje": "81.2 %"
+      "ocupadas": "870",
+      "disponibles": "204",
+      "porcentaje": "81.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -499,9 +499,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "468",
-      "disponibles": "225",
-      "porcentaje": "67.5 %"
+      "ocupadas": "469",
+      "disponibles": "224",
+      "porcentaje": "67.7 %"
     }
   ]
 }

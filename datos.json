@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 12:01",
+  "timestamp": "30/11/2026 12:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "51",
+      "valor": "65",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "14",
+      "valor": "16",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "76",
+      "valor": "94",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -137,7 +137,7 @@
     },
     {
       "label": "30-11",
-      "valor": 51.0
+      "valor": 65.0
     }
   ],
   "cumplimiento": [
@@ -229,7 +229,7 @@
     },
     {
       "label": "NOV",
-      "valor": 3187.0
+      "valor": 3201.0
     }
   ],
   "promedio_ruta": [
@@ -239,7 +239,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 423.0
+      "valor": 424.0
     },
     {
       "label": "AGUNSA",
@@ -329,7 +329,7 @@
     },
     {
       "label": "NOV",
-      "valor": 1291.0
+      "valor": 1292.0
     }
   ],
   "fillrate_mensual": [
@@ -375,13 +375,13 @@
     },
     {
       "label": "NOV",
-      "valor": 99.9
+      "valor": 100.0
     }
   ],
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1840",
+      "total": "1845",
       "porcentaje": "18.2 %"
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1369",
+      "total": "1378",
       "porcentaje": "13.6 %"
     }
   ],
@@ -409,16 +409,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "26",
-      "unidades": "1866",
-      "ordenes": "13"
+      "tareas": "35",
+      "unidades": "2097",
+      "ordenes": "21"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "25",
-      "unidades": "4401",
-      "ordenes": "16"
+      "tareas": "30",
+      "unidades": "4838",
+      "ordenes": "21"
     }
   ],
   "ocupacion": [
@@ -499,9 +499,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "466",
-      "disponibles": "227",
-      "porcentaje": "67.2 %"
+      "ocupadas": "467",
+      "disponibles": "226",
+      "porcentaje": "67.4 %"
     }
   ]
 }

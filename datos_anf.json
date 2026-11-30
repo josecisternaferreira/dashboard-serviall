@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 12:45",
+  "timestamp": "30/11/2026 13:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "68",
+      "valor": "89",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "102",
+      "valor": "132",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -129,7 +129,7 @@
     },
     {
       "label": "30-11",
-      "valor": 68.0
+      "valor": 89.0
     }
   ],
   "cumplimiento": [
@@ -221,13 +221,13 @@
     },
     {
       "label": "NOV",
-      "valor": 2205.0
+      "valor": 2226.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1052.0
+      "valor": 1053.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -235,7 +235,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 259.0
+      "valor": 260.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -361,12 +361,12 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "2019",
-      "porcentaje": "29.1 %"
+      "total": "2029",
+      "porcentaje": "29.2 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1744",
+      "total": "1748",
       "porcentaje": "25.2 %"
     },
     {
@@ -389,30 +389,30 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "18",
-      "unidades": "613",
+      "tareas": "28",
+      "unidades": "711",
       "ordenes": "10"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "16",
-      "unidades": "546",
+      "tareas": "20",
+      "unidades": "620",
       "ordenes": "1"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "MGARCIA",
-      "tareas": "13",
-      "unidades": "4875",
+      "usuario": "JRODO",
+      "tareas": "15",
+      "unidades": "737",
       "ordenes": "3"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JRODO",
-      "tareas": "10",
-      "unidades": "256",
-      "ordenes": "2"
+      "usuario": "MGARCIA",
+      "tareas": "15",
+      "unidades": "4972",
+      "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -489,9 +489,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "204",
-      "disponibles": "205",
-      "porcentaje": "49.9 %"
+      "ocupadas": "205",
+      "disponibles": "204",
+      "porcentaje": "50.1 %"
     }
   ]
 }

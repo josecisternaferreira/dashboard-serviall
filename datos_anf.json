@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 15:16",
+  "timestamp": "30/11/2026 15:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "120",
+      "valor": "136",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "97.7 %",
+      "valor": "97.8 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "166",
+      "valor": "186",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -129,7 +129,7 @@
     },
     {
       "label": "30-11",
-      "valor": 120.0
+      "valor": 136.0
     }
   ],
   "cumplimiento": [
@@ -221,13 +221,13 @@
     },
     {
       "label": "NOV",
-      "valor": 2257.0
+      "valor": 2273.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1056.0
+      "valor": 1057.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -309,7 +309,7 @@
     },
     {
       "label": "NOV",
-      "valor": 222.0
+      "valor": 223.0
     }
   ],
   "fillrate_mensual": [
@@ -362,12 +362,12 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "2045",
-      "porcentaje": "29.3 %"
+      "porcentaje": "29.2 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1750",
-      "porcentaje": "25.1 %"
+      "total": "1761",
+      "porcentaje": "25.2 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -377,7 +377,7 @@
     {
       "operador": "SEBASTIAN OCARANZA",
       "total": "716",
-      "porcentaje": "10.3 %"
+      "porcentaje": "10.2 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -396,9 +396,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "22",
-      "unidades": "857",
-      "ordenes": "1"
+      "tareas": "33",
+      "unidades": "1162",
+      "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "MGARCIA",
+      "tareas": "19",
+      "unidades": "6857",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -409,17 +416,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "MGARCIA",
-      "tareas": "17",
-      "unidades": "6572",
-      "ordenes": "5"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "9",
-      "unidades": "460",
-      "ordenes": "5"
+      "tareas": "12",
+      "unidades": "520",
+      "ordenes": "7"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

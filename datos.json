@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 10:31",
+  "timestamp": "30/11/2026 11:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "6",
+      "valor": "33",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "2",
+      "valor": "14",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "10",
+      "valor": "46",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -137,7 +137,7 @@
     },
     {
       "label": "30-11",
-      "valor": 6.0
+      "valor": 33.0
     }
   ],
   "cumplimiento": [
@@ -229,7 +229,7 @@
     },
     {
       "label": "NOV",
-      "valor": 3142.0
+      "valor": 3169.0
     }
   ],
   "promedio_ruta": [
@@ -239,7 +239,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 421.0
+      "valor": 423.0
     },
     {
       "label": "AGUNSA",
@@ -380,13 +380,13 @@
   ],
   "top5_operadores": [
     {
-      "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1821",
+      "operador": "FREYNER ESTUPIÑAN",
+      "total": "1828",
       "porcentaje": "18.1 %"
     },
     {
-      "operador": "FREYNER ESTUPIÑAN",
-      "total": "1815",
+      "operador": "JUAN DANIEL MELGAR SEGOVIA",
+      "total": "1821",
       "porcentaje": "18.1 %"
     },
     {
@@ -397,21 +397,28 @@
     {
       "operador": "LEONARDO SAEZ",
       "total": "1565",
-      "porcentaje": "15.6 %"
+      "porcentaje": "15.5 %"
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1349",
-      "porcentaje": "13.4 %"
+      "total": "1363",
+      "porcentaje": "13.5 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "6",
-      "unidades": "47",
-      "ordenes": "4"
+      "tareas": "20",
+      "unidades": "1717",
+      "ordenes": "12"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
+      "usuario": "FESTUPIÑAN",
+      "tareas": "13",
+      "unidades": "4073",
+      "ordenes": "13"
     }
   ],
   "ocupacion": [
@@ -456,9 +463,9 @@
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "41",
-      "ocupadas": "34",
-      "disponibles": "7",
-      "porcentaje": "82.9 %"
+      "ocupadas": "33",
+      "disponibles": "8",
+      "porcentaje": "80.5 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -492,9 +499,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "465",
-      "disponibles": "228",
-      "porcentaje": "67.1 %"
+      "ocupadas": "466",
+      "disponibles": "227",
+      "porcentaje": "67.2 %"
     }
   ]
 }

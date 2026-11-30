@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 09:15",
+  "timestamp": "30/11/2026 09:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "3",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "9",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -126,6 +126,10 @@
     {
       "label": "27-11",
       "valor": 35.0
+    },
+    {
+      "label": "30-11",
+      "valor": 3.0
     }
   ],
   "cumplimiento": [
@@ -217,7 +221,7 @@
     },
     {
       "label": "NOV",
-      "valor": 2137.0
+      "valor": 2140.0
     }
   ],
   "promedio_ruta": [
@@ -243,7 +247,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 90.0
+      "valor": 91.0
     },
     {
       "label": "SQM_MRP",
@@ -305,7 +309,7 @@
     },
     {
       "label": "NOV",
-      "valor": 215.0
+      "valor": 218.0
     }
   ],
   "fillrate_mensual": [
@@ -372,7 +376,7 @@
     },
     {
       "operador": "SEBASTIAN OCARANZA",
-      "total": "711",
+      "total": "714",
       "porcentaje": "10.4 %"
     },
     {
@@ -383,11 +387,11 @@
   ],
   "semana_actual": [
     {
-      "region": "",
-      "usuario": "",
-      "tareas": "",
-      "unidades": "",
-      "ordenes": ""
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "SOCARANZA",
+      "tareas": "3",
+      "unidades": "108",
+      "ordenes": "3"
     }
   ],
   "ocupacion": [

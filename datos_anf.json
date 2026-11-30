@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/11/2026 17:16",
+  "timestamp": "30/11/2026 17:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "162",
+      "valor": "174",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "214",
+      "valor": "238",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -129,7 +129,7 @@
     },
     {
       "label": "30-11",
-      "valor": 162.0
+      "valor": 174.0
     }
   ],
   "cumplimiento": [
@@ -221,7 +221,7 @@
     },
     {
       "label": "NOV",
-      "valor": 2299.0
+      "valor": 2311.0
     }
   ],
   "promedio_ruta": [
@@ -239,7 +239,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 213.0
+      "valor": 214.0
     },
     {
       "label": "ESTAFETA",
@@ -367,12 +367,12 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1769",
-      "porcentaje": "25.2 %"
+      "porcentaje": "25.1 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "734",
-      "porcentaje": "10.5 %"
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -381,8 +381,8 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "578",
-      "porcentaje": "8.2 %"
+      "total": "581",
+      "porcentaje": "8.3 %"
     }
   ],
   "semana_actual": [
@@ -403,15 +403,15 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
-      "tareas": "25",
-      "unidades": "1510",
+      "tareas": "29",
+      "unidades": "1565",
       "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
-      "tareas": "23",
-      "unidades": "7827",
+      "tareas": "28",
+      "unidades": "8511",
       "ordenes": "6"
     },
     {
@@ -434,6 +434,13 @@
       "tareas": "5",
       "unidades": "110",
       "ordenes": "4"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "YRINCON",
+      "tareas": "3",
+      "unidades": "5",
+      "ordenes": "1"
     }
   ],
   "ocupacion": [

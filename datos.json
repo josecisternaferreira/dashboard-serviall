@@ -1,14 +1,14 @@
 {
-  "timestamp": "30/11/2026 15:01",
+  "timestamp": "30/11/2026 16:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "15",
+      "valor": "20",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "110",
+      "valor": "112",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "23",
+      "valor": "25",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "34",
+      "valor": "41",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "160",
+      "valor": "162",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -137,7 +137,7 @@
     },
     {
       "label": "30-11",
-      "valor": 110.0
+      "valor": 112.0
     }
   ],
   "cumplimiento": [
@@ -229,7 +229,7 @@
     },
     {
       "label": "NOV",
-      "valor": 3246.0
+      "valor": 3254.0
     }
   ],
   "promedio_ruta": [
@@ -267,7 +267,7 @@
     },
     {
       "label": "REPOSICION",
-      "valor": 30.0
+      "valor": 32.0
     },
     {
       "label": "LOBOZA-FINNING",
@@ -329,7 +329,7 @@
     },
     {
       "label": "NOV",
-      "valor": 1304.0
+      "valor": 1313.0
     }
   ],
   "fillrate_mensual": [
@@ -381,7 +381,7 @@
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1872",
+      "total": "1873",
       "porcentaje": "18.4 %"
     },
     {
@@ -392,7 +392,7 @@
     {
       "operador": "MATIAS TORRES",
       "total": "1681",
-      "porcentaje": "16.6 %"
+      "porcentaje": "16.5 %"
     },
     {
       "operador": "LEONARDO SAEZ",
@@ -401,24 +401,24 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1396",
-      "porcentaje": "13.7 %"
+      "total": "1397",
+      "porcentaje": "13.8 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "57",
-      "unidades": "5688",
-      "ordenes": "45"
+      "tareas": "58",
+      "unidades": "5694",
+      "ordenes": "46"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "53",
-      "unidades": "22964",
-      "ordenes": "34"
+      "tareas": "54",
+      "unidades": "23016",
+      "ordenes": "35"
     }
   ],
   "ocupacion": [
@@ -499,9 +499,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "466",
-      "disponibles": "227",
-      "porcentaje": "67.2 %"
+      "ocupadas": "468",
+      "disponibles": "225",
+      "porcentaje": "67.5 %"
     }
   ]
 }

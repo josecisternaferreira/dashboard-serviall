@@ -1,5 +1,5 @@
 {
-  "timestamp": "01/12/2026 16:46",
+  "timestamp": "01/12/2026 17:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "37",
+      "valor": "43",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,14 +38,14 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "56",
+      "valor": "65",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
   "tareas_por_dia": [
     {
       "label": "01-12",
-      "valor": 37.0
+      "valor": 43.0
     }
   ],
   "cumplimiento": [
@@ -145,7 +145,7 @@
     },
     {
       "label": "DIC",
-      "valor": 37.0
+      "valor": 43.0
     }
   ],
   "promedio_ruta": [
@@ -237,7 +237,7 @@
     },
     {
       "label": "DIC",
-      "valor": 6.0
+      "valor": 8.0
     }
   ],
   "fillrate_mensual": [
@@ -298,18 +298,18 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1784",
-      "porcentaje": "25.2 %"
+      "total": "1787",
+      "porcentaje": "25.3 %"
+    },
+    {
+      "operador": "SEBASTIAN OCARANZA",
+      "total": "734",
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "734",
       "porcentaje": "10.4 %"
-    },
-    {
-      "operador": "SEBASTIAN OCARANZA",
-      "total": "731",
-      "porcentaje": "10.3 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -321,8 +321,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "56",
-      "unidades": "6403",
+      "tareas": "59",
+      "unidades": "8623",
       "ordenes": "3"
     },
     {
@@ -349,9 +349,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "SOCARANZA",
-      "tareas": "20",
-      "unidades": "1231",
-      "ordenes": "10"
+      "tareas": "23",
+      "unidades": "1249",
+      "ordenes": "12"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -435,9 +435,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "208",
-      "disponibles": "201",
-      "porcentaje": "50.9 %"
+      "ocupadas": "209",
+      "disponibles": "200",
+      "porcentaje": "51.1 %"
     }
   ]
 }

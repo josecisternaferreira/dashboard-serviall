@@ -1,5 +1,5 @@
 {
-  "timestamp": "01/12/2026 15:46",
+  "timestamp": "01/12/2026 16:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "27",
+      "valor": "33",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,14 +38,14 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "38",
+      "valor": "50",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
   "tareas_por_dia": [
     {
       "label": "01-12",
-      "valor": 27.0
+      "valor": 33.0
     }
   ],
   "cumplimiento": [
@@ -145,13 +145,13 @@
     },
     {
       "label": "DIC",
-      "valor": 27.0
+      "valor": 33.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 971.0
+      "valor": 972.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -294,12 +294,12 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "2052",
-      "porcentaje": "29.1 %"
+      "porcentaje": "29.0 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1774",
-      "porcentaje": "25.1 %"
+      "total": "1780",
+      "porcentaje": "25.2 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -309,7 +309,7 @@
     {
       "operador": "SEBASTIAN OCARANZA",
       "total": "731",
-      "porcentaje": "10.4 %"
+      "porcentaje": "10.3 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -320,17 +320,17 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "52",
+      "unidades": "5564",
+      "ordenes": "3"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
       "tareas": "51",
       "unidades": "2526",
       "ordenes": "15"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "46",
-      "unidades": "2874",
-      "ordenes": "3"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

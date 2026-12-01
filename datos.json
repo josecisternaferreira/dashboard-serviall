@@ -1,5 +1,5 @@
 {
-  "timestamp": "01/12/2026 09:01",
+  "timestamp": "01/12/2026 09:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,18 +8,18 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO",
-      "subtitulo": ""
+      "valor": "100.0 %",
+      "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
       "titulo": "FILL_RATE_MES_ACTUAL",
-      "valor": "FILLRATE MES ACTUAL - BODEGA SANTIAGO",
-      "subtitulo": ""
+      "valor": "100.0 %",
+      "subtitulo": "FILLRATE MES ACTUAL - BODEGA SANTIAGO"
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
@@ -28,21 +28,26 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "3",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
-  "tareas_por_dia": [],
+  "tareas_por_dia": [
+    {
+      "label": "01-12",
+      "valor": 1.0
+    }
+  ],
   "cumplimiento": [
     {
       "label": "ENE",
@@ -87,6 +92,10 @@
     {
       "label": "NOV",
       "valor": 90.5
+    },
+    {
+      "label": "DIC",
+      "valor": 100.0
     }
   ],
   "picking_mensual": [
@@ -133,6 +142,10 @@
     {
       "label": "NOV",
       "valor": 3261.0
+    },
+    {
+      "label": "DIC",
+      "valor": 1.0
     }
   ],
   "promedio_ruta": [
@@ -154,7 +167,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 110.0
+      "valor": 101.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -233,6 +246,10 @@
     {
       "label": "NOV",
       "valor": 1328.0
+    },
+    {
+      "label": "DIC",
+      "valor": 1.0
     }
   ],
   "fillrate_mensual": [
@@ -279,6 +296,10 @@
     {
       "label": "NOV",
       "valor": 100.0
+    },
+    {
+      "label": "DIC",
+      "valor": 100.0
     }
   ],
   "top5_operadores": [
@@ -304,7 +325,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1404",
+      "total": "1405",
       "porcentaje": "13.8 %"
     }
   ],
@@ -312,9 +333,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "61",
-      "unidades": "25137",
-      "ordenes": "40"
+      "tareas": "62",
+      "unidades": "25138",
+      "ordenes": "41"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -393,9 +414,9 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "157",
-      "disponibles": "83",
-      "porcentaje": "65.4 %"
+      "ocupadas": "158",
+      "disponibles": "82",
+      "porcentaje": "65.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",

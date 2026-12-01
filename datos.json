@@ -1,24 +1,24 @@
 {
-  "timestamp": "01/12/2026 13:31",
+  "timestamp": "01/12/2026 14:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "5",
+      "valor": "6",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "130",
+      "valor": "134",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "77.8 %",
+      "valor": "81.3 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
       "titulo": "FILL_RATE_MES_ACTUAL",
-      "valor": "100.0 %",
+      "valor": "99.8 %",
       "subtitulo": "FILLRATE MES ACTUAL - BODEGA SANTIAGO"
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "18",
+      "valor": "21",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
@@ -45,7 +45,7 @@
   "tareas_por_dia": [
     {
       "label": "01-12",
-      "valor": 130.0
+      "valor": 134.0
     }
   ],
   "cumplimiento": [
@@ -95,7 +95,7 @@
     },
     {
       "label": "DIC",
-      "valor": 75.9
+      "valor": 79.7
     }
   ],
   "picking_mensual": [
@@ -145,7 +145,7 @@
     },
     {
       "label": "DIC",
-      "valor": 130.0
+      "valor": 134.0
     }
   ],
   "promedio_ruta": [
@@ -249,7 +249,7 @@
     },
     {
       "label": "DIC",
-      "valor": 54.0
+      "valor": 64.0
     }
   ],
   "fillrate_mensual": [
@@ -299,13 +299,13 @@
     },
     {
       "label": "DIC",
-      "valor": 100.0
+      "valor": 99.8
     }
   ],
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1944",
+      "total": "1946",
       "porcentaje": "18.9 %"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1463",
+      "total": "1465",
       "porcentaje": "14.2 %"
     }
   ],
@@ -333,16 +333,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "129",
-      "unidades": "9617",
-      "ordenes": "81"
+      "tareas": "131",
+      "unidades": "9629",
+      "ordenes": "83"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "120",
-      "unidades": "25929",
-      "ordenes": "59"
+      "tareas": "122",
+      "unidades": "25932",
+      "ordenes": "60"
     }
   ],
   "ocupacion": [
@@ -423,9 +423,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "463",
-      "disponibles": "230",
-      "porcentaje": "66.8 %"
+      "ocupadas": "458",
+      "disponibles": "235",
+      "porcentaje": "66.1 %"
     }
   ]
 }

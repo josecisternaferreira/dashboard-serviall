@@ -1,5 +1,5 @@
 {
-  "timestamp": "01/12/2026 17:16",
+  "timestamp": "01/12/2026 17:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "43",
+      "valor": "50",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,14 +38,14 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "65",
+      "valor": "74",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
   "tareas_por_dia": [
     {
       "label": "01-12",
-      "valor": 43.0
+      "valor": 50.0
     }
   ],
   "cumplimiento": [
@@ -145,17 +145,17 @@
     },
     {
       "label": "DIC",
-      "valor": 43.0
+      "valor": 50.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 972.0
+      "valor": 973.0
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 263.0
+      "valor": 264.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -298,12 +298,12 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1787",
+      "total": "1793",
       "porcentaje": "25.3 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
-      "total": "734",
+      "total": "736",
       "porcentaje": "10.4 %"
     },
     {
@@ -321,8 +321,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "59",
-      "unidades": "8623",
+      "tareas": "65",
+      "unidades": "9297",
       "ordenes": "3"
     },
     {
@@ -349,9 +349,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "SOCARANZA",
-      "tareas": "23",
-      "unidades": "1249",
-      "ordenes": "12"
+      "tareas": "25",
+      "unidades": "1259",
+      "ordenes": "13"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -435,9 +435,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "209",
-      "disponibles": "200",
-      "porcentaje": "51.1 %"
+      "ocupadas": "212",
+      "disponibles": "197",
+      "porcentaje": "51.8 %"
     }
   ]
 }

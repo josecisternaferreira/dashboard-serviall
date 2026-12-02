@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 09:46",
+  "timestamp": "02/12/2026 10:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "4",
+      "valor": "10",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "8",
+      "valor": "20",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 4.0
+      "valor": 10.0
     }
   ],
   "cumplimiento": [
@@ -149,7 +149,7 @@
     },
     {
       "label": "DIC",
-      "valor": 55.0
+      "valor": 61.0
     }
   ],
   "promedio_ruta": [
@@ -175,7 +175,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 91.0
+      "valor": 83.0
     },
     {
       "label": "SQM_MRP",
@@ -241,7 +241,7 @@
     },
     {
       "label": "DIC",
-      "valor": 12.0
+      "valor": 14.0
     }
   ],
   "fillrate_mensual": [
@@ -307,17 +307,17 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "707",
+      "total": "709",
       "porcentaje": "10.3 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
-      "total": "685",
+      "total": "686",
       "porcentaje": "10.0 %"
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "575",
+      "total": "578",
       "porcentaje": "8.4 %"
     }
   ],
@@ -345,17 +345,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "SOCARANZA",
+      "tareas": "29",
+      "unidades": "1287",
+      "ordenes": "17"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
       "tareas": "28",
       "unidades": "8511",
       "ordenes": "6"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "SOCARANZA",
-      "tareas": "28",
-      "unidades": "1267",
-      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -367,16 +367,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "7",
-      "unidades": "355",
-      "ordenes": "3"
+      "tareas": "9",
+      "unidades": "755",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "3",
-      "unidades": "5",
-      "ordenes": "1"
+      "tareas": "6",
+      "unidades": "12",
+      "ordenes": "4"
     }
   ],
   "ocupacion": [

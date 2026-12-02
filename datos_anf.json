@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 17:16",
+  "timestamp": "02/12/2026 18:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "90",
+      "valor": "91",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "9",
+      "valor": "13",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "112",
+      "valor": "114",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 90.0
+      "valor": 91.0
     }
   ],
   "cumplimiento": [
@@ -149,7 +149,7 @@
     },
     {
       "label": "DIC",
-      "valor": 141.0
+      "valor": 142.0
     }
   ],
   "promedio_ruta": [
@@ -241,7 +241,7 @@
     },
     {
       "label": "DIC",
-      "valor": 22.0
+      "valor": 24.0
     }
   ],
   "fillrate_mensual": [
@@ -312,7 +312,7 @@
     },
     {
       "operador": "SEBASTIAN OCARANZA",
-      "total": "693",
+      "total": "694",
       "porcentaje": "10.0 %"
     },
     {
@@ -338,17 +338,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "SOCARANZA",
+      "tareas": "37",
+      "unidades": "1361",
+      "ordenes": "23"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
       "tareas": "37",
       "unidades": "2489",
       "ordenes": "15"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "SOCARANZA",
-      "tareas": "36",
-      "unidades": "1352",
-      "ordenes": "22"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -410,8 +410,8 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1092",
-      "disponibles": "247",
+      "ocupadas": "1093",
+      "disponibles": "246",
       "porcentaje": "81.6 %"
     },
     {
@@ -446,9 +446,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "220",
-      "disponibles": "189",
-      "porcentaje": "53.8 %"
+      "ocupadas": "217",
+      "disponibles": "192",
+      "porcentaje": "53.1 %"
     }
   ]
 }

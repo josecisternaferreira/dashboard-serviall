@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 15:16",
+  "timestamp": "02/12/2026 15:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "83",
+      "valor": "90",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "102",
+      "valor": "112",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 83.0
+      "valor": 90.0
     }
   ],
   "cumplimiento": [
@@ -149,7 +149,7 @@
     },
     {
       "label": "DIC",
-      "valor": 134.0
+      "valor": 141.0
     }
   ],
   "promedio_ruta": [
@@ -163,7 +163,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 241.0
+      "valor": 242.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -352,6 +352,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "JBARRERA",
+      "tareas": "29",
+      "unidades": "2918",
+      "ordenes": "7"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
       "tareas": "29",
       "unidades": "1565",
@@ -362,13 +369,6 @@
       "usuario": "MGARCIA",
       "tareas": "28",
       "unidades": "8511",
-      "ordenes": "6"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JBARRERA",
-      "tareas": "23",
-      "unidades": "1658",
       "ordenes": "6"
     },
     {
@@ -446,9 +446,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "217",
-      "disponibles": "192",
-      "porcentaje": "53.1 %"
+      "ocupadas": "219",
+      "disponibles": "190",
+      "porcentaje": "53.5 %"
     }
   ]
 }

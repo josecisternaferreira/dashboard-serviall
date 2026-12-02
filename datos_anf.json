@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 09:16",
+  "timestamp": "02/12/2026 09:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "4",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -46,6 +46,10 @@
     {
       "label": "01-12",
       "valor": 51.0
+    },
+    {
+      "label": "02-12",
+      "valor": 4.0
     }
   ],
   "cumplimiento": [
@@ -145,7 +149,7 @@
     },
     {
       "label": "DIC",
-      "valor": 51.0
+      "valor": 55.0
     }
   ],
   "promedio_ruta": [
@@ -167,7 +171,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 104.0
+      "valor": 95.0
     },
     {
       "label": "SITRANS",
@@ -237,7 +241,7 @@
     },
     {
       "label": "DIC",
-      "valor": 9.0
+      "valor": 12.0
     }
   ],
   "fillrate_mensual": [
@@ -303,12 +307,12 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "706",
+      "total": "707",
       "porcentaje": "10.3 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
-      "total": "682",
+      "total": "685",
       "porcentaje": "10.0 %"
     },
     {
@@ -349,9 +353,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "SOCARANZA",
-      "tareas": "25",
-      "unidades": "1259",
-      "ordenes": "13"
+      "tareas": "28",
+      "unidades": "1267",
+      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -363,9 +367,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "6",
-      "unidades": "175",
-      "ordenes": "2"
+      "tareas": "7",
+      "unidades": "355",
+      "ordenes": "3"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

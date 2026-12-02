@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 11:01",
+  "timestamp": "02/12/2026 11:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "34",
+      "valor": "52",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "1",
+      "valor": "2",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "3",
+      "valor": "4",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "44",
+      "valor": "74",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 34.0
+      "valor": 52.0
     }
   ],
   "cumplimiento": [
@@ -149,13 +149,13 @@
     },
     {
       "label": "DIC",
-      "valor": 207.0
+      "valor": 225.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1544.0
+      "valor": 1546.0
     },
     {
       "label": "SITRANS",
@@ -309,8 +309,8 @@
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1990",
-      "porcentaje": "20.1 %"
+      "total": "1999",
+      "porcentaje": "20.2 %"
     },
     {
       "operador": "MATIAS TORRES",
@@ -324,8 +324,8 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1491",
-      "porcentaje": "15.1 %"
+      "total": "1500",
+      "porcentaje": "15.2 %"
     },
     {
       "operador": "LEONARDO SAEZ",
@@ -337,16 +337,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "175",
-      "unidades": "29195",
-      "ordenes": "106"
+      "tareas": "184",
+      "unidades": "29535",
+      "ordenes": "107"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "148",
-      "unidades": "27931",
-      "ordenes": "76"
+      "tareas": "157",
+      "unidades": "28241",
+      "ordenes": "77"
     }
   ],
   "ocupacion": [

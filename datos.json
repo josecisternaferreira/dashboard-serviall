@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 11:31",
+  "timestamp": "02/12/2026 12:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "52",
+      "valor": "74",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "85.7 %",
+      "valor": "86.5 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "74",
+      "valor": "100",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 52.0
+      "valor": 74.0
     }
   ],
   "cumplimiento": [
@@ -99,7 +99,7 @@
     },
     {
       "label": "DIC",
-      "valor": 84.5
+      "valor": 85.4
     }
   ],
   "picking_mensual": [
@@ -149,13 +149,13 @@
     },
     {
       "label": "DIC",
-      "valor": 225.0
+      "valor": 247.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1546.0
+      "valor": 1548.0
     },
     {
       "label": "SITRANS",
@@ -253,7 +253,7 @@
     },
     {
       "label": "DIC",
-      "valor": 84.0
+      "valor": 89.0
     }
   ],
   "fillrate_mensual": [
@@ -309,44 +309,44 @@
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1999",
-      "porcentaje": "20.2 %"
+      "total": "2013",
+      "porcentaje": "20.3 %"
     },
     {
       "operador": "MATIAS TORRES",
       "total": "1681",
-      "porcentaje": "17.0 %"
+      "porcentaje": "16.9 %"
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
       "total": "1569",
-      "porcentaje": "15.9 %"
+      "porcentaje": "15.8 %"
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1500",
+      "total": "1508",
       "porcentaje": "15.2 %"
     },
     {
       "operador": "LEONARDO SAEZ",
       "total": "1342",
-      "porcentaje": "13.6 %"
+      "porcentaje": "13.5 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "184",
-      "unidades": "29535",
-      "ordenes": "107"
+      "tareas": "198",
+      "unidades": "30148",
+      "ordenes": "111"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "157",
-      "unidades": "28241",
-      "ordenes": "77"
+      "tareas": "165",
+      "unidades": "28411",
+      "ordenes": "78"
     }
   ],
   "ocupacion": [

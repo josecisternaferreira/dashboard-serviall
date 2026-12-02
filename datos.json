@@ -1,5 +1,5 @@
 {
-  "timestamp": "02/12/2026 09:00",
+  "timestamp": "02/12/2026 09:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "4",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -46,6 +46,10 @@
     {
       "label": "01-12",
       "valor": 170.0
+    },
+    {
+      "label": "02-12",
+      "valor": 4.0
     }
   ],
   "cumplimiento": [
@@ -145,7 +149,7 @@
     },
     {
       "label": "DIC",
-      "valor": 173.0
+      "valor": 177.0
     }
   ],
   "promedio_ruta": [
@@ -187,7 +191,7 @@
     },
     {
       "label": "LOBOZA-FINNING",
-      "valor": 16.0
+      "valor": 15.0
     },
     {
       "label": "SQM_MRP",
@@ -305,7 +309,7 @@
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "1967",
+      "total": "1969",
       "porcentaje": "20.0 %"
     },
     {
@@ -320,7 +324,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1480",
+      "total": "1482",
       "porcentaje": "15.0 %"
     },
     {
@@ -333,16 +337,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "FESTUPIÑAN",
-      "tareas": "152",
-      "unidades": "17656",
-      "ordenes": "94"
+      "tareas": "154",
+      "unidades": "17675",
+      "ordenes": "96"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "137",
-      "unidades": "26237",
-      "ordenes": "68"
+      "tareas": "139",
+      "unidades": "27307",
+      "ordenes": "70"
     }
   ],
   "ocupacion": [
@@ -423,9 +427,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "460",
-      "disponibles": "233",
-      "porcentaje": "66.4 %"
+      "ocupadas": "461",
+      "disponibles": "232",
+      "porcentaje": "66.5 %"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "timestamp": "02/12/2026 10:16",
+  "timestamp": "02/12/2026 11:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "ASN RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "10",
+      "valor": "21",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,12 +28,12 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "label": "02-12",
-      "valor": 10.0
+      "valor": 21.0
     }
   ],
   "cumplimiento": [
@@ -149,13 +149,13 @@
     },
     {
       "label": "DIC",
-      "valor": 61.0
+      "valor": 72.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 973.0
+      "valor": 974.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -179,7 +179,7 @@
     },
     {
       "label": "SQM_MRP",
-      "valor": 69.0
+      "valor": 70.0
     },
     {
       "label": "AGUNSA",
@@ -241,7 +241,7 @@
     },
     {
       "label": "DIC",
-      "valor": 14.0
+      "valor": 15.0
     }
   ],
   "fillrate_mensual": [
@@ -298,16 +298,16 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "1987",
-      "porcentaje": "29.0 %"
+      "porcentaje": "28.9 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1715",
-      "porcentaje": "25.0 %"
+      "porcentaje": "24.9 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "709",
+      "total": "710",
       "porcentaje": "10.3 %"
     },
     {
@@ -317,8 +317,8 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "578",
-      "porcentaje": "8.4 %"
+      "total": "588",
+      "porcentaje": "8.6 %"
     }
   ],
   "semana_actual": [
@@ -366,17 +366,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "9",
-      "unidades": "755",
-      "ordenes": "5"
+      "usuario": "YRINCON",
+      "tareas": "16",
+      "unidades": "909",
+      "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
-      "tareas": "6",
-      "unidades": "12",
-      "ordenes": "4"
+      "usuario": "OROJAS",
+      "tareas": "10",
+      "unidades": "955",
+      "ordenes": "6"
     }
   ],
   "ocupacion": [
@@ -439,9 +439,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "209",
-      "disponibles": "200",
-      "porcentaje": "51.1 %"
+      "ocupadas": "211",
+      "disponibles": "198",
+      "porcentaje": "51.6 %"
     }
   ]
 }

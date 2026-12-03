@@ -1,5 +1,5 @@
 {
-  "timestamp": "03/12/2026 12:45",
+  "timestamp": "03/12/2026 13:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "46",
+      "valor": "51",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "52",
+      "valor": "56",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -53,7 +53,7 @@
     },
     {
       "label": "03-12",
-      "valor": 46.0
+      "valor": 51.0
     }
   ],
   "cumplimiento": [
@@ -153,7 +153,7 @@
     },
     {
       "label": "DIC",
-      "valor": 188.0
+      "valor": 193.0
     }
   ],
   "promedio_ruta": [
@@ -301,12 +301,12 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1992",
+      "total": "1995",
       "porcentaje": "28.5 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1747",
+      "total": "1749",
       "porcentaje": "25.0 %"
     },
     {
@@ -329,16 +329,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "97",
-      "unidades": "15691",
-      "ordenes": "9"
+      "tareas": "99",
+      "unidades": "16124",
+      "ordenes": "11"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "56",
-      "unidades": "2924",
-      "ordenes": "17"
+      "tareas": "59",
+      "unidades": "3032",
+      "ordenes": "20"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -450,9 +450,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "219",
-      "disponibles": "190",
-      "porcentaje": "53.5 %"
+      "ocupadas": "214",
+      "disponibles": "195",
+      "porcentaje": "52.3 %"
     }
   ]
 }

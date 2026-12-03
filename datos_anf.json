@@ -1,5 +1,5 @@
 {
-  "timestamp": "03/12/2026 11:16",
+  "timestamp": "03/12/2026 11:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "39",
+      "valor": "43",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "35",
+      "valor": "46",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "52",
+      "valor": "50",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -53,7 +53,7 @@
     },
     {
       "label": "03-12",
-      "valor": 39.0
+      "valor": 43.0
     }
   ],
   "cumplimiento": [
@@ -153,7 +153,7 @@
     },
     {
       "label": "DIC",
-      "valor": 181.0
+      "valor": 185.0
     }
   ],
   "promedio_ruta": [
@@ -306,8 +306,8 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1741",
-      "porcentaje": "24.9 %"
+      "total": "1745",
+      "porcentaje": "25.0 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -329,9 +329,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "91",
-      "unidades": "15385",
-      "ordenes": "7"
+      "tareas": "95",
+      "unidades": "15685",
+      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -450,9 +450,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "220",
-      "disponibles": "189",
-      "porcentaje": "53.8 %"
+      "ocupadas": "219",
+      "disponibles": "190",
+      "porcentaje": "53.5 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "03/12/2026 15:31",
+  "timestamp": "03/12/2026 16:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "72",
+      "valor": "76",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "92.4 %",
+      "valor": "92.7 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "52",
+      "valor": "60",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "51",
+      "valor": "62",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "76",
+      "valor": "77",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -53,7 +53,7 @@
     },
     {
       "label": "03-12",
-      "valor": 72.0
+      "valor": 76.0
     }
   ],
   "cumplimiento": [
@@ -103,7 +103,7 @@
     },
     {
       "label": "DIC",
-      "valor": 91.9
+      "valor": 91.6
     }
   ],
   "picking_mensual": [
@@ -153,13 +153,13 @@
     },
     {
       "label": "DIC",
-      "valor": 440.0
+      "valor": 444.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1559.0
+      "valor": 1560.0
     },
     {
       "label": "SITRANS",
@@ -257,7 +257,7 @@
     },
     {
       "label": "DIC",
-      "valor": 172.0
+      "valor": 178.0
     }
   ],
   "fillrate_mensual": [
@@ -323,7 +323,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1617",
+      "total": "1621",
       "porcentaje": "16.0 %"
     },
     {
@@ -341,9 +341,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "274",
-      "unidades": "34054",
-      "ordenes": "101"
+      "tareas": "278",
+      "unidades": "34146",
+      "ordenes": "102"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -429,18 +429,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "158",
-      "disponibles": "82",
-      "porcentaje": "65.8 %"
+      "ocupadas": "160",
+      "disponibles": "80",
+      "porcentaje": "66.7 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "428",
-      "disponibles": "265",
-      "porcentaje": "61.8 %"
+      "ocupadas": "431",
+      "disponibles": "262",
+      "porcentaje": "62.2 %"
     }
   ]
 }

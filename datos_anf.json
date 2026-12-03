@@ -1,5 +1,5 @@
 {
-  "timestamp": "03/12/2026 13:16",
+  "timestamp": "03/12/2026 13:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "51",
+      "valor": "61",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "56",
+      "valor": "70",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -53,7 +53,7 @@
     },
     {
       "label": "03-12",
-      "valor": 51.0
+      "valor": 61.0
     }
   ],
   "cumplimiento": [
@@ -153,7 +153,7 @@
     },
     {
       "label": "DIC",
-      "valor": 193.0
+      "valor": 203.0
     }
   ],
   "promedio_ruta": [
@@ -306,13 +306,13 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1749",
+      "total": "1750",
       "porcentaje": "25.0 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "710",
-      "porcentaje": "10.2 %"
+      "porcentaje": "10.1 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -321,17 +321,24 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "623",
-      "porcentaje": "8.9 %"
+      "total": "632",
+      "porcentaje": "9.0 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "99",
-      "unidades": "16124",
+      "tareas": "100",
+      "unidades": "16514",
       "ordenes": "11"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "YRINCON",
+      "tareas": "60",
+      "unidades": "3803",
+      "ordenes": "24"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -339,13 +346,6 @@
       "tareas": "59",
       "unidades": "3032",
       "ordenes": "20"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
-      "tareas": "51",
-      "unidades": "3214",
-      "ordenes": "22"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -450,9 +450,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "214",
-      "disponibles": "195",
-      "porcentaje": "52.3 %"
+      "ocupadas": "213",
+      "disponibles": "196",
+      "porcentaje": "52.1 %"
     }
   ]
 }

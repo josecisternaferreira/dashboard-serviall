@@ -1,5 +1,5 @@
 {
-  "timestamp": "03/12/2026 10:01",
+  "timestamp": "03/12/2026 10:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "12",
+      "valor": "13",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "11",
+      "valor": "21",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "3",
+      "valor": "7",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "16",
+      "valor": "18",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -53,7 +53,7 @@
     },
     {
       "label": "03-12",
-      "valor": 12.0
+      "valor": 13.0
     }
   ],
   "cumplimiento": [
@@ -153,7 +153,7 @@
     },
     {
       "label": "DIC",
-      "valor": 380.0
+      "valor": 381.0
     }
   ],
   "promedio_ruta": [
@@ -355,9 +355,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "2",
-      "unidades": "13",
-      "ordenes": "2"
+      "tareas": "3",
+      "unidades": "16",
+      "ordenes": "3"
     }
   ],
   "ocupacion": [
@@ -393,9 +393,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "859",
-      "disponibles": "215",
-      "porcentaje": "80.0 %"
+      "ocupadas": "860",
+      "disponibles": "214",
+      "porcentaje": "80.1 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -429,18 +429,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "157",
-      "disponibles": "83",
-      "porcentaje": "65.4 %"
+      "ocupadas": "158",
+      "disponibles": "82",
+      "porcentaje": "65.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "441",
-      "disponibles": "252",
-      "porcentaje": "63.6 %"
+      "ocupadas": "442",
+      "disponibles": "251",
+      "porcentaje": "63.8 %"
     }
   ]
 }

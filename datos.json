@@ -1,14 +1,14 @@
 {
-  "timestamp": "04/12/2026 10:01",
+  "timestamp": "04/12/2026 10:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "1",
+      "valor": "2",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "18",
+      "valor": "28",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "7",
+      "valor": "22",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "8",
+      "valor": "23",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "28",
+      "valor": "48",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "label": "04-12",
-      "valor": 18.0
+      "valor": 28.0
     }
   ],
   "cumplimiento": [
@@ -157,13 +157,13 @@
     },
     {
       "label": "DIC",
-      "valor": 502.0
+      "valor": 513.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1564.0
+      "valor": 1565.0
     },
     {
       "label": "SITRANS",
@@ -195,7 +195,7 @@
     },
     {
       "label": "REPOSICION",
-      "valor": 24.0
+      "valor": 25.0
     },
     {
       "label": "LOBOZA-FINNING",
@@ -327,8 +327,8 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1653",
-      "porcentaje": "16.2 %"
+      "total": "1656",
+      "porcentaje": "16.3 %"
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
@@ -345,9 +345,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "310",
-      "unidades": "36368",
-      "ordenes": "103"
+      "tareas": "313",
+      "unidades": "37432",
+      "ordenes": "105"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -359,8 +359,8 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "58",
-      "unidades": "6718",
+      "tareas": "65",
+      "unidades": "9562",
       "ordenes": "24"
     },
     {
@@ -449,9 +449,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "437",
-      "disponibles": "256",
-      "porcentaje": "63.1 %"
+      "ocupadas": "438",
+      "disponibles": "255",
+      "porcentaje": "63.2 %"
     }
   ]
 }

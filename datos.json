@@ -1,5 +1,5 @@
 {
-  "timestamp": "04/12/2026 15:01",
+  "timestamp": "04/12/2026 15:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "134",
+      "valor": "148",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "214",
+      "valor": "238",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "label": "04-12",
-      "valor": 134.0
+      "valor": 148.0
     }
   ],
   "cumplimiento": [
@@ -157,13 +157,13 @@
     },
     {
       "label": "DIC",
-      "valor": 619.0
+      "valor": 633.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1569.0
+      "valor": 1571.0
     },
     {
       "label": "SITRANS",
@@ -318,12 +318,12 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "2064",
-      "porcentaje": "20.1 %"
+      "porcentaje": "20.0 %"
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1712",
-      "porcentaje": "16.6 %"
+      "total": "1726",
+      "porcentaje": "16.8 %"
     },
     {
       "operador": "MATIAS TORRES",
@@ -333,7 +333,7 @@
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
       "total": "1570",
-      "porcentaje": "15.3 %"
+      "porcentaje": "15.2 %"
     },
     {
       "operador": "LEONARDO SAEZ",
@@ -345,9 +345,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "369",
-      "unidades": "43499",
-      "ordenes": "124"
+      "tareas": "383",
+      "unidades": "43841",
+      "ordenes": "131"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -456,9 +456,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "451",
-      "disponibles": "242",
-      "porcentaje": "65.1 %"
+      "ocupadas": "452",
+      "disponibles": "241",
+      "porcentaje": "65.2 %"
     }
   ]
 }

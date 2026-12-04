@@ -1,14 +1,14 @@
 {
-  "timestamp": "04/12/2026 09:01",
+  "timestamp": "04/12/2026 09:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "4",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -54,6 +54,10 @@
     {
       "label": "03-12",
       "valor": 116.0
+    },
+    {
+      "label": "04-12",
+      "valor": 2.0
     }
   ],
   "cumplimiento": [
@@ -153,7 +157,7 @@
     },
     {
       "label": "DIC",
-      "valor": 484.0
+      "valor": 486.0
     }
   ],
   "promedio_ruta": [
@@ -355,8 +359,8 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "49",
-      "unidades": "2252",
+      "tareas": "51",
+      "unidades": "6472",
       "ordenes": "24"
     },
     {

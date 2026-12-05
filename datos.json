@@ -1,5 +1,5 @@
 {
-  "timestamp": "05/12/2026 13:00",
+  "timestamp": "05/12/2026 13:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "74",
+      "valor": "76",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "89.8 %",
+      "valor": "90.0 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "36",
+      "valor": "40",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "82",
+      "valor": "84",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -61,7 +61,7 @@
     },
     {
       "label": "05-12",
-      "valor": 74.0
+      "valor": 76.0
     }
   ],
   "cumplimiento": [
@@ -111,7 +111,7 @@
     },
     {
       "label": "DIC",
-      "valor": 88.6
+      "valor": 88.8
     }
   ],
   "picking_mensual": [
@@ -161,7 +161,7 @@
     },
     {
       "label": "DIC",
-      "valor": 711.0
+      "valor": 713.0
     }
   ],
   "promedio_ruta": [
@@ -265,7 +265,7 @@
     },
     {
       "label": "DIC",
-      "valor": 246.0
+      "valor": 249.0
     }
   ],
   "fillrate_mensual": [
@@ -326,7 +326,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1754",
+      "total": "1756",
       "porcentaje": "16.9 %"
     },
     {
@@ -349,8 +349,8 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "411",
-      "unidades": "46739",
+      "tareas": "413",
+      "unidades": "46764",
       "ordenes": "149"
     },
     {
@@ -397,9 +397,9 @@
       "area": "Z-CONSIG",
       "tipo": "ACTIVO",
       "total": "118",
-      "ocupadas": "33",
-      "disponibles": "85",
-      "porcentaje": "28.0 %"
+      "ocupadas": "34",
+      "disponibles": "84",
+      "porcentaje": "28.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",

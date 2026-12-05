@@ -1,19 +1,19 @@
 {
-  "timestamp": "05/12/2026 10:00",
+  "timestamp": "05/12/2026 10:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "3",
+      "valor": "5",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "22",
+      "valor": "26",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.8 %",
+      "valor": "89.2 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "2",
+      "valor": "12",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "20",
+      "valor": "33",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "30",
+      "valor": "32",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -61,7 +61,7 @@
     },
     {
       "label": "05-12",
-      "valor": 22.0
+      "valor": 26.0
     }
   ],
   "cumplimiento": [
@@ -111,7 +111,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.4
+      "valor": 87.9
     }
   ],
   "picking_mensual": [
@@ -161,7 +161,7 @@
     },
     {
       "label": "DIC",
-      "valor": 659.0
+      "valor": 663.0
     }
   ],
   "promedio_ruta": [
@@ -171,7 +171,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 394.0
+      "valor": 395.0
     },
     {
       "label": "AGUNSA",
@@ -265,7 +265,7 @@
     },
     {
       "label": "DIC",
-      "valor": 223.0
+      "valor": 231.0
     }
   ],
   "fillrate_mensual": [
@@ -326,7 +326,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1734",
+      "total": "1738",
       "porcentaje": "16.8 %"
     },
     {
@@ -349,9 +349,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "391",
-      "unidades": "44031",
-      "ordenes": "137"
+      "tareas": "395",
+      "unidades": "44328",
+      "ordenes": "141"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -363,9 +363,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "132",
-      "unidades": "10747",
-      "ordenes": "54"
+      "tareas": "133",
+      "unidades": "10917",
+      "ordenes": "55"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -415,9 +415,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "860",
-      "disponibles": "214",
-      "porcentaje": "80.1 %"
+      "ocupadas": "861",
+      "disponibles": "213",
+      "porcentaje": "80.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -460,9 +460,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "452",
-      "disponibles": "241",
-      "porcentaje": "65.2 %"
+      "ocupadas": "453",
+      "disponibles": "240",
+      "porcentaje": "65.4 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "05/12/2026 11:01",
+  "timestamp": "05/12/2026 11:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "40",
+      "valor": "45",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "35",
+      "valor": "36",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "58",
+      "valor": "66",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -61,7 +61,7 @@
     },
     {
       "label": "05-12",
-      "valor": 40.0
+      "valor": 45.0
     }
   ],
   "cumplimiento": [
@@ -161,7 +161,7 @@
     },
     {
       "label": "DIC",
-      "valor": 677.0
+      "valor": 682.0
     }
   ],
   "promedio_ruta": [
@@ -326,7 +326,7 @@
     },
     {
       "operador": "DIEGO GANDO",
-      "total": "1740",
+      "total": "1742",
       "porcentaje": "16.8 %"
     },
     {
@@ -349,9 +349,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "397",
-      "unidades": "45403",
-      "ordenes": "143"
+      "tareas": "399",
+      "unidades": "46653",
+      "ordenes": "145"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -363,22 +363,22 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "144",
-      "unidades": "18417",
-      "ordenes": "56"
+      "tareas": "146",
+      "unidades": "18554",
+      "ordenes": "58"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
+      "usuario": "WCONTRERAS",
+      "tareas": "2",
+      "unidades": "101",
+      "ordenes": "2"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
       "tareas": "1",
       "unidades": "4",
-      "ordenes": "1"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "WCONTRERAS",
-      "tareas": "1",
-      "unidades": "1",
       "ordenes": "1"
     }
   ],
@@ -397,18 +397,18 @@
       "area": "Z-CONSIG",
       "tipo": "ACTIVO",
       "total": "118",
-      "ocupadas": "32",
-      "disponibles": "86",
-      "porcentaje": "27.1 %"
+      "ocupadas": "33",
+      "disponibles": "85",
+      "porcentaje": "28.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "18",
-      "ocupadas": "14",
-      "disponibles": "4",
-      "porcentaje": "77.8 %"
+      "ocupadas": "15",
+      "disponibles": "3",
+      "porcentaje": "83.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",

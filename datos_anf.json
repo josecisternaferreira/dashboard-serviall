@@ -1,5 +1,5 @@
 {
-  "timestamp": "07/12/2026 13:46",
+  "timestamp": "07/12/2026 14:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "121",
+      "valor": "128",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "116",
+      "valor": "124",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "label": "07-12",
-      "valor": 121.0
+      "valor": 128.0
     }
   ],
   "cumplimiento": [
@@ -157,7 +157,7 @@
     },
     {
       "label": "DIC",
-      "valor": 328.0
+      "valor": 335.0
     }
   ],
   "promedio_ruta": [
@@ -167,11 +167,11 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 266.0
+      "valor": 267.0
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 246.0
+      "valor": 247.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -310,13 +310,13 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1753",
+      "total": "1754",
       "porcentaje": "25.4 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "701",
-      "porcentaje": "10.2 %"
+      "porcentaje": "10.1 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -333,9 +333,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "57",
-      "unidades": "8585",
-      "ordenes": "9"
+      "tareas": "58",
+      "unidades": "8785",
+      "ordenes": "10"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -347,9 +347,23 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
-      "tareas": "14",
-      "unidades": "1998",
+      "tareas": "17",
+      "unidades": "2118",
       "ordenes": "9"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "2",
+      "unidades": "31",
+      "ordenes": "1"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "JBARRERA",
+      "tareas": "1",
+      "unidades": "200",
+      "ordenes": "1"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

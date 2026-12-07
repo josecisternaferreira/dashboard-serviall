@@ -1,19 +1,19 @@
 {
-  "timestamp": "07/12/2026 12:01",
+  "timestamp": "07/12/2026 12:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "4",
+      "valor": "7",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "50",
+      "valor": "55",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "89.5 %",
+      "valor": "90.1 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "2",
+      "valor": "4",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "6",
+      "valor": "10",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "72",
+      "valor": "78",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -65,7 +65,7 @@
     },
     {
       "label": "07-12",
-      "valor": 50.0
+      "valor": 55.0
     }
   ],
   "cumplimiento": [
@@ -115,7 +115,7 @@
     },
     {
       "label": "DIC",
-      "valor": 88.5
+      "valor": 89.1
     }
   ],
   "picking_mensual": [
@@ -165,7 +165,7 @@
     },
     {
       "label": "DIC",
-      "valor": 763.0
+      "valor": 768.0
     }
   ],
   "promedio_ruta": [
@@ -269,7 +269,7 @@
     },
     {
       "label": "DIC",
-      "valor": 287.0
+      "valor": 302.0
     }
   ],
   "fillrate_mensual": [
@@ -346,23 +346,23 @@
     {
       "operador": "LEONARDO SAEZ",
       "total": "1193",
-      "porcentaje": "11.9 %"
+      "porcentaje": "11.8 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "30",
-      "unidades": "3382",
-      "ordenes": "8"
+      "tareas": "34",
+      "unidades": "3486",
+      "ordenes": "12"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "20",
-      "unidades": "5494",
-      "ordenes": "12"
+      "tareas": "21",
+      "unidades": "5495",
+      "ordenes": "13"
     }
   ],
   "ocupacion": [

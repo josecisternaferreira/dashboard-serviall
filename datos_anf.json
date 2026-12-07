@@ -1,5 +1,5 @@
 {
-  "timestamp": "07/12/2026 12:16",
+  "timestamp": "07/12/2026 12:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "89",
+      "valor": "101",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "88",
+      "valor": "102",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "label": "07-12",
-      "valor": 89.0
+      "valor": 101.0
     }
   ],
   "cumplimiento": [
@@ -157,7 +157,7 @@
     },
     {
       "label": "DIC",
-      "valor": 296.0
+      "valor": 308.0
     }
   ],
   "promedio_ruta": [
@@ -171,7 +171,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 245.0
+      "valor": 246.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -305,12 +305,12 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1929",
+      "total": "1938",
       "porcentaje": "28.1 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1744",
+      "total": "1746",
       "porcentaje": "25.4 %"
     },
     {
@@ -326,30 +326,30 @@
     {
       "operador": "YEIMY RINCON",
       "total": "630",
-      "porcentaje": "9.2 %"
+      "porcentaje": "9.1 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "48",
-      "unidades": "1686",
+      "tareas": "50",
+      "unidades": "2038",
       "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "34",
-      "unidades": "1862",
-      "ordenes": "13"
+      "tareas": "43",
+      "unidades": "2091",
+      "ordenes": "20"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
-      "tareas": "6",
-      "unidades": "235",
-      "ordenes": "4"
+      "tareas": "7",
+      "unidades": "1771",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -374,9 +374,9 @@
       "area": "Z-CANTI",
       "tipo": "ACTIVO",
       "total": "4",
-      "ocupadas": "2",
-      "disponibles": "2",
-      "porcentaje": "50.0 %"
+      "ocupadas": "3",
+      "disponibles": "1",
+      "porcentaje": "75.0 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

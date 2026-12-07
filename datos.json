@@ -1,5 +1,5 @@
 {
-  "timestamp": "07/12/2026 10:00",
+  "timestamp": "07/12/2026 10:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "29",
+      "valor": "32",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "90.5 %",
+      "valor": "88.8 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "label": "07-12",
-      "valor": 29.0
+      "valor": 32.0
     }
   ],
   "cumplimiento": [
@@ -115,7 +115,7 @@
     },
     {
       "label": "DIC",
-      "valor": 89.3
+      "valor": 87.6
     }
   ],
   "picking_mensual": [
@@ -165,7 +165,7 @@
     },
     {
       "label": "DIC",
-      "valor": 742.0
+      "valor": 745.0
     }
   ],
   "promedio_ruta": [
@@ -269,7 +269,7 @@
     },
     {
       "label": "DIC",
-      "valor": 262.0
+      "valor": 267.0
     }
   ],
   "fillrate_mensual": [
@@ -353,9 +353,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "18",
-      "unidades": "5453",
-      "ordenes": "11"
+      "tareas": "20",
+      "unidades": "5494",
+      "ordenes": "12"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -380,9 +380,9 @@
       "area": "Z-CONSIG",
       "tipo": "ACTIVO",
       "total": "118",
-      "ocupadas": "34",
-      "disponibles": "84",
-      "porcentaje": "28.8 %"
+      "ocupadas": "33",
+      "disponibles": "85",
+      "porcentaje": "28.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -398,9 +398,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "862",
-      "disponibles": "212",
-      "porcentaje": "80.3 %"
+      "ocupadas": "857",
+      "disponibles": "217",
+      "porcentaje": "79.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -443,9 +443,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "454",
-      "disponibles": "239",
-      "porcentaje": "65.5 %"
+      "ocupadas": "455",
+      "disponibles": "238",
+      "porcentaje": "65.7 %"
     }
   ]
 }

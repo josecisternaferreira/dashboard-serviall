@@ -1,5 +1,5 @@
 {
-  "timestamp": "07/12/2026 11:15",
+  "timestamp": "07/12/2026 11:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "35",
+      "valor": "57",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "28",
+      "valor": "52",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "label": "07-12",
-      "valor": 35.0
+      "valor": 57.0
     }
   ],
   "cumplimiento": [
@@ -157,17 +157,17 @@
     },
     {
       "label": "DIC",
-      "valor": 242.0
+      "valor": 264.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 979.0
+      "valor": 980.0
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 265.0
+      "valor": 266.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -305,18 +305,18 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1904",
+      "total": "1911",
       "porcentaje": "27.9 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1721",
-      "porcentaje": "25.2 %"
+      "total": "1736",
+      "porcentaje": "25.4 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "701",
-      "porcentaje": "10.3 %"
+      "porcentaje": "10.2 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -333,16 +333,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "25",
-      "unidades": "694",
+      "tareas": "40",
+      "unidades": "971",
       "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "9",
-      "unidades": "1000",
-      "ordenes": "5"
+      "tareas": "16",
+      "unidades": "1061",
+      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -376,9 +376,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1095",
-      "disponibles": "244",
-      "porcentaje": "81.8 %"
+      "ocupadas": "1096",
+      "disponibles": "243",
+      "porcentaje": "81.9 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

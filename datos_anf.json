@@ -1,5 +1,5 @@
 {
-  "timestamp": "08/12/2026 09:45",
+  "timestamp": "08/12/2026 10:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "4",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -58,6 +58,10 @@
     {
       "label": "07-12",
       "valor": 193.0
+    },
+    {
+      "label": "08-12",
+      "valor": 4.0
     }
   ],
   "cumplimiento": [
@@ -157,13 +161,13 @@
     },
     {
       "label": "DIC",
-      "valor": 400.0
+      "valor": 404.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 985.0
+      "valor": 986.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -354,9 +358,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "10",
-      "unidades": "5871",
-      "ordenes": "1"
+      "tareas": "14",
+      "unidades": "7374",
+      "ordenes": "2"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

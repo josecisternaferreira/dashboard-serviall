@@ -1,14 +1,14 @@
 {
-  "timestamp": "09/12/2026 18:01",
+  "timestamp": "09/12/2026 18:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "27",
+      "valor": "29",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "255",
+      "valor": "256",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "34",
+      "valor": "38",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "54",
+      "valor": "57",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "348",
+      "valor": "350",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "label": "09-12",
-      "valor": 255.0
+      "valor": 256.0
     }
   ],
   "cumplimiento": [
@@ -169,7 +169,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1036.0
+      "valor": 1037.0
     }
   ],
   "promedio_ruta": [
@@ -273,7 +273,7 @@
     },
     {
       "label": "DIC",
-      "valor": 410.0
+      "valor": 418.0
     }
   ],
   "fillrate_mensual": [
@@ -364,9 +364,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "160",
-      "unidades": "12068",
-      "ordenes": "77"
+      "tareas": "161",
+      "unidades": "12070",
+      "ordenes": "78"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -409,9 +409,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "885",
-      "disponibles": "189",
-      "porcentaje": "82.4 %"
+      "ocupadas": "887",
+      "disponibles": "187",
+      "porcentaje": "82.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -454,9 +454,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "461",
-      "disponibles": "232",
-      "porcentaje": "66.5 %"
+      "ocupadas": "462",
+      "disponibles": "231",
+      "porcentaje": "66.7 %"
     }
   ]
 }

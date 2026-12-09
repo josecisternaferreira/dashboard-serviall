@@ -1,14 +1,14 @@
 {
-  "timestamp": "09/12/2026 11:30",
+  "timestamp": "09/12/2026 12:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "9",
+      "valor": "10",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "93",
+      "valor": "119",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "8",
+      "valor": "12",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "17",
+      "valor": "18",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "132",
+      "valor": "154",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "label": "09-12",
-      "valor": 93.0
+      "valor": 119.0
     }
   ],
   "cumplimiento": [
@@ -169,13 +169,13 @@
     },
     {
       "label": "DIC",
-      "valor": 874.0
+      "valor": 900.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1578.0
+      "valor": 1580.0
     },
     {
       "label": "SITRANS",
@@ -330,7 +330,7 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "2064",
-      "porcentaje": "21.2 %"
+      "porcentaje": "21.1 %"
     },
     {
       "operador": "DIEGO GANDO",
@@ -349,23 +349,23 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1061",
-      "porcentaje": "10.9 %"
+      "total": "1075",
+      "porcentaje": "11.0 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "92",
-      "unidades": "7012",
+      "tareas": "106",
+      "unidades": "7104",
       "ordenes": "27"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "68",
-      "unidades": "7582",
+      "tareas": "80",
+      "unidades": "8311",
       "ordenes": "34"
     },
     {
@@ -454,9 +454,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "448",
-      "disponibles": "245",
-      "porcentaje": "64.6 %"
+      "ocupadas": "451",
+      "disponibles": "242",
+      "porcentaje": "65.1 %"
     }
   ]
 }

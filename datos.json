@@ -1,5 +1,5 @@
 {
-  "timestamp": "09/12/2026 16:01",
+  "timestamp": "09/12/2026 16:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "214",
+      "valor": "227",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.1 %",
+      "valor": "87.9 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "300",
+      "valor": "316",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "label": "09-12",
-      "valor": 214.0
+      "valor": 227.0
     }
   ],
   "cumplimiento": [
@@ -119,7 +119,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.3
+      "valor": 87.1
     }
   ],
   "picking_mensual": [
@@ -169,13 +169,13 @@
     },
     {
       "label": "DIC",
-      "valor": 995.0
+      "valor": 1008.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1585.0
+      "valor": 1586.0
     },
     {
       "label": "SITRANS",
@@ -273,7 +273,7 @@
     },
     {
       "label": "DIC",
-      "valor": 402.0
+      "valor": 404.0
     }
   ],
   "fillrate_mensual": [
@@ -343,12 +343,12 @@
       "porcentaje": "17.0 %"
     },
     {
-      "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1114",
+      "operador": "LUCIANO ALFARO",
+      "total": "1122",
       "porcentaje": "11.3 %"
     },
     {
-      "operador": "LUCIANO ALFARO",
+      "operador": "JUAN DANIEL MELGAR SEGOVIA",
       "total": "1114",
       "porcentaje": "11.3 %"
     }
@@ -357,16 +357,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "145",
-      "unidades": "8930",
-      "ordenes": "52"
+      "tareas": "153",
+      "unidades": "9117",
+      "ordenes": "57"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "136",
-      "unidades": "11275",
-      "ordenes": "57"
+      "tareas": "141",
+      "unidades": "11451",
+      "ordenes": "62"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -409,9 +409,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "875",
-      "disponibles": "199",
-      "porcentaje": "81.5 %"
+      "ocupadas": "881",
+      "disponibles": "193",
+      "porcentaje": "82.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",

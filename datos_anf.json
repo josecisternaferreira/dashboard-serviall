@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 12:15",
+  "timestamp": "10/12/2026 12:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "37",
+      "valor": "44",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "48",
+      "valor": "54",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "label": "10-12",
-      "valor": 37.0
+      "valor": 44.0
     }
   ],
   "cumplimiento": [
@@ -169,7 +169,7 @@
     },
     {
       "label": "DIC",
-      "valor": 554.0
+      "valor": 561.0
     }
   ],
   "promedio_ruta": [
@@ -318,7 +318,7 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "1795",
-      "porcentaje": "26.8 %"
+      "porcentaje": "26.7 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
@@ -365,17 +365,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "54",
+      "unidades": "14751",
+      "ordenes": "14"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
       "tareas": "48",
       "unidades": "5985",
       "ordenes": "20"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "47",
-      "unidades": "13573",
-      "ordenes": "14"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 15:16",
+  "timestamp": "10/12/2026 15:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "58",
+      "valor": "60",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "6",
+      "valor": "19",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "71",
+      "valor": "73",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "label": "10-12",
-      "valor": 58.0
+      "valor": 60.0
     }
   ],
   "cumplimiento": [
@@ -169,7 +169,7 @@
     },
     {
       "label": "DIC",
-      "valor": 575.0
+      "valor": 579.0
     }
   ],
   "promedio_ruta": [
@@ -183,7 +183,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 249.0
+      "valor": 250.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -207,7 +207,7 @@
     },
     {
       "label": "REPOSICION",
-      "valor": 15.0
+      "valor": 14.0
     },
     {
       "label": "STARKEN",
@@ -261,7 +261,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1375.0
+      "valor": 1376.0
     }
   ],
   "fillrate_mensual": [
@@ -332,8 +332,8 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "635",
-      "porcentaje": "9.4 %"
+      "total": "636",
+      "porcentaje": "9.5 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -380,16 +380,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "24",
-      "unidades": "753",
-      "ordenes": "10"
+      "tareas": "25",
+      "unidades": "757",
+      "ordenes": "11"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JBARRERA",
-      "tareas": "7",
-      "unidades": "579",
-      "ordenes": "3"
+      "tareas": "8",
+      "unidades": "582",
+      "ordenes": "4"
     }
   ],
   "ocupacion": [
@@ -416,9 +416,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1091",
-      "disponibles": "248",
-      "porcentaje": "81.5 %"
+      "ocupadas": "1098",
+      "disponibles": "241",
+      "porcentaje": "82.0 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

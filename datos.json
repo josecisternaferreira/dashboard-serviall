@@ -1,14 +1,14 @@
 {
-  "timestamp": "10/12/2026 10:30",
+  "timestamp": "10/12/2026 11:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "3",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "42",
+      "valor": "53",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "12",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "56",
+      "valor": "68",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "label": "10-12",
-      "valor": 42.0
+      "valor": 53.0
     }
   ],
   "cumplimiento": [
@@ -173,7 +173,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1086.0
+      "valor": 1097.0
     }
   ],
   "promedio_ruta": [
@@ -348,8 +348,8 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1156",
-      "porcentaje": "11.6 %"
+      "total": "1163",
+      "porcentaje": "11.7 %"
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
@@ -361,16 +361,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "187",
-      "unidades": "9643",
-      "ordenes": "81"
+      "tareas": "194",
+      "unidades": "9688",
+      "ordenes": "84"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "185",
-      "unidades": "21323",
-      "ordenes": "94"
+      "tareas": "189",
+      "unidades": "21444",
+      "ordenes": "95"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -404,18 +404,18 @@
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "18",
-      "ocupadas": "12",
-      "disponibles": "6",
-      "porcentaje": "66.7 %"
+      "ocupadas": "10",
+      "disponibles": "8",
+      "porcentaje": "55.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "887",
-      "disponibles": "187",
-      "porcentaje": "82.6 %"
+      "ocupadas": "891",
+      "disponibles": "183",
+      "porcentaje": "83.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -458,9 +458,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "460",
-      "disponibles": "233",
-      "porcentaje": "66.4 %"
+      "ocupadas": "461",
+      "disponibles": "232",
+      "porcentaje": "66.5 %"
     }
   ]
 }

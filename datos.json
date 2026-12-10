@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 11:30",
+  "timestamp": "10/12/2026 12:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "65",
+      "valor": "81",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.4 %",
+      "valor": "88.5 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "82",
+      "valor": "102",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "label": "10-12",
-      "valor": 65.0
+      "valor": 81.0
     }
   ],
   "cumplimiento": [
@@ -123,7 +123,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.6
+      "valor": 87.7
     }
   ],
   "picking_mensual": [
@@ -173,13 +173,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1109.0
+      "valor": 1125.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1588.0
+      "valor": 1589.0
     },
     {
       "label": "SITRANS",
@@ -187,7 +187,7 @@
     },
     {
       "label": "AGUNSA",
-      "valor": 380.0
+      "valor": 381.0
     },
     {
       "label": "ESTAFETA",
@@ -203,7 +203,7 @@
     },
     {
       "label": "ENEA-FINNING",
-      "valor": 75.0
+      "valor": 76.0
     },
     {
       "label": "REPO. MULTINIVEL",
@@ -277,7 +277,7 @@
     },
     {
       "label": "DIC",
-      "valor": 450.0
+      "valor": 454.0
     }
   ],
   "fillrate_mensual": [
@@ -334,7 +334,7 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "2064",
-      "porcentaje": "20.7 %"
+      "porcentaje": "20.6 %"
     },
     {
       "operador": "DIEGO GANDO",
@@ -348,36 +348,36 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1167",
+      "total": "1170",
       "porcentaje": "11.7 %"
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
       "total": "1114",
-      "porcentaje": "11.2 %"
+      "porcentaje": "11.1 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
-      "usuario": "LALFARO",
-      "tareas": "198",
-      "unidades": "9745",
-      "ordenes": "88"
+      "usuario": "CCORTEZ",
+      "tareas": "203",
+      "unidades": "23922",
+      "ordenes": "101"
     },
     {
       "region": "BODEGA SANTIAGO",
-      "usuario": "CCORTEZ",
-      "tareas": "197",
-      "unidades": "23550",
-      "ordenes": "98"
+      "usuario": "LALFARO",
+      "tareas": "201",
+      "unidades": "9768",
+      "ordenes": "90"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "WCONTRERAS",
-      "tareas": "1",
-      "unidades": "30",
-      "ordenes": "1"
+      "tareas": "8",
+      "unidades": "583",
+      "ordenes": "8"
     }
   ],
   "ocupacion": [
@@ -458,9 +458,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "463",
-      "disponibles": "230",
-      "porcentaje": "66.8 %"
+      "ocupadas": "460",
+      "disponibles": "233",
+      "porcentaje": "66.4 %"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "timestamp": "10/12/2026 17:31",
+  "timestamp": "10/12/2026 18:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "24",
+      "valor": "25",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "172",
+      "valor": "177",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.6 %",
+      "valor": "88.8 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,12 +28,12 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "35",
+      "valor": "42",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "51",
+      "valor": "54",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "label": "10-12",
-      "valor": 172.0
+      "valor": 177.0
     }
   ],
   "cumplimiento": [
@@ -123,7 +123,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.8
+      "valor": 87.9
     }
   ],
   "picking_mensual": [
@@ -173,7 +173,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1216.0
+      "valor": 1221.0
     }
   ],
   "promedio_ruta": [
@@ -191,7 +191,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 287.0
+      "valor": 288.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -277,7 +277,7 @@
     },
     {
       "label": "DIC",
-      "valor": 484.0
+      "valor": 489.0
     }
   ],
   "fillrate_mensual": [
@@ -344,11 +344,11 @@
     {
       "operador": "MATIAS TORRES",
       "total": "1681",
-      "porcentaje": "16.7 %"
+      "porcentaje": "16.6 %"
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1221",
+      "total": "1226",
       "porcentaje": "12.1 %"
     },
     {
@@ -361,9 +361,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "252",
-      "unidades": "11177",
-      "ordenes": "123"
+      "tareas": "257",
+      "unidades": "11229",
+      "ordenes": "125"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -458,9 +458,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "475",
-      "disponibles": "218",
-      "porcentaje": "68.5 %"
+      "ocupadas": "479",
+      "disponibles": "214",
+      "porcentaje": "69.1 %"
     }
   ]
 }

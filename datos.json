@@ -1,14 +1,14 @@
 {
-  "timestamp": "10/12/2026 18:00",
+  "timestamp": "10/12/2026 18:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "25",
+      "valor": "33",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "177",
+      "valor": "178",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "42",
+      "valor": "43",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "54",
+      "valor": "63",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "230",
+      "valor": "232",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "label": "10-12",
-      "valor": 177.0
+      "valor": 178.0
     }
   ],
   "cumplimiento": [
@@ -173,7 +173,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1221.0
+      "valor": 1222.0
     }
   ],
   "promedio_ruta": [
@@ -348,7 +348,7 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1226",
+      "total": "1227",
       "porcentaje": "12.1 %"
     },
     {
@@ -361,8 +361,8 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "257",
-      "unidades": "11229",
+      "tareas": "258",
+      "unidades": "11246",
       "ordenes": "125"
     },
     {
@@ -413,8 +413,8 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "893",
-      "disponibles": "181",
+      "ocupadas": "892",
+      "disponibles": "182",
       "porcentaje": "83.1 %"
     },
     {
@@ -458,9 +458,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "479",
-      "disponibles": "214",
-      "porcentaje": "69.1 %"
+      "ocupadas": "475",
+      "disponibles": "218",
+      "porcentaje": "68.5 %"
     }
   ]
 }

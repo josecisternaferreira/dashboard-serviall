@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 09:16",
+  "timestamp": "10/12/2026 09:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "11",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "20",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -66,6 +66,10 @@
     {
       "label": "09-12",
       "valor": 93.0
+    },
+    {
+      "label": "10-12",
+      "valor": 11.0
     }
   ],
   "cumplimiento": [
@@ -165,7 +169,7 @@
     },
     {
       "label": "DIC",
-      "valor": 517.0
+      "valor": 528.0
     }
   ],
   "promedio_ruta": [
@@ -183,7 +187,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 198.0
+      "valor": 199.0
     },
     {
       "label": "ESTAFETA",
@@ -319,7 +323,7 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1698",
-      "porcentaje": "25.5 %"
+      "porcentaje": "25.4 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -328,8 +332,8 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "617",
-      "porcentaje": "9.3 %"
+      "total": "628",
+      "porcentaje": "9.4 %"
     },
     {
       "operador": "SEBASTIAN OCARANZA",
@@ -375,17 +379,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "YRINCON",
+      "tareas": "17",
+      "unidades": "195",
+      "ordenes": "6"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "JBARRERA",
       "tareas": "7",
       "unidades": "579",
       "ordenes": "3"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
-      "tareas": "6",
-      "unidades": "158",
-      "ordenes": "5"
     }
   ],
   "ocupacion": [

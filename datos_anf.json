@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 11:15",
+  "timestamp": "10/12/2026 11:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "25",
+      "valor": "30",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "19.3 %",
+      "valor": "19.5 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
-      "valor": "30.2 días",
+      "valor": "30.1 días",
       "subtitulo": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD LA NEGRA"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "label": "10-12",
-      "valor": 25.0
+      "valor": 30.0
     }
   ],
   "cumplimiento": [
@@ -119,7 +119,7 @@
     },
     {
       "label": "DIC",
-      "valor": 10.6
+      "valor": 10.7
     }
   ],
   "picking_mensual": [
@@ -169,7 +169,7 @@
     },
     {
       "label": "DIC",
-      "valor": 542.0
+      "valor": 547.0
     }
   ],
   "promedio_ruta": [
@@ -179,7 +179,7 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 270.0
+      "valor": 271.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -261,7 +261,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1367.0
+      "valor": 1370.0
     }
   ],
   "fillrate_mensual": [
@@ -327,12 +327,12 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "727",
+      "total": "729",
       "porcentaje": "10.9 %"
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "629",
+      "total": "632",
       "porcentaje": "9.4 %"
     },
     {
@@ -359,9 +359,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "54",
-      "unidades": "2563",
-      "ordenes": "25"
+      "tareas": "56",
+      "unidades": "2567",
+      "ordenes": "27"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -380,9 +380,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "18",
-      "unidades": "215",
-      "ordenes": "7"
+      "tareas": "21",
+      "unidades": "473",
+      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -452,9 +452,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "198",
-      "disponibles": "211",
-      "porcentaje": "48.4 %"
+      "ocupadas": "202",
+      "disponibles": "207",
+      "porcentaje": "49.4 %"
     }
   ]
 }

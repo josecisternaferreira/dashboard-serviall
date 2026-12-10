@@ -1,5 +1,5 @@
 {
-  "timestamp": "10/12/2026 09:30",
+  "timestamp": "10/12/2026 10:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "10",
+      "valor": "29",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "14",
+      "valor": "34",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "label": "10-12",
-      "valor": 10.0
+      "valor": 29.0
     }
   ],
   "cumplimiento": [
@@ -123,7 +123,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.9
+      "valor": 87.7
     }
   ],
   "picking_mensual": [
@@ -173,7 +173,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1054.0
+      "valor": 1073.0
     }
   ],
   "promedio_ruta": [
@@ -183,11 +183,11 @@
     },
     {
       "label": "SITRANS",
-      "valor": 400.0
+      "valor": 401.0
     },
     {
       "label": "AGUNSA",
-      "valor": 379.0
+      "valor": 380.0
     },
     {
       "label": "ESTAFETA",
@@ -277,7 +277,7 @@
     },
     {
       "label": "DIC",
-      "valor": 437.0
+      "valor": 438.0
     }
   ],
   "fillrate_mensual": [
@@ -334,12 +334,12 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "2064",
-      "porcentaje": "20.8 %"
+      "porcentaje": "20.7 %"
     },
     {
       "operador": "DIEGO GANDO",
       "total": "1756",
-      "porcentaje": "17.7 %"
+      "porcentaje": "17.6 %"
     },
     {
       "operador": "MATIAS TORRES",
@@ -348,8 +348,8 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1137",
-      "porcentaje": "11.4 %"
+      "total": "1147",
+      "porcentaje": "11.5 %"
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
@@ -361,16 +361,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "173",
-      "unidades": "12918",
-      "ordenes": "88"
+      "tareas": "181",
+      "unidades": "13605",
+      "ordenes": "93"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "167",
-      "unidades": "9377",
-      "ordenes": "64"
+      "tareas": "178",
+      "unidades": "9496",
+      "ordenes": "75"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -458,9 +458,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "458",
-      "disponibles": "235",
-      "porcentaje": "66.1 %"
+      "ocupadas": "459",
+      "disponibles": "234",
+      "porcentaje": "66.2 %"
     }
   ]
 }

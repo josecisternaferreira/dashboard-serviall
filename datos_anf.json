@@ -1,5 +1,5 @@
 {
-  "timestamp": "11/12/2026 13:15",
+  "timestamp": "11/12/2026 13:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "36",
+      "valor": "44",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "20.2 %",
+      "valor": "20.3 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "18",
+      "valor": "32",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "label": "11-12",
-      "valor": 36.0
+      "valor": 44.0
     }
   ],
   "cumplimiento": [
@@ -173,13 +173,13 @@
     },
     {
       "label": "DIC",
-      "valor": 629.0
+      "valor": 637.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 991.0
+      "valor": 992.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -265,7 +265,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1383.0
+      "valor": 1384.0
     }
   ],
   "fillrate_mensual": [
@@ -336,7 +336,7 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "645",
+      "total": "648",
       "porcentaje": "9.5 %"
     },
     {
@@ -369,6 +369,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "AAVALOS",
+      "tareas": "64",
+      "unidades": "8247",
+      "ordenes": "26"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
       "tareas": "64",
       "unidades": "2588",
@@ -376,17 +383,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "AAVALOS",
-      "tareas": "59",
-      "unidades": "7133",
-      "ordenes": "25"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "34",
-      "unidades": "825",
-      "ordenes": "15"
+      "tareas": "37",
+      "unidades": "1174",
+      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -456,9 +456,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "205",
-      "disponibles": "204",
-      "porcentaje": "50.1 %"
+      "ocupadas": "203",
+      "disponibles": "206",
+      "porcentaje": "49.6 %"
     }
   ]
 }

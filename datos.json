@@ -1,14 +1,14 @@
 {
-  "timestamp": "11/12/2026 09:01",
+  "timestamp": "11/12/2026 09:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -74,6 +74,10 @@
     {
       "label": "10-12",
       "valor": 197.0
+    },
+    {
+      "label": "11-12",
+      "valor": 1.0
     }
   ],
   "cumplimiento": [
@@ -123,7 +127,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.9
+      "valor": 88.0
     }
   ],
   "picking_mensual": [
@@ -173,7 +177,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1241.0
+      "valor": 1242.0
     }
   ],
   "promedio_ruta": [
@@ -277,7 +281,7 @@
     },
     {
       "label": "DIC",
-      "valor": 489.0
+      "valor": 492.0
     }
   ],
   "fillrate_mensual": [
@@ -348,7 +352,7 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1243",
+      "total": "1244",
       "porcentaje": "12.3 %"
     },
     {
@@ -361,9 +365,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "274",
-      "unidades": "11335",
-      "ordenes": "129"
+      "tareas": "275",
+      "unidades": "11345",
+      "ordenes": "130"
     },
     {
       "region": "BODEGA SANTIAGO",

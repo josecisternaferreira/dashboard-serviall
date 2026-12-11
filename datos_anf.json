@@ -1,5 +1,5 @@
 {
-  "timestamp": "11/12/2026 10:45",
+  "timestamp": "11/12/2026 11:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "22",
+      "valor": "27",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "16",
+      "valor": "17",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "label": "11-12",
-      "valor": 22.0
+      "valor": 27.0
     }
   ],
   "cumplimiento": [
@@ -173,7 +173,7 @@
     },
     {
       "label": "DIC",
-      "valor": 615.0
+      "valor": 620.0
     }
   ],
   "promedio_ruta": [
@@ -326,7 +326,7 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1715",
+      "total": "1717",
       "porcentaje": "25.4 %"
     },
     {
@@ -341,16 +341,16 @@
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "605",
-      "porcentaje": "8.9 %"
+      "total": "608",
+      "porcentaje": "9.0 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "95",
-      "unidades": "9939",
+      "tareas": "97",
+      "unidades": "9959",
       "ordenes": "23"
     },
     {
@@ -362,17 +362,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "64",
+      "unidades": "15486",
+      "ordenes": "24"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
       "tareas": "63",
       "unidades": "2585",
       "ordenes": "33"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "61",
-      "unidades": "15325",
-      "ordenes": "21"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -456,9 +456,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "204",
-      "disponibles": "205",
-      "porcentaje": "49.9 %"
+      "ocupadas": "205",
+      "disponibles": "204",
+      "porcentaje": "50.1 %"
     }
   ]
 }

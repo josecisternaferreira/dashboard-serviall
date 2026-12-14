@@ -1,5 +1,5 @@
 {
-  "timestamp": "14/12/2026 10:15",
+  "timestamp": "14/12/2026 10:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "61",
+      "valor": "86",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "20.6 %",
+      "valor": "21.0 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
-      "valor": "30.7 días",
+      "valor": "30.6 días",
       "subtitulo": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "84",
+      "valor": "110",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -77,7 +77,7 @@
     },
     {
       "label": "14-12",
-      "valor": 61.0
+      "valor": 86.0
     }
   ],
   "cumplimiento": [
@@ -127,7 +127,7 @@
     },
     {
       "label": "DIC",
-      "valor": 12.0
+      "valor": 12.5
     }
   ],
   "picking_mensual": [
@@ -177,13 +177,13 @@
     },
     {
       "label": "DIC",
-      "valor": 710.0
+      "valor": 735.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 996.0
+      "valor": 997.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -269,7 +269,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1390.0
+      "valor": 1397.0
     }
   ],
   "fillrate_mensual": [
@@ -325,27 +325,27 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1773",
+      "total": "1778",
       "porcentaje": "26.6 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1667",
+      "total": "1672",
       "porcentaje": "25.0 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "716",
-      "porcentaje": "10.7 %"
+      "total": "721",
+      "porcentaje": "10.8 %"
     },
     {
       "operador": "YEIMY RINCON",
       "total": "638",
-      "porcentaje": "9.6 %"
+      "porcentaje": "9.5 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "610",
+      "total": "611",
       "porcentaje": "9.1 %"
     }
   ],
@@ -353,44 +353,51 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "27",
-      "unidades": "494",
-      "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "10",
-      "unidades": "494",
+      "tareas": "32",
+      "unidades": "838",
       "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
+      "tareas": "15",
+      "unidades": "1100",
+      "ordenes": "8"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
-      "tareas": "9",
-      "unidades": "31",
-      "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JRODO",
-      "tareas": "8",
-      "unidades": "1674",
-      "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "6",
-      "unidades": "191",
+      "tareas": "12",
+      "unidades": "46",
       "ordenes": "2"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "1",
-      "unidades": "600",
+      "usuario": "JRODO",
+      "tareas": "11",
+      "unidades": "1807",
+      "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "11",
+      "unidades": "393",
+      "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "AAVALOS",
+      "tareas": "3",
+      "unidades": "57",
       "ordenes": "1"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "2",
+      "unidades": "648",
+      "ordenes": "2"
     }
   ],
   "ocupacion": [
@@ -417,9 +424,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1099",
-      "disponibles": "240",
-      "porcentaje": "82.1 %"
+      "ocupadas": "1098",
+      "disponibles": "241",
+      "porcentaje": "82.0 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

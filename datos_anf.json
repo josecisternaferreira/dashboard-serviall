@@ -1,5 +1,5 @@
 {
-  "timestamp": "14/12/2026 16:45",
+  "timestamp": "14/12/2026 17:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "263",
+      "valor": "271",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "21.9 %",
+      "valor": "22.0 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "332",
+      "valor": "350",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -77,7 +77,7 @@
     },
     {
       "label": "14-12",
-      "valor": 263.0
+      "valor": 271.0
     }
   ],
   "cumplimiento": [
@@ -127,7 +127,7 @@
     },
     {
       "label": "DIC",
-      "valor": 13.4
+      "valor": 13.5
     }
   ],
   "picking_mensual": [
@@ -177,7 +177,7 @@
     },
     {
       "label": "DIC",
-      "valor": 912.0
+      "valor": 920.0
     }
   ],
   "promedio_ruta": [
@@ -207,7 +207,7 @@
     },
     {
       "label": "SQM_MRP",
-      "valor": 71.0
+      "valor": 72.0
     },
     {
       "label": "AGUNSA",
@@ -269,7 +269,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1412.0
+      "valor": 1414.0
     }
   ],
   "fillrate_mensual": [
@@ -359,17 +359,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "MGARCIA",
+      "tareas": "45",
+      "unidades": "5647",
+      "ordenes": "6"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
       "tareas": "42",
       "unidades": "1539",
       "ordenes": "13"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "MGARCIA",
-      "tareas": "41",
-      "unidades": "4848",
-      "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -381,9 +381,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
-      "tareas": "32",
-      "unidades": "7332",
-      "ordenes": "8"
+      "tareas": "33",
+      "unidades": "7348",
+      "ordenes": "9"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -409,8 +409,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ACID",
-      "tareas": "10",
-      "unidades": "1251",
+      "tareas": "13",
+      "unidades": "1851",
       "ordenes": "8"
     },
     {

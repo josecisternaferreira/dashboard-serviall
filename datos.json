@@ -1,14 +1,14 @@
 {
-  "timestamp": "14/12/2026 14:01",
+  "timestamp": "14/12/2026 14:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "17",
+      "valor": "23",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "177",
+      "valor": "191",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "50",
+      "valor": "66",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "256",
+      "valor": "284",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -81,7 +81,7 @@
     },
     {
       "label": "14-12",
-      "valor": 177.0
+      "valor": 191.0
     }
   ],
   "cumplimiento": [
@@ -181,7 +181,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1450.0
+      "valor": 1464.0
     }
   ],
   "promedio_ruta": [
@@ -195,7 +195,7 @@
     },
     {
       "label": "AGUNSA",
-      "valor": 383.0
+      "valor": 384.0
     },
     {
       "label": "ESTAFETA",
@@ -285,7 +285,7 @@
     },
     {
       "label": "DIC",
-      "valor": 582.0
+      "valor": 583.0
     }
   ],
   "fillrate_mensual": [
@@ -356,8 +356,8 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1357",
-      "porcentaje": "13.4 %"
+      "total": "1371",
+      "porcentaje": "13.6 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
@@ -368,17 +368,17 @@
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
+      "usuario": "LALFARO",
+      "tareas": "97",
+      "unidades": "2458",
+      "ordenes": "36"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
       "tareas": "89",
       "unidades": "4188",
       "ordenes": "28"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "LALFARO",
-      "tareas": "83",
-      "unidades": "2389",
-      "ordenes": "27"
     },
     {
       "region": "BODEGA SANTIAGO",

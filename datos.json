@@ -1,14 +1,14 @@
 {
-  "timestamp": "14/12/2026 09:01",
+  "timestamp": "14/12/2026 09:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "3",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "6",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "7",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -78,6 +78,10 @@
     {
       "label": "11-12",
       "valor": 31.0
+    },
+    {
+      "label": "14-12",
+      "valor": 6.0
     }
   ],
   "cumplimiento": [
@@ -177,7 +181,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1272.0
+      "valor": 1278.0
     }
   ],
   "promedio_ruta": [
@@ -352,22 +356,29 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1274",
+      "total": "1275",
       "porcentaje": "12.8 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1004",
-      "porcentaje": "10.1 %"
+      "total": "1009",
+      "porcentaje": "10.2 %"
     }
   ],
   "semana_actual": [
     {
-      "region": "",
-      "usuario": "",
-      "tareas": "",
-      "unidades": "",
-      "ordenes": ""
+      "region": "BODEGA SANTIAGO",
+      "usuario": "CCORTEZ",
+      "tareas": "5",
+      "unidades": "62",
+      "ordenes": "3"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
+      "usuario": "LALFARO",
+      "tareas": "1",
+      "unidades": "2",
+      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -403,18 +414,18 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "895",
-      "disponibles": "179",
-      "porcentaje": "83.3 %"
+      "ocupadas": "894",
+      "disponibles": "180",
+      "porcentaje": "83.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "41",
-      "ocupadas": "32",
-      "disponibles": "9",
-      "porcentaje": "78.0 %"
+      "ocupadas": "31",
+      "disponibles": "10",
+      "porcentaje": "75.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -439,18 +450,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "159",
-      "disponibles": "81",
-      "porcentaje": "66.3 %"
+      "ocupadas": "156",
+      "disponibles": "84",
+      "porcentaje": "65.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "473",
-      "disponibles": "220",
-      "porcentaje": "68.3 %"
+      "ocupadas": "463",
+      "disponibles": "230",
+      "porcentaje": "66.8 %"
     }
   ]
 }

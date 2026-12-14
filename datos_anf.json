@@ -1,5 +1,5 @@
 {
-  "timestamp": "14/12/2026 15:16",
+  "timestamp": "14/12/2026 15:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "243",
+      "valor": "250",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "21.7 %",
+      "valor": "21.9 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
-      "valor": "30.5 días",
+      "valor": "30.4 días",
       "subtitulo": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "306",
+      "valor": "317",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -77,7 +77,7 @@
     },
     {
       "label": "14-12",
-      "valor": 243.0
+      "valor": 250.0
     }
   ],
   "cumplimiento": [
@@ -127,7 +127,7 @@
     },
     {
       "label": "DIC",
-      "valor": 13.1
+      "valor": 13.4
     }
   ],
   "picking_mensual": [
@@ -177,7 +177,7 @@
     },
     {
       "label": "DIC",
-      "valor": 892.0
+      "valor": 899.0
     }
   ],
   "promedio_ruta": [
@@ -269,7 +269,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1408.0
+      "valor": 1412.0
     }
   ],
   "fillrate_mensual": [
@@ -330,7 +330,7 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1698",
+      "total": "1699",
       "porcentaje": "24.8 %"
     },
     {
@@ -341,7 +341,7 @@
     {
       "operador": "LUIS ARDILES",
       "total": "655",
-      "porcentaje": "9.6 %"
+      "porcentaje": "9.5 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -367,16 +367,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "37",
-      "unidades": "8877",
+      "tareas": "38",
+      "unidades": "8882",
       "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
-      "tareas": "34",
-      "unidades": "1076",
-      "ordenes": "3"
+      "tareas": "35",
+      "unidades": "1101",
+      "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -409,9 +409,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ACID",
-      "tareas": "3",
-      "unidades": "46",
-      "ordenes": "2"
+      "tareas": "8",
+      "unidades": "951",
+      "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

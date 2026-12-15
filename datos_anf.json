@@ -1,5 +1,5 @@
 {
-  "timestamp": "15/12/2026 11:16",
+  "timestamp": "15/12/2026 11:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "48",
+      "valor": "71",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "44",
+      "valor": "60",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -81,7 +81,7 @@
     },
     {
       "label": "15-12",
-      "valor": 48.0
+      "valor": 71.0
     }
   ],
   "cumplimiento": [
@@ -181,13 +181,13 @@
     },
     {
       "label": "DIC",
-      "valor": 968.0
+      "valor": 991.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1007.0
+      "valor": 1008.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -195,7 +195,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 250.0
+      "valor": 251.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -329,13 +329,13 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1812",
+      "total": "1824",
       "porcentaje": "26.2 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1721",
-      "porcentaje": "24.8 %"
+      "total": "1732",
+      "porcentaje": "24.9 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -345,27 +345,27 @@
     {
       "operador": "LUIS ARDILES",
       "total": "655",
-      "porcentaje": "9.5 %"
+      "porcentaje": "9.4 %"
     },
     {
       "operador": "YEIMY RINCON",
       "total": "641",
-      "porcentaje": "9.3 %"
+      "porcentaje": "9.2 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "66",
-      "unidades": "2990",
-      "ordenes": "14"
+      "tareas": "78",
+      "unidades": "3139",
+      "ordenes": "19"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "60",
-      "unidades": "9867",
+      "tareas": "71",
+      "unidades": "11059",
       "ordenes": "7"
     },
     {
@@ -485,9 +485,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "193",
-      "disponibles": "216",
-      "porcentaje": "47.2 %"
+      "ocupadas": "194",
+      "disponibles": "215",
+      "porcentaje": "47.4 %"
     }
   ]
 }

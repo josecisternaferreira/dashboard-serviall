@@ -1,14 +1,14 @@
 {
-  "timestamp": "15/12/2026 13:31",
+  "timestamp": "15/12/2026 14:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "8",
+      "valor": "12",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "178",
+      "valor": "200",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "10",
+      "valor": "15",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "21",
+      "valor": "25",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "250",
+      "valor": "288",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "15-12",
-      "valor": 178.0
+      "valor": 200.0
     }
   ],
   "cumplimiento": [
@@ -185,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1684.0
+      "valor": 1706.0
     }
   ],
   "promedio_ruta": [
@@ -203,7 +203,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 312.0
+      "valor": 314.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -211,7 +211,7 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 85.0
+      "valor": 86.0
     },
     {
       "label": "ENEA-FINNING",
@@ -360,28 +360,28 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1464",
-      "porcentaje": "14.2 %"
+      "total": "1479",
+      "porcentaje": "14.3 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1213",
-      "porcentaje": "11.7 %"
+      "total": "1220",
+      "porcentaje": "11.8 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "209",
-      "unidades": "9865",
-      "ordenes": "55"
+      "tareas": "216",
+      "unidades": "10424",
+      "ordenes": "61"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "190",
-      "unidades": "11979",
+      "tareas": "205",
+      "unidades": "12504",
       "ordenes": "59"
     },
     {
@@ -491,9 +491,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "491",
-      "disponibles": "202",
-      "porcentaje": "70.9 %"
+      "ocupadas": "492",
+      "disponibles": "201",
+      "porcentaje": "71.0 %"
     }
   ]
 }

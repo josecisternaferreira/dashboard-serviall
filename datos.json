@@ -1,5 +1,5 @@
 {
-  "timestamp": "15/12/2026 12:31",
+  "timestamp": "15/12/2026 13:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "148",
+      "valor": "155",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "213",
+      "valor": "218",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "15-12",
-      "valor": 148.0
+      "valor": 155.0
     }
   ],
   "cumplimiento": [
@@ -135,7 +135,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.7
+      "valor": 87.8
     }
   ],
   "picking_mensual": [
@@ -185,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1654.0
+      "valor": 1661.0
     }
   ],
   "promedio_ruta": [
@@ -289,7 +289,7 @@
     },
     {
       "label": "DIC",
-      "valor": 636.0
+      "valor": 637.0
     }
   ],
   "fillrate_mensual": [
@@ -346,7 +346,7 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "2067",
-      "porcentaje": "20.1 %"
+      "porcentaje": "20.0 %"
     },
     {
       "operador": "DIEGO GANDO",
@@ -360,12 +360,12 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1444",
+      "total": "1445",
       "porcentaje": "14.0 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1203",
+      "total": "1209",
       "porcentaje": "11.7 %"
     }
   ],
@@ -373,15 +373,15 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "199",
-      "unidades": "9463",
-      "ordenes": "52"
+      "tareas": "205",
+      "unidades": "9566",
+      "ordenes": "54"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "170",
-      "unidades": "11774",
+      "tareas": "171",
+      "unidades": "11799",
       "ordenes": "58"
     },
     {
@@ -491,9 +491,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "490",
-      "disponibles": "203",
-      "porcentaje": "70.7 %"
+      "ocupadas": "491",
+      "disponibles": "202",
+      "porcentaje": "70.9 %"
     }
   ]
 }

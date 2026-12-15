@@ -1,5 +1,5 @@
 {
-  "timestamp": "15/12/2026 11:46",
+  "timestamp": "15/12/2026 12:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "71",
+      "valor": "88",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "60",
+      "valor": "86",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -81,7 +81,7 @@
     },
     {
       "label": "15-12",
-      "valor": 71.0
+      "valor": 88.0
     }
   ],
   "cumplimiento": [
@@ -181,7 +181,7 @@
     },
     {
       "label": "DIC",
-      "valor": 991.0
+      "valor": 1008.0
     }
   ],
   "promedio_ruta": [
@@ -199,11 +199,11 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 201.0
+      "valor": 202.0
     },
     {
       "label": "ESTAFETA",
-      "valor": 103.0
+      "valor": 104.0
     },
     {
       "label": "SITRANS",
@@ -329,12 +329,12 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1824",
-      "porcentaje": "26.2 %"
+      "total": "1838",
+      "porcentaje": "26.4 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1732",
+      "total": "1734",
       "porcentaje": "24.9 %"
     },
     {
@@ -349,7 +349,7 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "641",
+      "total": "642",
       "porcentaje": "9.2 %"
     }
   ],
@@ -357,16 +357,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "78",
-      "unidades": "3139",
-      "ordenes": "19"
+      "tareas": "92",
+      "unidades": "3187",
+      "ordenes": "23"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "71",
-      "unidades": "11059",
-      "ordenes": "7"
+      "tareas": "73",
+      "unidades": "11077",
+      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -420,9 +420,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "3",
-      "unidades": "403",
-      "ordenes": "3"
+      "tareas": "4",
+      "unidades": "413",
+      "ordenes": "4"
     }
   ],
   "ocupacion": [
@@ -485,9 +485,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "194",
-      "disponibles": "215",
-      "porcentaje": "47.4 %"
+      "ocupadas": "195",
+      "disponibles": "214",
+      "porcentaje": "47.7 %"
     }
   ]
 }

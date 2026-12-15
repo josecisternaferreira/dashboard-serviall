@@ -1,19 +1,19 @@
 {
-  "timestamp": "15/12/2026 12:00",
+  "timestamp": "15/12/2026 12:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "5",
+      "valor": "8",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "135",
+      "valor": "148",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.5 %",
+      "valor": "88.4 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "1",
+      "valor": "7",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "18",
+      "valor": "21",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "208",
+      "valor": "213",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "15-12",
-      "valor": 135.0
+      "valor": 148.0
     }
   ],
   "cumplimiento": [
@@ -135,7 +135,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.8
+      "valor": 87.7
     }
   ],
   "picking_mensual": [
@@ -185,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1641.0
+      "valor": 1654.0
     }
   ],
   "promedio_ruta": [
@@ -203,7 +203,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 309.0
+      "valor": 310.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -289,7 +289,7 @@
     },
     {
       "label": "DIC",
-      "valor": 633.0
+      "valor": 636.0
     }
   ],
   "fillrate_mensual": [
@@ -345,13 +345,13 @@
   "top5_operadores": [
     {
       "operador": "FREYNER ESTUPIÑAN",
-      "total": "2064",
+      "total": "2067",
       "porcentaje": "20.1 %"
     },
     {
       "operador": "DIEGO GANDO",
       "total": "1757",
-      "porcentaje": "17.1 %"
+      "porcentaje": "17.0 %"
     },
     {
       "operador": "MATIAS TORRES",
@@ -360,28 +360,28 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1439",
+      "total": "1444",
       "porcentaje": "14.0 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1198",
-      "porcentaje": "11.6 %"
+      "total": "1203",
+      "porcentaje": "11.7 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "194",
-      "unidades": "9174",
+      "tareas": "199",
+      "unidades": "9463",
       "ordenes": "52"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "165",
-      "unidades": "11643",
+      "tareas": "170",
+      "unidades": "11774",
       "ordenes": "58"
     },
     {
@@ -390,6 +390,13 @@
       "tareas": "7",
       "unidades": "39",
       "ordenes": "6"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
+      "usuario": "FESTUPIÑAN",
+      "tareas": "3",
+      "unidades": "55",
+      "ordenes": "2"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -439,9 +446,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "896",
-      "disponibles": "178",
-      "porcentaje": "83.4 %"
+      "ocupadas": "898",
+      "disponibles": "176",
+      "porcentaje": "83.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -475,9 +482,9 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "153",
-      "disponibles": "87",
-      "porcentaje": "63.8 %"
+      "ocupadas": "152",
+      "disponibles": "88",
+      "porcentaje": "63.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",

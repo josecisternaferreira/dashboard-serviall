@@ -1,19 +1,19 @@
 {
-  "timestamp": "16/12/2026 17:31",
+  "timestamp": "16/12/2026 18:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "54",
+      "valor": "55",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "206",
+      "valor": "234",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "90.6 %",
+      "valor": "90.7 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "68",
+      "valor": "86",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "135",
+      "valor": "137",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "326",
+      "valor": "382",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "16-12",
-      "valor": 206.0
+      "valor": 234.0
     }
   ],
   "cumplimiento": [
@@ -139,7 +139,7 @@
     },
     {
       "label": "DIC",
-      "valor": 90.6
+      "valor": 90.7
     }
   ],
   "picking_mensual": [
@@ -189,13 +189,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1993.0
+      "valor": 2021.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1613.0
+      "valor": 1616.0
     },
     {
       "label": "SITRANS",
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 734.0
+      "valor": 740.0
     }
   ],
   "fillrate_mensual": [
@@ -350,17 +350,17 @@
     {
       "operador": "FREYNER ESTUPIÑAN",
       "total": "1828",
-      "porcentaje": "17.8 %"
+      "porcentaje": "17.7 %"
     },
     {
       "operador": "DIEGO GANDO",
       "total": "1757",
-      "porcentaje": "17.1 %"
+      "porcentaje": "17.0 %"
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1603",
-      "porcentaje": "15.6 %"
+      "total": "1621",
+      "porcentaje": "15.7 %"
     },
     {
       "operador": "MATIAS TORRES",
@@ -369,31 +369,31 @@
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1379",
-      "porcentaje": "13.4 %"
+      "total": "1387",
+      "porcentaje": "13.5 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "375",
-      "unidades": "21035",
-      "ordenes": "113"
+      "tareas": "383",
+      "unidades": "21148",
+      "ordenes": "117"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "329",
-      "unidades": "22395",
+      "tareas": "347",
+      "unidades": "22697",
       "ordenes": "97"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "WCONTRERAS",
-      "tareas": "9",
-      "unidades": "47",
-      "ordenes": "8"
+      "tareas": "11",
+      "unidades": "60",
+      "ordenes": "9"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -450,9 +450,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "885",
-      "disponibles": "189",
-      "porcentaje": "82.4 %"
+      "ocupadas": "887",
+      "disponibles": "187",
+      "porcentaje": "82.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -486,18 +486,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "147",
-      "disponibles": "93",
-      "porcentaje": "61.3 %"
+      "ocupadas": "148",
+      "disponibles": "92",
+      "porcentaje": "61.7 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "485",
-      "disponibles": "208",
-      "porcentaje": "70.0 %"
+      "ocupadas": "486",
+      "disponibles": "207",
+      "porcentaje": "70.1 %"
     }
   ]
 }

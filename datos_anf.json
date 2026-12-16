@@ -1,5 +1,5 @@
 {
-  "timestamp": "16/12/2026 09:15",
+  "timestamp": "16/12/2026 09:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -82,6 +82,10 @@
     {
       "label": "15-12",
       "valor": 158.0
+    },
+    {
+      "label": "16-12",
+      "valor": 1.0
     }
   ],
   "cumplimiento": [
@@ -181,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1078.0
+      "valor": 1079.0
     }
   ],
   "promedio_ruta": [
@@ -344,7 +348,7 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "639",
+      "total": "640",
       "porcentaje": "9.9 %"
     },
     {
@@ -420,9 +424,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "8",
-      "unidades": "619",
-      "ordenes": "7"
+      "tareas": "9",
+      "unidades": "621",
+      "ordenes": "8"
     }
   ],
   "ocupacion": [

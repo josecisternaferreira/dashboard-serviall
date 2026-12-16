@@ -1,5 +1,5 @@
 {
-  "timestamp": "16/12/2026 12:46",
+  "timestamp": "16/12/2026 13:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "54",
+      "valor": "58",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "64",
+      "valor": "72",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "16-12",
-      "valor": 54.0
+      "valor": 58.0
     }
   ],
   "cumplimiento": [
@@ -185,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1132.0
+      "valor": 1136.0
     }
   ],
   "promedio_ruta": [
@@ -277,7 +277,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1436.0
+      "valor": 1437.0
     }
   ],
   "fillrate_mensual": [
@@ -343,7 +343,7 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "718",
+      "total": "720",
       "porcentaje": "11.0 %"
     },
     {
@@ -389,22 +389,22 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "42",
-      "unidades": "1372",
-      "ordenes": "24"
+      "tareas": "44",
+      "unidades": "1402",
+      "ordenes": "25"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "AAVALOS",
+      "tareas": "37",
+      "unidades": "7440",
+      "ordenes": "12"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
       "tareas": "36",
       "unidades": "2542",
-      "ordenes": "10"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "AAVALOS",
-      "tareas": "35",
-      "unidades": "7388",
       "ordenes": "10"
     },
     {
@@ -489,9 +489,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "198",
-      "disponibles": "211",
-      "porcentaje": "48.4 %"
+      "ocupadas": "196",
+      "disponibles": "213",
+      "porcentaje": "47.9 %"
     }
   ]
 }

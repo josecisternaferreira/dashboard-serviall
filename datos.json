@@ -1,14 +1,14 @@
 {
-  "timestamp": "16/12/2026 09:31",
+  "timestamp": "16/12/2026 10:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "1",
+      "valor": "2",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "11",
+      "valor": "26",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "11",
+      "valor": "15",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "6",
+      "valor": "13",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "4",
+      "valor": "30",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "16-12",
-      "valor": 11.0
+      "valor": 26.0
     }
   ],
   "cumplimiento": [
@@ -189,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1796.0
+      "valor": 1811.0
     }
   ],
   "promedio_ruta": [
@@ -199,7 +199,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 408.0
+      "valor": 409.0
     },
     {
       "label": "AGUNSA",
@@ -364,12 +364,12 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1521",
+      "total": "1529",
       "porcentaje": "15.1 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1267",
+      "total": "1274",
       "porcentaje": "12.6 %"
     }
   ],
@@ -377,16 +377,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "263",
-      "unidades": "16858",
-      "ordenes": "68"
+      "tareas": "270",
+      "unidades": "16939",
+      "ordenes": "71"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "247",
-      "unidades": "15904",
-      "ordenes": "65"
+      "tareas": "255",
+      "unidades": "16557",
+      "ordenes": "71"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -486,18 +486,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "147",
-      "disponibles": "93",
-      "porcentaje": "61.3 %"
+      "ocupadas": "148",
+      "disponibles": "92",
+      "porcentaje": "61.7 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "486",
-      "disponibles": "207",
-      "porcentaje": "70.1 %"
+      "ocupadas": "490",
+      "disponibles": "203",
+      "porcentaje": "70.7 %"
     }
   ]
 }

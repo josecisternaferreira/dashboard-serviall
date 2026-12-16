@@ -1,14 +1,14 @@
 {
-  "timestamp": "16/12/2026 19:00",
+  "timestamp": "16/12/2026 19:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "56",
+      "valor": "60",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "246",
+      "valor": "252",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "titulo": "FILL_RATE_MES_ACTUAL",
-      "valor": "99.6 %",
+      "valor": "99.7 %",
       "subtitulo": "FILLRATE MES ACTUAL - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "86",
+      "valor": "88",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "147",
+      "valor": "151",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "388",
+      "valor": "394",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "16-12",
-      "valor": 246.0
+      "valor": 252.0
     }
   ],
   "cumplimiento": [
@@ -189,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2033.0
+      "valor": 2039.0
     }
   ],
   "promedio_ruta": [
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 740.0
+      "valor": 741.0
     }
   ],
   "fillrate_mensual": [
@@ -369,7 +369,7 @@
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1399",
+      "total": "1405",
       "porcentaje": "13.6 %"
     }
   ],
@@ -377,9 +377,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "395",
-      "unidades": "21573",
-      "ordenes": "124"
+      "tareas": "401",
+      "unidades": "22912",
+      "ordenes": "130"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -495,9 +495,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "488",
-      "disponibles": "205",
-      "porcentaje": "70.4 %"
+      "ocupadas": "490",
+      "disponibles": "203",
+      "porcentaje": "70.7 %"
     }
   ]
 }

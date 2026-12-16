@@ -1,5 +1,5 @@
 {
-  "timestamp": "16/12/2026 16:15",
+  "timestamp": "16/12/2026 17:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "78",
+      "valor": "90",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "90",
+      "valor": "104",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "16-12",
-      "valor": 78.0
+      "valor": 90.0
     }
   ],
   "cumplimiento": [
@@ -185,13 +185,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1156.0
+      "valor": 1168.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1010.0
+      "valor": 1011.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -199,7 +199,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 252.0
+      "valor": 253.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -338,8 +338,8 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1607",
-      "porcentaje": "24.5 %"
+      "total": "1614",
+      "porcentaje": "24.6 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -368,9 +368,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "105",
-      "unidades": "14019",
+      "tareas": "112",
+      "unidades": "14974",
       "ordenes": "13"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "AAVALOS",
+      "tareas": "50",
+      "unidades": "7918",
+      "ordenes": "19"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -385,13 +392,6 @@
       "tareas": "46",
       "unidades": "8061",
       "ordenes": "15"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "AAVALOS",
-      "tareas": "45",
-      "unidades": "7614",
-      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -453,9 +453,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1095",
-      "disponibles": "244",
-      "porcentaje": "81.8 %"
+      "ocupadas": "1090",
+      "disponibles": "249",
+      "porcentaje": "81.4 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

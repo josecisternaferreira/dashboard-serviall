@@ -1,14 +1,14 @@
 {
-  "timestamp": "16/12/2026 18:31",
+  "timestamp": "16/12/2026 19:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "55",
+      "valor": "56",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "242",
+      "valor": "246",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "137",
+      "valor": "147",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "386",
+      "valor": "388",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "16-12",
-      "valor": 242.0
+      "valor": 246.0
     }
   ],
   "cumplimiento": [
@@ -189,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2029.0
+      "valor": 2033.0
     }
   ],
   "promedio_ruta": [
@@ -369,17 +369,17 @@
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1395",
-      "porcentaje": "13.5 %"
+      "total": "1399",
+      "porcentaje": "13.6 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "391",
-      "unidades": "21530",
-      "ordenes": "120"
+      "tareas": "395",
+      "unidades": "21573",
+      "ordenes": "124"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -495,9 +495,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "487",
-      "disponibles": "206",
-      "porcentaje": "70.3 %"
+      "ocupadas": "488",
+      "disponibles": "205",
+      "porcentaje": "70.4 %"
     }
   ]
 }

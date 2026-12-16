@@ -1,5 +1,5 @@
 {
-  "timestamp": "16/12/2026 17:16",
+  "timestamp": "16/12/2026 17:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "90",
+      "valor": "107",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "96.2 %",
+      "valor": "96.3 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "104",
+      "valor": "132",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -85,7 +85,7 @@
     },
     {
       "label": "16-12",
-      "valor": 90.0
+      "valor": 107.0
     }
   ],
   "cumplimiento": [
@@ -135,7 +135,7 @@
     },
     {
       "label": "DIC",
-      "valor": 96.2
+      "valor": 96.3
     }
   ],
   "picking_mensual": [
@@ -185,7 +185,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1168.0
+      "valor": 1185.0
     }
   ],
   "promedio_ruta": [
@@ -203,7 +203,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 203.0
+      "valor": 204.0
     },
     {
       "label": "ESTAFETA",
@@ -277,7 +277,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1438.0
+      "valor": 1440.0
     }
   ],
   "fillrate_mensual": [
@@ -334,22 +334,22 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "1623",
-      "porcentaje": "24.7 %"
+      "porcentaje": "24.6 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1614",
+      "total": "1618",
       "porcentaje": "24.6 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "720",
+      "total": "723",
       "porcentaje": "11.0 %"
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "678",
-      "porcentaje": "10.3 %"
+      "total": "688",
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "LUIS ARDILES",
@@ -360,6 +360,13 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "116",
+      "unidades": "15179",
+      "ordenes": "13"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
       "tareas": "114",
       "unidades": "7304",
@@ -367,10 +374,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "112",
-      "unidades": "14974",
-      "ordenes": "13"
+      "usuario": "YRINCON",
+      "tareas": "57",
+      "unidades": "3254",
+      "ordenes": "15"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -381,10 +388,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
+      "usuario": "OROJAS",
       "tareas": "47",
-      "unidades": "3230",
-      "ordenes": "13"
+      "unidades": "1461",
+      "ordenes": "27"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -399,13 +406,6 @@
       "tareas": "45",
       "unidades": "5647",
       "ordenes": "6"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "44",
-      "unidades": "1402",
-      "ordenes": "25"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

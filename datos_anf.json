@@ -1,5 +1,5 @@
 {
-  "timestamp": "17/12/2026 13:15",
+  "timestamp": "17/12/2026 13:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "100",
+      "valor": "107",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "111",
+      "valor": "112",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "17-12",
-      "valor": 100.0
+      "valor": 107.0
     }
   ],
   "cumplimiento": [
@@ -189,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1288.0
+      "valor": 1295.0
     }
   ],
   "promedio_ruta": [
@@ -334,33 +334,7 @@
       "valor": 99.4
     }
   ],
-  "top5_operadores": [
-    {
-      "operador": "ZOAR CARVAJAL",
-      "total": "1627",
-      "porcentaje": "24.3 %"
-    },
-    {
-      "operador": "LESLIE CARRIZO",
-      "total": "1623",
-      "porcentaje": "24.3 %"
-    },
-    {
-      "operador": "OSCAR ROJAS",
-      "total": "726",
-      "porcentaje": "10.9 %"
-    },
-    {
-      "operador": "YEIMY RINCON",
-      "total": "708",
-      "porcentaje": "10.6 %"
-    },
-    {
-      "operador": "LUIS ARDILES",
-      "total": "601",
-      "porcentaje": "9.0 %"
-    }
-  ],
+  "top5_operadores": [],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -379,9 +353,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "77",
-      "unidades": "3446",
-      "ordenes": "26"
+      "tareas": "78",
+      "unidades": "3596",
+      "ordenes": "27"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -428,9 +402,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JBARRERA",
-      "tareas": "14",
-      "unidades": "3347",
-      "ordenes": "9"
+      "tareas": "20",
+      "unidades": "3407",
+      "ordenes": "10"
     }
   ],
   "ocupacion": [
@@ -493,9 +467,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "201",
-      "disponibles": "208",
-      "porcentaje": "49.1 %"
+      "ocupadas": "200",
+      "disponibles": "209",
+      "porcentaje": "48.9 %"
     }
   ]
 }

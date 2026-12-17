@@ -1,5 +1,5 @@
 {
-  "timestamp": "17/12/2026 11:45",
+  "timestamp": "17/12/2026 12:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "87",
+      "valor": "96",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "1",
+      "valor": "3",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "96",
+      "valor": "100",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "17-12",
-      "valor": 87.0
+      "valor": 96.0
     }
   ],
   "cumplimiento": [
@@ -189,13 +189,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1275.0
+      "valor": 1284.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1014.0
+      "valor": 1015.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -207,7 +207,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 207.0
+      "valor": 208.0
     },
     {
       "label": "ESTAFETA",
@@ -338,7 +338,7 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1627",
-      "porcentaje": "24.4 %"
+      "porcentaje": "24.3 %"
     },
     {
       "operador": "LESLIE CARRIZO",
@@ -385,17 +385,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "MGARCIA",
+      "tareas": "58",
+      "unidades": "7747",
+      "ordenes": "8"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
       "tareas": "56",
       "unidades": "8178",
       "ordenes": "20"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "MGARCIA",
-      "tareas": "51",
-      "unidades": "7298",
-      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -407,8 +407,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
-      "tareas": "47",
-      "unidades": "3185",
+      "tareas": "49",
+      "unidades": "3235",
       "ordenes": "3"
     },
     {

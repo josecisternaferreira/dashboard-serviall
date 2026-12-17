@@ -1,5 +1,5 @@
 {
-  "timestamp": "17/12/2026 09:00",
+  "timestamp": "17/12/2026 09:30",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "90.5 %",
+      "valor": "90.6 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "2",
+      "valor": "17",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "2",
+      "valor": "17",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "20",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -90,6 +90,10 @@
     {
       "label": "16-12",
       "valor": 259.0
+    },
+    {
+      "label": "17-12",
+      "valor": 10.0
     }
   ],
   "cumplimiento": [
@@ -139,7 +143,7 @@
     },
     {
       "label": "DIC",
-      "valor": 90.5
+      "valor": 90.6
     }
   ],
   "picking_mensual": [
@@ -189,7 +193,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2046.0
+      "valor": 2056.0
     }
   ],
   "promedio_ruta": [
@@ -293,7 +297,7 @@
     },
     {
       "label": "DIC",
-      "valor": 751.0
+      "valor": 752.0
     }
   ],
   "fillrate_mensual": [
@@ -359,17 +363,17 @@
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1621",
-      "porcentaje": "15.7 %"
+      "total": "1630",
+      "porcentaje": "15.8 %"
     },
     {
       "operador": "MATIAS TORRES",
       "total": "1566",
-      "porcentaje": "15.2 %"
+      "porcentaje": "15.1 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1412",
+      "total": "1413",
       "porcentaje": "13.7 %"
     }
   ],
@@ -377,15 +381,15 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "408",
-      "unidades": "23797",
-      "ordenes": "130"
+      "tareas": "409",
+      "unidades": "23840",
+      "ordenes": "131"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "347",
-      "unidades": "22697",
+      "tareas": "356",
+      "unidades": "23455",
       "ordenes": "97"
     },
     {
@@ -450,9 +454,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "887",
-      "disponibles": "187",
-      "porcentaje": "82.6 %"
+      "ocupadas": "885",
+      "disponibles": "189",
+      "porcentaje": "82.4 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -495,9 +499,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "490",
-      "disponibles": "203",
-      "porcentaje": "70.7 %"
+      "ocupadas": "477",
+      "disponibles": "216",
+      "porcentaje": "68.8 %"
     }
   ]
 }

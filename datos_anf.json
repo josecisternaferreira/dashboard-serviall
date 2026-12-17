@@ -1,5 +1,5 @@
 {
-  "timestamp": "17/12/2026 16:16",
+  "timestamp": "17/12/2026 16:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "162",
+      "valor": "167",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "180",
+      "valor": "184",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -89,7 +89,7 @@
     },
     {
       "label": "17-12",
-      "valor": 162.0
+      "valor": 167.0
     }
   ],
   "cumplimiento": [
@@ -189,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1350.0
+      "valor": 1355.0
     }
   ],
   "promedio_ruta": [
@@ -406,6 +406,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "MPRADO",
+      "tareas": "55",
+      "unidades": "7584",
+      "ordenes": "11"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
       "tareas": "51",
       "unidades": "3285",
@@ -417,13 +424,6 @@
       "tareas": "50",
       "unidades": "7918",
       "ordenes": "19"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "MPRADO",
-      "tareas": "50",
-      "unidades": "6824",
-      "ordenes": "9"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

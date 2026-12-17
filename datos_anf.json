@@ -1,5 +1,5 @@
 {
-  "timestamp": "17/12/2026 08:15",
+  "timestamp": "17/12/2026 09:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "2",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -86,6 +86,10 @@
     {
       "label": "16-12",
       "valor": 110.0
+    },
+    {
+      "label": "17-12",
+      "valor": 1.0
     }
   ],
   "cumplimiento": [
@@ -185,7 +189,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1188.0
+      "valor": 1189.0
     }
   ],
   "promedio_ruta": [
@@ -338,7 +342,7 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1621",
+      "total": "1622",
       "porcentaje": "24.6 %"
     },
     {
@@ -361,8 +365,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "119",
-      "unidades": "15248",
+      "tareas": "120",
+      "unidades": "15348",
       "ordenes": "13"
     },
     {

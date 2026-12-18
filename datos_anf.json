@@ -1,5 +1,5 @@
 {
-  "timestamp": "18/12/2026 12:45",
+  "timestamp": "18/12/2026 13:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "37",
+      "valor": "46",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "68",
+      "valor": "84",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -93,7 +93,7 @@
     },
     {
       "label": "18-12",
-      "valor": 37.0
+      "valor": 46.0
     }
   ],
   "cumplimiento": [
@@ -193,13 +193,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1398.0
+      "valor": 1407.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1019.0
+      "valor": 1020.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -341,13 +341,13 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1641",
-      "porcentaje": "24.1 %"
+      "total": "1650",
+      "porcentaje": "24.2 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1636",
-      "porcentaje": "24.1 %"
+      "porcentaje": "24.0 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -368,17 +368,17 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LCARRIZO",
+      "tareas": "141",
+      "unidades": "10614",
+      "ordenes": "33"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
       "tareas": "134",
       "unidades": "16797",
       "ordenes": "17"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LCARRIZO",
-      "tareas": "132",
-      "unidades": "9424",
-      "ordenes": "33"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

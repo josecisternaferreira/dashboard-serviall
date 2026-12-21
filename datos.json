@@ -1,5 +1,5 @@
 {
-  "timestamp": "21/12/2026 16:01",
+  "timestamp": "21/12/2026 16:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "322",
+      "valor": "329",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "93",
+      "valor": "100",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "441",
+      "valor": "450",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -97,7 +97,7 @@
     },
     {
       "label": "21-12",
-      "valor": 322.0
+      "valor": 329.0
     }
   ],
   "cumplimiento": [
@@ -197,7 +197,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2478.0
+      "valor": 2485.0
     }
   ],
   "promedio_ruta": [
@@ -207,7 +207,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 420.0
+      "valor": 421.0
     },
     {
       "label": "AGUNSA",
@@ -301,7 +301,7 @@
     },
     {
       "label": "DIC",
-      "valor": 973.0
+      "valor": 974.0
     }
   ],
   "fillrate_mensual": [
@@ -385,16 +385,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "91",
-      "unidades": "6714",
-      "ordenes": "47"
+      "tareas": "95",
+      "unidades": "6849",
+      "ordenes": "51"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "77",
-      "unidades": "1730",
-      "ordenes": "23"
+      "tareas": "80",
+      "unidades": "2620",
+      "ordenes": "26"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -508,18 +508,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "240",
-      "ocupadas": "163",
-      "disponibles": "77",
-      "porcentaje": "67.9 %"
+      "ocupadas": "166",
+      "disponibles": "74",
+      "porcentaje": "69.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "475",
-      "disponibles": "218",
-      "porcentaje": "68.5 %"
+      "ocupadas": "477",
+      "disponibles": "216",
+      "porcentaje": "68.8 %"
     }
   ]
 }

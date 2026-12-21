@@ -1,9 +1,9 @@
 {
-  "timestamp": "21/12/2026 18:01",
+  "timestamp": "21/12/2026 19:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "59",
+      "valor": "62",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "110",
+      "valor": "121",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "156",
+      "valor": "163",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "500",
+      "valor": "482",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -301,7 +301,7 @@
     },
     {
       "label": "DIC",
-      "valor": 988.0
+      "valor": 993.0
     }
   ],
   "fillrate_mensual": [
@@ -472,18 +472,18 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1074",
-      "ocupadas": "887",
-      "disponibles": "187",
-      "porcentaje": "82.6 %"
+      "ocupadas": "886",
+      "disponibles": "188",
+      "porcentaje": "82.5 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "41",
-      "ocupadas": "33",
-      "disponibles": "8",
-      "porcentaje": "80.5 %"
+      "ocupadas": "32",
+      "disponibles": "9",
+      "porcentaje": "78.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -517,9 +517,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "484",
-      "disponibles": "209",
-      "porcentaje": "69.8 %"
+      "ocupadas": "464",
+      "disponibles": "229",
+      "porcentaje": "67.0 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 09:15",
+  "timestamp": "22/12/2026 09:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "6",
+      "valor": "34",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "94.4 %",
+      "valor": "93.6 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "8",
+      "valor": "16",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 6.0
+      "valor": 34.0
     }
   ],
   "cumplimiento": [
@@ -151,7 +151,7 @@
     },
     {
       "label": "DIC",
-      "valor": 94.4
+      "valor": 93.6
     }
   ],
   "picking_mensual": [
@@ -201,7 +201,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1574.0
+      "valor": 1602.0
     }
   ],
   "promedio_ruta": [
@@ -211,7 +211,7 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 278.0
+      "valor": 279.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -223,7 +223,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 110.0
+      "valor": 112.0
     },
     {
       "label": "SITRANS",
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1477.0
+      "valor": 1484.0
     }
   ],
   "fillrate_mensual": [
@@ -348,24 +348,24 @@
   ],
   "top5_operadores": [
     {
-      "operador": "ZOAR CARVAJAL",
-      "total": "1648",
-      "porcentaje": "23.9 %"
+      "operador": "LESLIE CARRIZO",
+      "total": "1652",
+      "porcentaje": "23.8 %"
     },
     {
-      "operador": "LESLIE CARRIZO",
-      "total": "1637",
-      "porcentaje": "23.7 %"
+      "operador": "ZOAR CARVAJAL",
+      "total": "1648",
+      "porcentaje": "23.8 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "743",
+      "total": "751",
       "porcentaje": "10.8 %"
     },
     {
       "operador": "YEIMY RINCON",
       "total": "722",
-      "porcentaje": "10.5 %"
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "LUIS ARDILES",
@@ -376,10 +376,24 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LCARRIZO",
+      "tareas": "40",
+      "unidades": "2676",
+      "ordenes": "13"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
       "tareas": "34",
       "unidades": "2353",
       "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "JRODO",
+      "tareas": "29",
+      "unidades": "1329",
+      "ordenes": "3"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -390,24 +404,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LCARRIZO",
-      "tareas": "26",
-      "unidades": "1038",
-      "ordenes": "13"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JRODO",
-      "tareas": "25",
-      "unidades": "1321",
-      "ordenes": "2"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
-      "tareas": "22",
-      "unidades": "2093",
-      "ordenes": "9"
+      "tareas": "23",
+      "unidades": "2117",
+      "ordenes": "10"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -418,17 +418,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
+      "tareas": "15",
+      "unidades": "211",
+      "ordenes": "9"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
       "tareas": "8",
       "unidades": "966",
       "ordenes": "7"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "7",
-      "unidades": "22",
-      "ordenes": "5"
     }
   ],
   "ocupacion": [
@@ -491,9 +491,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "193",
-      "disponibles": "216",
-      "porcentaje": "47.2 %"
+      "ocupadas": "194",
+      "disponibles": "215",
+      "porcentaje": "47.4 %"
     }
   ]
 }

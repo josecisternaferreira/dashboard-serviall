@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 11:01",
+  "timestamp": "22/12/2026 11:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "6",
+      "valor": "9",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 6.0
+      "valor": 9.0
     }
   ],
   "cumplimiento": [
@@ -201,7 +201,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2508.0
+      "valor": 2511.0
     }
   ],
   "promedio_ruta": [
@@ -305,7 +305,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1021.0
+      "valor": 1026.0
     }
   ],
   "fillrate_mensual": [
@@ -377,7 +377,7 @@
     {
       "operador": "MATIAS TORRES",
       "total": "1536",
-      "porcentaje": "14.4 %"
+      "porcentaje": "14.3 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
@@ -438,9 +438,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "WCONTRERAS",
-      "tareas": "5",
-      "unidades": "138",
-      "ordenes": "4"
+      "tareas": "8",
+      "unidades": "48338",
+      "ordenes": "6"
     }
   ],
   "ocupacion": [
@@ -521,9 +521,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "470",
-      "disponibles": "223",
-      "porcentaje": "67.8 %"
+      "ocupadas": "471",
+      "disponibles": "222",
+      "porcentaje": "68.0 %"
     }
   ]
 }

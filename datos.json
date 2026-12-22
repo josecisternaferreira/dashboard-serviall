@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 10:31",
+  "timestamp": "22/12/2026 11:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "5",
+      "valor": "6",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "90.9 %",
+      "valor": "90.4 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "13",
+      "valor": "14",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 5.0
+      "valor": 6.0
     }
   ],
   "cumplimiento": [
@@ -151,7 +151,7 @@
     },
     {
       "label": "DIC",
-      "valor": 90.9
+      "valor": 90.4
     }
   ],
   "picking_mensual": [
@@ -201,7 +201,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2507.0
+      "valor": 2508.0
     }
   ],
   "promedio_ruta": [
@@ -305,7 +305,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1014.0
+      "valor": 1021.0
     }
   ],
   "fillrate_mensual": [
@@ -438,9 +438,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "WCONTRERAS",
-      "tareas": "4",
-      "unidades": "134",
-      "ordenes": "3"
+      "tareas": "5",
+      "unidades": "138",
+      "ordenes": "4"
     }
   ],
   "ocupacion": [
@@ -521,9 +521,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "469",
-      "disponibles": "224",
-      "porcentaje": "67.7 %"
+      "ocupadas": "470",
+      "disponibles": "223",
+      "porcentaje": "67.8 %"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "timestamp": "22/12/2026 10:46",
+  "timestamp": "22/12/2026 11:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "ASN RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "90",
+      "valor": "98",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "93.8 %",
+      "valor": "93.9 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "1",
+      "valor": "26",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "100",
+      "valor": "114",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 90.0
+      "valor": 98.0
     }
   ],
   "cumplimiento": [
@@ -151,7 +151,7 @@
     },
     {
       "label": "DIC",
-      "valor": 93.8
+      "valor": 93.9
     }
   ],
   "picking_mensual": [
@@ -201,13 +201,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1658.0
+      "valor": 1666.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1027.0
+      "valor": 1028.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1491.0
+      "valor": 1492.0
     }
   ],
   "fillrate_mensual": [
@@ -360,7 +360,7 @@
     {
       "operador": "OSCAR ROJAS",
       "total": "752",
-      "porcentaje": "10.8 %"
+      "porcentaje": "10.7 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -369,8 +369,8 @@
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "630",
-      "porcentaje": "9.0 %"
+      "total": "637",
+      "porcentaje": "9.1 %"
     }
   ],
   "semana_actual": [
@@ -384,8 +384,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
-      "tareas": "50",
-      "unidades": "2391",
+      "tareas": "51",
+      "unidades": "2641",
       "ordenes": "3"
     },
     {
@@ -394,6 +394,13 @@
       "tareas": "34",
       "unidades": "2353",
       "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "32",
+      "unidades": "2908",
+      "ordenes": "9"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -408,13 +415,6 @@
       "tareas": "27",
       "unidades": "2729",
       "ordenes": "4"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "25",
-      "unidades": "1759",
-      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 14:45",
+  "timestamp": "22/12/2026 15:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "199",
+      "valor": "210",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "220",
+      "valor": "240",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 199.0
+      "valor": 210.0
     }
   ],
   "cumplimiento": [
@@ -201,13 +201,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1767.0
+      "valor": 1778.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1033.0
+      "valor": 1034.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1506.0
+      "valor": 1507.0
     }
   ],
   "fillrate_mensual": [
@@ -355,7 +355,7 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1673",
-      "porcentaje": "23.6 %"
+      "porcentaje": "23.5 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -425,6 +425,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ACID",
+      "tareas": "11",
+      "unidades": "3059",
+      "ordenes": "1"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
       "tareas": "9",
       "unidades": "967",
@@ -432,17 +439,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ACID",
-      "tareas": "7",
-      "unidades": "2820",
-      "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "KHENAO",
-      "tareas": "1",
-      "unidades": "10",
-      "ordenes": "1"
+      "tareas": "8",
+      "unidades": "183",
+      "ordenes": "7"
     }
   ],
   "ocupacion": [

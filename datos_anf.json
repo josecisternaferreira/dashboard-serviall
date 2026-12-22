@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 11:16",
+  "timestamp": "22/12/2026 12:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "98",
+      "valor": "174",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "15",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "114",
+      "valor": "192",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 98.0
+      "valor": 174.0
     }
   ],
   "cumplimiento": [
@@ -201,13 +201,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1666.0
+      "valor": 1742.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1028.0
+      "valor": 1032.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -219,11 +219,11 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 212.0
+      "valor": 213.0
     },
     {
       "label": "ESTAFETA",
-      "valor": 116.0
+      "valor": 117.0
     },
     {
       "label": "SITRANS",
@@ -293,7 +293,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1492.0
+      "valor": 1493.0
     }
   ],
   "fillrate_mensual": [
@@ -349,44 +349,58 @@
   "top5_operadores": [
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1676",
-      "porcentaje": "24.0 %"
+      "total": "1690",
+      "porcentaje": "23.9 %"
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1648",
+      "total": "1666",
       "porcentaje": "23.6 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "752",
-      "porcentaje": "10.7 %"
+      "porcentaje": "10.6 %"
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "722",
-      "porcentaje": "10.3 %"
+      "total": "723",
+      "porcentaje": "10.2 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "637",
-      "porcentaje": "9.1 %"
+      "total": "668",
+      "porcentaje": "9.4 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "64",
-      "unidades": "3537",
-      "ordenes": "13"
+      "tareas": "78",
+      "unidades": "3613",
+      "ordenes": "17"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
-      "tareas": "51",
-      "unidades": "2641",
+      "tareas": "63",
+      "unidades": "3964",
       "ordenes": "3"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "63",
+      "unidades": "3672",
+      "ordenes": "10"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "45",
+      "unidades": "4534",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -397,24 +411,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "32",
-      "unidades": "2908",
-      "ordenes": "9"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
       "tareas": "27",
       "unidades": "2795",
       "ordenes": "11"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "27",
-      "unidades": "2729",
-      "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -426,9 +426,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "8",
-      "unidades": "966",
-      "ordenes": "7"
+      "tareas": "9",
+      "unidades": "967",
+      "ordenes": "8"
     }
   ],
   "ocupacion": [
@@ -491,9 +491,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "194",
-      "disponibles": "215",
-      "porcentaje": "47.4 %"
+      "ocupadas": "197",
+      "disponibles": "212",
+      "porcentaje": "48.2 %"
     }
   ]
 }

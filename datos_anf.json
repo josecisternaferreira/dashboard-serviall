@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 12:16",
+  "timestamp": "22/12/2026 12:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "174",
+      "valor": "181",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "192",
+      "valor": "194",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 174.0
+      "valor": 181.0
     }
   ],
   "cumplimiento": [
@@ -201,7 +201,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1742.0
+      "valor": 1749.0
     }
   ],
   "promedio_ruta": [
@@ -354,7 +354,7 @@
     },
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1666",
+      "total": "1670",
       "porcentaje": "23.6 %"
     },
     {
@@ -384,9 +384,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
-      "tareas": "63",
-      "unidades": "3964",
-      "ordenes": "3"
+      "tareas": "65",
+      "unidades": "4006",
+      "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -398,8 +398,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "45",
-      "unidades": "4534",
+      "tareas": "49",
+      "unidades": "4835",
       "ordenes": "5"
     },
     {
@@ -429,6 +429,13 @@
       "tareas": "9",
       "unidades": "967",
       "ordenes": "8"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ACID",
+      "tareas": "1",
+      "unidades": "16",
+      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -491,9 +498,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "197",
-      "disponibles": "212",
-      "porcentaje": "48.2 %"
+      "ocupadas": "198",
+      "disponibles": "211",
+      "porcentaje": "48.4 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "22/12/2026 14:16",
+  "timestamp": "22/12/2026 14:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "198",
+      "valor": "199",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "218",
+      "valor": "220",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -101,7 +101,7 @@
     },
     {
       "label": "22-12",
-      "valor": 198.0
+      "valor": 199.0
     }
   ],
   "cumplimiento": [
@@ -201,7 +201,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1766.0
+      "valor": 1767.0
     }
   ],
   "promedio_ruta": [
@@ -436,6 +436,13 @@
       "tareas": "7",
       "unidades": "2820",
       "ordenes": "1"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "KHENAO",
+      "tareas": "1",
+      "unidades": "10",
+      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -462,9 +469,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1075",
-      "disponibles": "264",
-      "porcentaje": "80.3 %"
+      "ocupadas": "1074",
+      "disponibles": "265",
+      "porcentaje": "80.2 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -498,9 +505,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "198",
-      "disponibles": "211",
-      "porcentaje": "48.4 %"
+      "ocupadas": "196",
+      "disponibles": "213",
+      "porcentaje": "47.9 %"
     }
   ]
 }

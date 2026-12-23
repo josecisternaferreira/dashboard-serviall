@@ -1,5 +1,5 @@
 {
-  "timestamp": "23/12/2026 08:31",
+  "timestamp": "23/12/2026 09:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "6",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -102,6 +102,10 @@
     {
       "label": "22-12",
       "valor": 48.0
+    },
+    {
+      "label": "23-12",
+      "valor": 6.0
     }
   ],
   "cumplimiento": [
@@ -201,7 +205,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2550.0
+      "valor": 2556.0
     }
   ],
   "promedio_ruta": [
@@ -211,7 +215,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 421.0
+      "valor": 422.0
     },
     {
       "label": "AGUNSA",
@@ -389,9 +393,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "132",
-      "unidades": "7692",
-      "ordenes": "74"
+      "tareas": "138",
+      "unidades": "8222",
+      "ordenes": "76"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -521,9 +525,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "693",
-      "ocupadas": "472",
-      "disponibles": "221",
-      "porcentaje": "68.1 %"
+      "ocupadas": "473",
+      "disponibles": "220",
+      "porcentaje": "68.3 %"
     }
   ]
 }

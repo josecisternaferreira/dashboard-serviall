@@ -1,14 +1,14 @@
 {
-  "timestamp": "23/12/2026 10:31",
+  "timestamp": "23/12/2026 11:02",
   "kpis": [
     {
-      "titulo": "TOTAL_ASN_HOY",
-      "valor": "0",
-      "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
+      "titulo": "",
+      "valor": "",
+      "subtitulo": ""
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "57",
+      "valor": "62",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -22,9 +22,9 @@
       "subtitulo": "FILLRATE MES ACTUAL - BODEGA SANTIAGO"
     },
     {
-      "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
-      "valor": "2.6 días",
-      "subtitulo": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD SANTIAGO"
+      "titulo": "",
+      "valor": "",
+      "subtitulo": ""
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "1",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "66",
+      "valor": "72",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -105,7 +105,7 @@
     },
     {
       "label": "23-12",
-      "valor": 57.0
+      "valor": 62.0
     }
   ],
   "cumplimiento": [
@@ -158,110 +158,8 @@
       "valor": 88.5
     }
   ],
-  "picking_mensual": [
-    {
-      "label": "ENE",
-      "valor": 3388.0
-    },
-    {
-      "label": "FEB",
-      "valor": 2168.0
-    },
-    {
-      "label": "MAR",
-      "valor": 2799.0
-    },
-    {
-      "label": "ABR",
-      "valor": 3828.0
-    },
-    {
-      "label": "MAY",
-      "valor": 2970.0
-    },
-    {
-      "label": "JUN",
-      "valor": 3136.0
-    },
-    {
-      "label": "JUL",
-      "valor": 3069.0
-    },
-    {
-      "label": "AGO",
-      "valor": 3087.0
-    },
-    {
-      "label": "SEP",
-      "valor": 3231.0
-    },
-    {
-      "label": "OCT",
-      "valor": 3597.0
-    },
-    {
-      "label": "NOV",
-      "valor": 3261.0
-    },
-    {
-      "label": "DIC",
-      "valor": 2607.0
-    }
-  ],
-  "promedio_ruta": [
-    {
-      "label": "CONSOLIDADO",
-      "valor": 1634.0
-    },
-    {
-      "label": "SITRANS",
-      "valor": 422.0
-    },
-    {
-      "label": "AGUNSA",
-      "valor": 392.0
-    },
-    {
-      "label": "ESTAFETA",
-      "valor": 322.0
-    },
-    {
-      "label": "CLIENTE RETIRA",
-      "valor": 107.0
-    },
-    {
-      "label": "DESPACHO-CLIENTE",
-      "valor": 88.0
-    },
-    {
-      "label": "ENEA-FINNING",
-      "valor": 79.0
-    },
-    {
-      "label": "REPO. MULTINIVEL",
-      "valor": 37.0
-    },
-    {
-      "label": "REPOSICION",
-      "valor": 19.0
-    },
-    {
-      "label": "LOBOZA-FINNING",
-      "valor": 15.0
-    },
-    {
-      "label": "SQM_MRP",
-      "valor": 4.0
-    },
-    {
-      "label": "STARKEN",
-      "valor": 2.0
-    },
-    {
-      "label": "VARMONTT",
-      "valor": 1.0
-    }
-  ],
+  "picking_mensual": [],
+  "promedio_ruta": [],
   "despachos_mes": [
     {
       "label": "ENE",
@@ -312,222 +210,8 @@
       "valor": 1079.0
     }
   ],
-  "fillrate_mensual": [
-    {
-      "label": "ENE",
-      "valor": 100.0
-    },
-    {
-      "label": "FEB",
-      "valor": 100.0
-    },
-    {
-      "label": "MAR",
-      "valor": 100.0
-    },
-    {
-      "label": "ABR",
-      "valor": 100.0
-    },
-    {
-      "label": "MAY",
-      "valor": 100.0
-    },
-    {
-      "label": "JUN",
-      "valor": 100.0
-    },
-    {
-      "label": "JUL",
-      "valor": 100.0
-    },
-    {
-      "label": "AGO",
-      "valor": 100.0
-    },
-    {
-      "label": "SEP",
-      "valor": 100.0
-    },
-    {
-      "label": "OCT",
-      "valor": 99.9
-    },
-    {
-      "label": "NOV",
-      "valor": 100.0
-    },
-    {
-      "label": "DIC",
-      "valor": 99.7
-    }
-  ],
-  "top5_operadores": [
-    {
-      "operador": "DIEGO GANDO",
-      "total": "1783",
-      "porcentaje": "17.4 %"
-    },
-    {
-      "operador": "LUCIANO ALFARO",
-      "total": "1720",
-      "porcentaje": "16.8 %"
-    },
-    {
-      "operador": "CRISTHOFER CORTEZ",
-      "total": "1498",
-      "porcentaje": "14.6 %"
-    },
-    {
-      "operador": "FREYNER ESTUPIÑAN",
-      "total": "1468",
-      "porcentaje": "14.3 %"
-    },
-    {
-      "operador": "MATIAS TORRES",
-      "total": "1349",
-      "porcentaje": "13.2 %"
-    }
-  ],
-  "semana_actual": [
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "JMELGAR",
-      "tareas": "181",
-      "unidades": "8793",
-      "ordenes": "80"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "LSAEZ",
-      "tareas": "96",
-      "unidades": "2709",
-      "ordenes": "33"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "LALFARO",
-      "tareas": "50",
-      "unidades": "1558",
-      "ordenes": "27"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "CCORTEZ",
-      "tareas": "32",
-      "unidades": "863",
-      "ordenes": "22"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "FESTUPIÑAN",
-      "tareas": "29",
-      "unidades": "2589",
-      "ordenes": "12"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "DGANDO",
-      "tareas": "27",
-      "unidades": "1568",
-      "ordenes": "13"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "WCONTRERAS",
-      "tareas": "22",
-      "unidades": "48697",
-      "ordenes": "17"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "MTORRES",
-      "tareas": "14",
-      "unidades": "3061",
-      "ordenes": "4"
-    }
-  ],
-  "ocupacion": [
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-CANTI",
-      "tipo": "ACTIVO",
-      "total": "19",
-      "ocupadas": "12",
-      "disponibles": "7",
-      "porcentaje": "63.2 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-CONSIG",
-      "tipo": "ACTIVO",
-      "total": "118",
-      "ocupadas": "32",
-      "disponibles": "86",
-      "porcentaje": "27.1 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-CONSIG",
-      "tipo": "RESERVA",
-      "total": "18",
-      "ocupadas": "12",
-      "disponibles": "6",
-      "porcentaje": "66.7 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-MULTI",
-      "tipo": "ACTIVO",
-      "total": "1077",
-      "ocupadas": "889",
-      "disponibles": "188",
-      "porcentaje": "82.5 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-MULTI",
-      "tipo": "RESERVA",
-      "total": "41",
-      "ocupadas": "33",
-      "disponibles": "8",
-      "porcentaje": "80.5 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-PISO",
-      "tipo": "PISO",
-      "total": "2",
-      "ocupadas": "2",
-      "disponibles": "0",
-      "porcentaje": "100.0 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-PTF",
-      "tipo": "PLATAFORMA",
-      "total": "1",
-      "ocupadas": "1",
-      "disponibles": "0",
-      "porcentaje": "100.0 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-RACK",
-      "tipo": "ACTIVO",
-      "total": "240",
-      "ocupadas": "175",
-      "disponibles": "65",
-      "porcentaje": "72.9 %"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "area": "Z-RACK",
-      "tipo": "RESERVA",
-      "total": "693",
-      "ocupadas": "481",
-      "disponibles": "212",
-      "porcentaje": "69.4 %"
-    }
-  ]
+  "fillrate_mensual": [],
+  "top5_operadores": [],
+  "semana_actual": [],
+  "ocupacion": []
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "23/12/2026 09:16",
+  "timestamp": "23/12/2026 10:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "15",
+      "valor": "71",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "93.4 %",
+      "valor": "91.9 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "20",
+      "valor": "90",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -105,7 +105,7 @@
     },
     {
       "label": "23-12",
-      "valor": 15.0
+      "valor": 71.0
     }
   ],
   "cumplimiento": [
@@ -155,7 +155,7 @@
     },
     {
       "label": "DIC",
-      "valor": 93.4
+      "valor": 91.9
     }
   ],
   "picking_mensual": [
@@ -205,13 +205,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1816.0
+      "valor": 1872.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1034.0
+      "valor": 1036.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -219,11 +219,11 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 255.0
+      "valor": 258.0
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 213.0
+      "valor": 214.0
     },
     {
       "label": "ESTAFETA",
@@ -297,7 +297,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1508.0
+      "valor": 1514.0
     }
   ],
   "fillrate_mensual": [
@@ -353,44 +353,51 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1616",
+      "total": "1628",
       "porcentaje": "23.6 %"
     },
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1611",
-      "porcentaje": "23.6 %"
+      "total": "1619",
+      "porcentaje": "23.5 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "689",
-      "porcentaje": "10.1 %"
+      "porcentaje": "10.0 %"
     },
     {
       "operador": "YEIMY RINCON",
       "total": "675",
-      "porcentaje": "9.9 %"
+      "porcentaje": "9.8 %"
     },
     {
       "operador": "LUIS ARDILES",
       "total": "650",
-      "porcentaje": "9.5 %"
+      "porcentaje": "9.4 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LCARRIZO",
-      "tareas": "85",
-      "unidades": "3631",
-      "ordenes": "18"
+      "usuario": "JRODO",
+      "tareas": "94",
+      "unidades": "6414",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JRODO",
-      "tareas": "80",
-      "unidades": "5829",
-      "ordenes": "5"
+      "usuario": "LCARRIZO",
+      "tareas": "93",
+      "unidades": "5176",
+      "ordenes": "22"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "69",
+      "unidades": "5951",
+      "ordenes": "7"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -401,10 +408,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "57",
-      "unidades": "5051",
-      "ordenes": "6"
+      "usuario": "AAVALOS",
+      "tareas": "42",
+      "unidades": "3437",
+      "ordenes": "15"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -412,13 +419,6 @@
       "tareas": "34",
       "unidades": "2353",
       "ordenes": "2"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "AAVALOS",
-      "tareas": "29",
-      "unidades": "2996",
-      "ordenes": "13"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -473,9 +473,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1074",
-      "disponibles": "265",
-      "porcentaje": "80.2 %"
+      "ocupadas": "1073",
+      "disponibles": "266",
+      "porcentaje": "80.1 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

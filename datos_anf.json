@@ -1,5 +1,5 @@
 {
-  "timestamp": "24/12/2026 10:46",
+  "timestamp": "24/12/2026 11:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "10",
+      "valor": "22",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "17",
+      "valor": "18",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "19",
+      "valor": "20",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "12",
+      "valor": "36",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -109,7 +109,7 @@
     },
     {
       "label": "24-12",
-      "valor": 10.0
+      "valor": 22.0
     }
   ],
   "cumplimiento": [
@@ -209,7 +209,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1943.0
+      "valor": 1955.0
     }
   ],
   "promedio_ruta": [
@@ -219,7 +219,7 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 279.0
+      "valor": 280.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -301,7 +301,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1552.0
+      "valor": 1553.0
     }
   ],
   "fillrate_mensual": [
@@ -358,21 +358,21 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1649",
-      "porcentaje": "23.7 %"
+      "porcentaje": "23.6 %"
     },
     {
       "operador": "LESLIE CARRIZO",
       "total": "1619",
-      "porcentaje": "23.3 %"
-    },
-    {
-      "operador": "YEIMY RINCON",
-      "total": "696",
-      "porcentaje": "10.0 %"
+      "porcentaje": "23.2 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "694",
+      "total": "705",
+      "porcentaje": "10.1 %"
+    },
+    {
+      "operador": "YEIMY RINCON",
+      "total": "697",
       "porcentaje": "10.0 %"
     },
     {
@@ -419,6 +419,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
+      "tareas": "35",
+      "unidades": "403",
+      "ordenes": "18"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "MGARCIA",
       "tareas": "34",
       "unidades": "2353",
@@ -427,16 +434,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "31",
-      "unidades": "6717",
-      "ordenes": "18"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "24",
-      "unidades": "265",
-      "ordenes": "16"
+      "tareas": "32",
+      "unidades": "6720",
+      "ordenes": "19"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

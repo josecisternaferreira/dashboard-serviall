@@ -1,5 +1,5 @@
 {
-  "timestamp": "24/12/2026 09:31",
+  "timestamp": "24/12/2026 10:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "1",
+      "valor": "10",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "6",
+      "valor": "8",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "13",
+      "valor": "14",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "16",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -109,7 +109,7 @@
     },
     {
       "label": "24-12",
-      "valor": 1.0
+      "valor": 10.0
     }
   ],
   "cumplimiento": [
@@ -209,7 +209,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2768.0
+      "valor": 2777.0
     }
   ],
   "promedio_ruta": [
@@ -390,16 +390,16 @@
     {
       "operador": "MATIAS TORRES",
       "total": "1349",
-      "porcentaje": "13.0 %"
+      "porcentaje": "12.9 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "278",
-      "unidades": "13539",
-      "ordenes": "127"
+      "tareas": "287",
+      "unidades": "13686",
+      "ordenes": "131"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -456,55 +456,55 @@
       "region": "BODEGA SANTIAGO",
       "area": "Z-CANTI",
       "tipo": "ACTIVO",
-      "total": "19",
+      "total": "23",
       "ocupadas": "12",
-      "disponibles": "7",
-      "porcentaje": "63.2 %"
+      "disponibles": "11",
+      "porcentaje": "52.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-CONSIG",
       "tipo": "ACTIVO",
       "total": "118",
-      "ocupadas": "32",
-      "disponibles": "86",
-      "porcentaje": "27.1 %"
+      "ocupadas": "33",
+      "disponibles": "85",
+      "porcentaje": "28.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "18",
-      "ocupadas": "14",
-      "disponibles": "4",
-      "porcentaje": "77.8 %"
+      "ocupadas": "15",
+      "disponibles": "3",
+      "porcentaje": "83.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
-      "total": "1094",
-      "ocupadas": "873",
-      "disponibles": "221",
-      "porcentaje": "79.8 %"
+      "total": "1709",
+      "ocupadas": "879",
+      "disponibles": "830",
+      "porcentaje": "51.4 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "RESERVA",
-      "total": "46",
+      "total": "42",
       "ocupadas": "33",
-      "disponibles": "13",
-      "porcentaje": "71.7 %"
+      "disponibles": "9",
+      "porcentaje": "78.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-PISO",
       "tipo": "PISO",
-      "total": "2",
+      "total": "4",
       "ocupadas": "2",
-      "disponibles": "0",
-      "porcentaje": "100.0 %"
+      "disponibles": "2",
+      "porcentaje": "50.0 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -519,19 +519,19 @@
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "ACTIVO",
-      "total": "240",
+      "total": "598",
       "ocupadas": "175",
-      "disponibles": "65",
-      "porcentaje": "72.9 %"
+      "disponibles": "423",
+      "porcentaje": "29.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
-      "total": "693",
+      "total": "1270",
       "ocupadas": "491",
-      "disponibles": "202",
-      "porcentaje": "70.9 %"
+      "disponibles": "779",
+      "porcentaje": "38.7 %"
     }
   ]
 }

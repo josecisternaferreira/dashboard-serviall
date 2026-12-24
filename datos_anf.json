@@ -1,5 +1,5 @@
 {
-  "timestamp": "24/12/2026 11:16",
+  "timestamp": "24/12/2026 11:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "22",
+      "valor": "39",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "93.0 %",
+      "valor": "93.2 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "18",
+      "valor": "23",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "20",
+      "valor": "25",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "36",
+      "valor": "80",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -109,7 +109,7 @@
     },
     {
       "label": "24-12",
-      "valor": 22.0
+      "valor": 39.0
     }
   ],
   "cumplimiento": [
@@ -159,7 +159,7 @@
     },
     {
       "label": "DIC",
-      "valor": 93.0
+      "valor": 93.2
     }
   ],
   "picking_mensual": [
@@ -209,7 +209,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1955.0
+      "valor": 1972.0
     }
   ],
   "promedio_ruta": [
@@ -219,7 +219,7 @@
     },
     {
       "label": "DESPACHO-CLIENTE",
-      "valor": 280.0
+      "valor": 281.0
     },
     {
       "label": "SUCURSAL.FINNING",
@@ -301,7 +301,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1553.0
+      "valor": 1558.0
     }
   ],
   "fillrate_mensual": [
@@ -367,8 +367,8 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "705",
-      "porcentaje": "10.1 %"
+      "total": "713",
+      "porcentaje": "10.2 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -420,9 +420,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "35",
-      "unidades": "403",
-      "ordenes": "18"
+      "tareas": "43",
+      "unidades": "619",
+      "ordenes": "19"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -440,17 +440,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "JBARRERA",
+      "tareas": "26",
+      "unidades": "5638",
+      "ordenes": "16"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "ACID",
       "tareas": "21",
       "unidades": "4920",
       "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JBARRERA",
-      "tareas": "18",
-      "unidades": "5582",
-      "ordenes": "11"
     }
   ],
   "ocupacion": [
@@ -477,9 +477,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1078",
-      "disponibles": "261",
-      "porcentaje": "80.5 %"
+      "ocupadas": "1079",
+      "disponibles": "260",
+      "porcentaje": "80.6 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

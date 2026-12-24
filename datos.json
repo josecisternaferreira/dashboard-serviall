@@ -1,5 +1,5 @@
 {
-  "timestamp": "24/12/2026 11:01",
+  "timestamp": "24/12/2026 11:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -13,7 +13,7 @@
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "88.7 %",
+      "valor": "88.8 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "10",
+      "valor": "11",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "20",
+      "valor": "30",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -159,7 +159,7 @@
     },
     {
       "label": "DIC",
-      "valor": 88.7
+      "valor": 88.8
     }
   ],
   "picking_mensual": [
@@ -313,7 +313,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1160.0
+      "valor": 1168.0
     }
   ],
   "fillrate_mensual": [
@@ -475,9 +475,9 @@
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "18",
-      "ocupadas": "15",
-      "disponibles": "3",
-      "porcentaje": "83.3 %"
+      "ocupadas": "12",
+      "disponibles": "6",
+      "porcentaje": "66.7 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -529,9 +529,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "495",
-      "disponibles": "775",
-      "porcentaje": "39.0 %"
+      "ocupadas": "498",
+      "disponibles": "772",
+      "porcentaje": "39.2 %"
     }
   ]
 }

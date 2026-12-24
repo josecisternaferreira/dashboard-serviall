@@ -1,5 +1,5 @@
 {
-  "timestamp": "24/12/2026 07:45",
+  "timestamp": "24/12/2026 08:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "12",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -106,6 +106,10 @@
     {
       "label": "23-12",
       "valor": 132.0
+    },
+    {
+      "label": "24-12",
+      "valor": 10.0
     }
   ],
   "cumplimiento": [
@@ -205,7 +209,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1933.0
+      "valor": 1943.0
     }
   ],
   "promedio_ruta": [
@@ -219,7 +223,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 258.0
+      "valor": 259.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -362,14 +366,14 @@
       "porcentaje": "23.3 %"
     },
     {
-      "operador": "OSCAR ROJAS",
-      "total": "694",
+      "operador": "YEIMY RINCON",
+      "total": "696",
       "porcentaje": "10.0 %"
     },
     {
-      "operador": "YEIMY RINCON",
-      "total": "686",
-      "porcentaje": "9.9 %"
+      "operador": "OSCAR ROJAS",
+      "total": "694",
+      "porcentaje": "10.0 %"
     },
     {
       "operador": "LUIS ARDILES",
@@ -422,6 +426,13 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "YRINCON",
+      "tareas": "31",
+      "unidades": "6717",
+      "ordenes": "18"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
       "tareas": "24",
       "unidades": "265",
@@ -433,13 +444,6 @@
       "tareas": "21",
       "unidades": "4920",
       "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
-      "tareas": "21",
-      "unidades": "4216",
-      "ordenes": "14"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

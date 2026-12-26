@@ -1,5 +1,5 @@
 {
-  "timestamp": "26/12/2026 09:46",
+  "timestamp": "26/12/2026 10:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "8",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -110,6 +110,10 @@
     {
       "label": "24-12",
       "valor": 39.0
+    },
+    {
+      "label": "26-12",
+      "valor": 10.0
     }
   ],
   "cumplimiento": [
@@ -209,13 +213,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1972.0
+      "valor": 1982.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1039.0
+      "valor": 1040.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -363,7 +367,7 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "1619",
-      "porcentaje": "23.2 %"
+      "porcentaje": "23.1 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -377,8 +381,8 @@
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "650",
-      "porcentaje": "9.3 %"
+      "total": "660",
+      "porcentaje": "9.4 %"
     }
   ],
   "semana_actual": [
@@ -406,9 +410,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "63",
-      "unidades": "3672",
-      "ordenes": "10"
+      "tareas": "73",
+      "unidades": "3877",
+      "ordenes": "15"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

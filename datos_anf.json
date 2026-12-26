@@ -1,5 +1,5 @@
 {
-  "timestamp": "26/12/2026 10:15",
+  "timestamp": "26/12/2026 10:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "10",
+      "valor": "18",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "8",
+      "valor": "10",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "26-12",
-      "valor": 10.0
+      "valor": 18.0
     }
   ],
   "cumplimiento": [
@@ -213,7 +213,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1982.0
+      "valor": 1990.0
     }
   ],
   "promedio_ruta": [
@@ -362,7 +362,7 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1649",
-      "porcentaje": "23.6 %"
+      "porcentaje": "23.5 %"
     },
     {
       "operador": "LESLIE CARRIZO",
@@ -377,12 +377,12 @@
     {
       "operador": "YEIMY RINCON",
       "total": "697",
-      "porcentaje": "10.0 %"
+      "porcentaje": "9.9 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "660",
-      "porcentaje": "9.4 %"
+      "total": "668",
+      "porcentaje": "9.5 %"
     }
   ],
   "semana_actual": [
@@ -410,9 +410,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "73",
-      "unidades": "3877",
-      "ordenes": "15"
+      "tareas": "81",
+      "unidades": "4058",
+      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -517,9 +517,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "196",
-      "disponibles": "213",
-      "porcentaje": "47.9 %"
+      "ocupadas": "198",
+      "disponibles": "211",
+      "porcentaje": "48.4 %"
     }
   ]
 }

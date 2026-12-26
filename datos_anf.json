@@ -1,5 +1,5 @@
 {
-  "timestamp": "26/12/2026 10:46",
+  "timestamp": "26/12/2026 11:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "18",
+      "valor": "35",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "10",
+      "valor": "39",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "26-12",
-      "valor": 18.0
+      "valor": 35.0
     }
   ],
   "cumplimiento": [
@@ -213,13 +213,13 @@
     },
     {
       "label": "DIC",
-      "valor": 1990.0
+      "valor": 2007.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1040.0
+      "valor": 1041.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -305,7 +305,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1560.0
+      "valor": 1561.0
     }
   ],
   "fillrate_mensual": [
@@ -367,12 +367,12 @@
     {
       "operador": "LESLIE CARRIZO",
       "total": "1619",
-      "porcentaje": "23.1 %"
+      "porcentaje": "23.0 %"
     },
     {
       "operador": "OSCAR ROJAS",
       "total": "713",
-      "porcentaje": "10.2 %"
+      "porcentaje": "10.1 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -381,11 +381,18 @@
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "668",
-      "porcentaje": "9.5 %"
+      "total": "685",
+      "porcentaje": "9.7 %"
     }
   ],
   "semana_actual": [
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "98",
+      "unidades": "4893",
+      "ordenes": "18"
+    },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
@@ -406,13 +413,6 @@
       "tareas": "90",
       "unidades": "9041",
       "ordenes": "8"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "81",
-      "unidades": "4058",
-      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

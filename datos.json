@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 11:01",
+  "timestamp": "28/12/2026 12:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "166",
+      "valor": "297",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "13",
+      "valor": "19",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "10",
+      "valor": "15",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "228",
+      "valor": "423",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "28-12",
-      "valor": 166.0
+      "valor": 297.0
     }
   ],
   "cumplimiento": [
@@ -213,17 +213,17 @@
     },
     {
       "label": "DIC",
-      "valor": 2976.0
+      "valor": 3107.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1648.0
+      "valor": 1657.0
     },
     {
       "label": "SITRANS",
-      "valor": 429.0
+      "valor": 430.0
     },
     {
       "label": "AGUNSA",
@@ -317,7 +317,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1178.0
+      "valor": 1181.0
     }
   ],
   "fillrate_mensual": [
@@ -373,72 +373,72 @@
   "top5_operadores": [
     {
       "operador": "DIEGO GANDO",
-      "total": "1800",
+      "total": "1819",
       "porcentaje": "17.4 %"
     },
     {
       "operador": "LUCIANO ALFARO",
-      "total": "1747",
+      "total": "1763",
       "porcentaje": "16.9 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
-      "total": "1530",
+      "total": "1548",
       "porcentaje": "14.8 %"
     },
     {
-      "operador": "FREYNER ESTUPIÑAN",
-      "total": "1347",
+      "operador": "JUAN DANIEL MELGAR SEGOVIA",
+      "total": "1371",
       "porcentaje": "13.1 %"
     },
     {
-      "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1336",
-      "porcentaje": "13.0 %"
+      "operador": "FREYNER ESTUPIÑAN",
+      "total": "1369",
+      "porcentaje": "13.1 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA SANTIAGO",
-      "usuario": "FESTUPIÑAN",
-      "tareas": "39",
-      "unidades": "1027",
-      "ordenes": "13"
+      "usuario": "JMELGAR",
+      "tareas": "72",
+      "unidades": "3126",
+      "ordenes": "27"
     },
     {
       "region": "BODEGA SANTIAGO",
-      "usuario": "JMELGAR",
-      "tareas": "36",
-      "unidades": "1875",
-      "ordenes": "14"
+      "usuario": "FESTUPIÑAN",
+      "tareas": "61",
+      "unidades": "2019",
+      "ordenes": "23"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
-      "tareas": "31",
-      "unidades": "2276",
-      "ordenes": "11"
+      "tareas": "50",
+      "unidades": "6307",
+      "ordenes": "20"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
-      "tareas": "27",
-      "unidades": "242",
-      "ordenes": "5"
+      "tareas": "43",
+      "unidades": "419",
+      "ordenes": "13"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "DGANDO",
-      "tareas": "17",
-      "unidades": "408",
-      "ordenes": "6"
+      "tareas": "36",
+      "unidades": "2066",
+      "ordenes": "10"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "17",
-      "unidades": "6102",
-      "ordenes": "7"
+      "tareas": "35",
+      "unidades": "6658",
+      "ordenes": "15"
     }
   ],
   "ocupacion": [
@@ -456,27 +456,27 @@
       "area": "Z-CONSIG",
       "tipo": "ACTIVO",
       "total": "118",
-      "ocupadas": "33",
-      "disponibles": "85",
-      "porcentaje": "28.0 %"
+      "ocupadas": "34",
+      "disponibles": "84",
+      "porcentaje": "28.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
-      "total": "18",
+      "total": "78",
       "ocupadas": "12",
-      "disponibles": "6",
-      "porcentaje": "66.7 %"
+      "disponibles": "66",
+      "porcentaje": "15.4 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1709",
-      "ocupadas": "867",
-      "disponibles": "842",
-      "porcentaje": "50.7 %"
+      "ocupadas": "868",
+      "disponibles": "841",
+      "porcentaje": "50.8 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -509,19 +509,19 @@
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "ACTIVO",
-      "total": "598",
+      "total": "591",
       "ocupadas": "167",
-      "disponibles": "431",
-      "porcentaje": "27.9 %"
+      "disponibles": "424",
+      "porcentaje": "28.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
-      "total": "1270",
-      "ocupadas": "476",
-      "disponibles": "794",
-      "porcentaje": "37.5 %"
+      "total": "1277",
+      "ocupadas": "478",
+      "disponibles": "799",
+      "porcentaje": "37.4 %"
     }
   ]
 }

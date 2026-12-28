@@ -1,14 +1,14 @@
 {
-  "timestamp": "28/12/2026 16:01",
+  "timestamp": "28/12/2026 16:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "24",
+      "valor": "26",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "350",
+      "valor": "357",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "39",
+      "valor": "48",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "87",
+      "valor": "96",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "464",
+      "valor": "470",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "28-12",
-      "valor": 350.0
+      "valor": 357.0
     }
   ],
   "cumplimiento": [
@@ -213,13 +213,13 @@
     },
     {
       "label": "DIC",
-      "valor": 3160.0
+      "valor": 3167.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1659.0
+      "valor": 1660.0
     },
     {
       "label": "SITRANS",
@@ -317,7 +317,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1194.0
+      "valor": 1196.0
     }
   ],
   "fillrate_mensual": [
@@ -388,7 +388,7 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1403",
+      "total": "1406",
       "porcentaje": "13.4 %"
     },
     {
@@ -401,9 +401,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "104",
-      "unidades": "9756",
-      "ordenes": "41"
+      "tareas": "107",
+      "unidades": "9841",
+      "ordenes": "43"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -421,17 +421,17 @@
     },
     {
       "region": "BODEGA SANTIAGO",
+      "usuario": "LSAEZ",
+      "tareas": "46",
+      "unidades": "11993",
+      "ordenes": "21"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
       "usuario": "LALFARO",
       "tareas": "43",
       "unidades": "419",
       "ordenes": "13"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "LSAEZ",
-      "tareas": "42",
-      "unidades": "8803",
-      "ordenes": "17"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -533,9 +533,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "489",
-      "disponibles": "781",
-      "porcentaje": "38.5 %"
+      "ocupadas": "497",
+      "disponibles": "773",
+      "porcentaje": "39.1 %"
     }
   ]
 }

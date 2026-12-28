@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 12:16",
+  "timestamp": "28/12/2026 12:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "40",
+      "valor": "44",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "56",
+      "valor": "64",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "28-12",
-      "valor": 40.0
+      "valor": 44.0
     }
   ],
   "cumplimiento": [
@@ -217,13 +217,13 @@
     },
     {
       "label": "DIC",
-      "valor": 2071.0
+      "valor": 2075.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1045.0
+      "valor": 1046.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -247,7 +247,7 @@
     },
     {
       "label": "SQM_MRP",
-      "valor": 73.0
+      "valor": 74.0
     },
     {
       "label": "AGUNSA",
@@ -365,7 +365,7 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1632",
+      "total": "1633",
       "porcentaje": "23.5 %"
     },
     {
@@ -374,14 +374,14 @@
       "porcentaje": "22.1 %"
     },
     {
-      "operador": "LUIS ARDILES",
+      "operador": "OSCAR ROJAS",
       "total": "715",
       "porcentaje": "10.3 %"
     },
     {
-      "operador": "OSCAR ROJAS",
-      "total": "712",
-      "porcentaje": "10.2 %"
+      "operador": "LUIS ARDILES",
+      "total": "715",
+      "porcentaje": "10.3 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -400,8 +400,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "12",
-      "unidades": "3825",
+      "tareas": "13",
+      "unidades": "4125",
       "ordenes": "2"
     },
     {
@@ -417,6 +417,13 @@
       "tareas": "4",
       "unidades": "2004",
       "ordenes": "3"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
+      "tareas": "3",
+      "unidades": "124",
+      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -479,9 +486,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "199",
-      "disponibles": "210",
-      "porcentaje": "48.7 %"
+      "ocupadas": "195",
+      "disponibles": "214",
+      "porcentaje": "47.7 %"
     }
   ]
 }

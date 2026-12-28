@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 14:45",
+  "timestamp": "28/12/2026 15:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "56",
+      "valor": "67",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "80",
+      "valor": "98",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "28-12",
-      "valor": 56.0
+      "valor": 67.0
     }
   ],
   "cumplimiento": [
@@ -217,13 +217,13 @@
     },
     {
       "label": "DIC",
-      "valor": 2087.0
+      "valor": 2098.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1046.0
+      "valor": 1047.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -235,7 +235,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 214.0
+      "valor": 215.0
     },
     {
       "label": "ESTAFETA",
@@ -365,18 +365,18 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1638",
+      "total": "1640",
       "porcentaje": "23.5 %"
     },
     {
       "operador": "LESLIE CARRIZO",
       "total": "1536",
-      "porcentaje": "22.1 %"
+      "porcentaje": "22.0 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "719",
-      "porcentaje": "10.3 %"
+      "total": "728",
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "OSCAR ROJAS",
@@ -386,30 +386,30 @@
     {
       "operador": "YEIMY RINCON",
       "total": "686",
-      "porcentaje": "9.9 %"
+      "porcentaje": "9.8 %"
     }
   ],
   "semana_actual": [
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "20",
+      "unidades": "7348",
+      "ordenes": "3"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "19",
+      "unidades": "1624",
+      "ordenes": "10"
+    },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "AAVALOS",
       "tareas": "18",
       "unidades": "888",
       "ordenes": "5"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "18",
-      "unidades": "6838",
-      "ordenes": "2"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LARDILES",
-      "tareas": "10",
-      "unidades": "1566",
-      "ordenes": "8"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

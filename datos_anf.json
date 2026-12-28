@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 09:16",
+  "timestamp": "28/12/2026 09:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "6",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "10",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "0",
+      "valor": "12",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "12",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -114,6 +114,10 @@
     {
       "label": "26-12",
       "valor": 59.0
+    },
+    {
+      "label": "28-12",
+      "valor": 6.0
     }
   ],
   "cumplimiento": [
@@ -213,13 +217,13 @@
     },
     {
       "label": "DIC",
-      "valor": 2031.0
+      "valor": 2037.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1042.0
+      "valor": 1043.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -361,7 +365,7 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1620",
+      "total": "1623",
       "porcentaje": "23.5 %"
     },
     {
@@ -376,7 +380,7 @@
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "709",
+      "total": "712",
       "porcentaje": "10.3 %"
     },
     {
@@ -387,11 +391,18 @@
   ],
   "semana_actual": [
     {
-      "region": "",
-      "usuario": "",
-      "tareas": "",
-      "unidades": "",
-      "ordenes": ""
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LARDILES",
+      "tareas": "3",
+      "unidades": "625",
+      "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "ZCARVAJAL",
+      "tareas": "3",
+      "unidades": "451",
+      "ordenes": "2"
     }
   ],
   "ocupacion": [
@@ -418,18 +429,18 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1084",
-      "disponibles": "255",
-      "porcentaje": "81.0 %"
+      "ocupadas": "1086",
+      "disponibles": "253",
+      "porcentaje": "81.1 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "26",
-      "ocupadas": "25",
-      "disponibles": "1",
-      "porcentaje": "96.2 %"
+      "ocupadas": "26",
+      "disponibles": "0",
+      "porcentaje": "100.0 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -454,9 +465,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "199",
-      "disponibles": "210",
-      "porcentaje": "48.7 %"
+      "ocupadas": "202",
+      "disponibles": "207",
+      "porcentaje": "49.4 %"
     }
   ]
 }

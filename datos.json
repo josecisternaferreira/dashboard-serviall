@@ -1,14 +1,14 @@
 {
-  "timestamp": "28/12/2026 16:31",
+  "timestamp": "28/12/2026 17:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "26",
+      "valor": "30",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "357",
+      "valor": "380",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "48",
+      "valor": "74",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "96",
+      "valor": "106",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "470",
+      "valor": "502",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "28-12",
-      "valor": 357.0
+      "valor": 380.0
     }
   ],
   "cumplimiento": [
@@ -213,13 +213,13 @@
     },
     {
       "label": "DIC",
-      "valor": 3167.0
+      "valor": 3190.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1660.0
+      "valor": 1661.0
     },
     {
       "label": "SITRANS",
@@ -227,7 +227,7 @@
     },
     {
       "label": "AGUNSA",
-      "valor": 396.0
+      "valor": 397.0
     },
     {
       "label": "ESTAFETA",
@@ -317,7 +317,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1196.0
+      "valor": 1200.0
     }
   ],
   "fillrate_mensual": [
@@ -379,7 +379,7 @@
     {
       "operador": "LUCIANO ALFARO",
       "total": "1763",
-      "porcentaje": "16.8 %"
+      "porcentaje": "16.7 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
@@ -388,8 +388,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1406",
-      "porcentaje": "13.4 %"
+      "total": "1420",
+      "porcentaje": "13.5 %"
     },
     {
       "operador": "FREYNER ESTUPIÑAN",
@@ -401,9 +401,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "107",
-      "unidades": "9841",
-      "ordenes": "43"
+      "tareas": "121",
+      "unidades": "10148",
+      "ordenes": "47"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -414,17 +414,17 @@
     },
     {
       "region": "BODEGA SANTIAGO",
+      "usuario": "LSAEZ",
+      "tareas": "55",
+      "unidades": "12200",
+      "ordenes": "25"
+    },
+    {
+      "region": "BODEGA SANTIAGO",
       "usuario": "CCORTEZ",
       "tareas": "50",
       "unidades": "6307",
       "ordenes": "20"
-    },
-    {
-      "region": "BODEGA SANTIAGO",
-      "usuario": "LSAEZ",
-      "tareas": "46",
-      "unidades": "11993",
-      "ordenes": "21"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -488,18 +488,18 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1709",
-      "ocupadas": "871",
-      "disponibles": "838",
-      "porcentaje": "51.0 %"
+      "ocupadas": "875",
+      "disponibles": "834",
+      "porcentaje": "51.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "42",
-      "ocupadas": "33",
-      "disponibles": "9",
-      "porcentaje": "78.6 %"
+      "ocupadas": "32",
+      "disponibles": "10",
+      "porcentaje": "76.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -533,9 +533,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "497",
-      "disponibles": "773",
-      "porcentaje": "39.1 %"
+      "ocupadas": "498",
+      "disponibles": "772",
+      "porcentaje": "39.2 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 17:31",
+  "timestamp": "28/12/2026 18:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "380",
+      "valor": "398",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "74",
+      "valor": "82",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "502",
+      "valor": "520",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -113,7 +113,7 @@
     },
     {
       "label": "28-12",
-      "valor": 380.0
+      "valor": 398.0
     }
   ],
   "cumplimiento": [
@@ -213,7 +213,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3190.0
+      "valor": 3208.0
     }
   ],
   "promedio_ruta": [
@@ -231,7 +231,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 328.0
+      "valor": 329.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -374,7 +374,7 @@
     {
       "operador": "DIEGO GANDO",
       "total": "1819",
-      "porcentaje": "17.3 %"
+      "porcentaje": "17.2 %"
     },
     {
       "operador": "LUCIANO ALFARO",
@@ -388,8 +388,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1420",
-      "porcentaje": "13.5 %"
+      "total": "1433",
+      "porcentaje": "13.6 %"
     },
     {
       "operador": "FREYNER ESTUPIÑAN",
@@ -401,9 +401,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "121",
-      "unidades": "10148",
-      "ordenes": "47"
+      "tareas": "134",
+      "unidades": "12522",
+      "ordenes": "48"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -415,9 +415,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "55",
-      "unidades": "12200",
-      "ordenes": "25"
+      "tareas": "58",
+      "unidades": "12236",
+      "ordenes": "27"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -443,9 +443,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "WCONTRERAS",
-      "tareas": "13",
-      "unidades": "1538",
-      "ordenes": "7"
+      "tareas": "15",
+      "unidades": "1594",
+      "ordenes": "8"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -497,9 +497,9 @@
       "area": "Z-MULTI",
       "tipo": "RESERVA",
       "total": "42",
-      "ocupadas": "32",
-      "disponibles": "10",
-      "porcentaje": "76.2 %"
+      "ocupadas": "33",
+      "disponibles": "9",
+      "porcentaje": "78.6 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -524,18 +524,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "460",
-      "ocupadas": "160",
-      "disponibles": "300",
-      "porcentaje": "34.8 %"
+      "ocupadas": "162",
+      "disponibles": "298",
+      "porcentaje": "35.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "498",
-      "disponibles": "772",
-      "porcentaje": "39.2 %"
+      "ocupadas": "500",
+      "disponibles": "770",
+      "porcentaje": "39.4 %"
     }
   ]
 }

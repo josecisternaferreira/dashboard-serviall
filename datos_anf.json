@@ -1,5 +1,5 @@
 {
-  "timestamp": "28/12/2026 12:46",
+  "timestamp": "28/12/2026 13:16",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "44",
+      "valor": "51",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "93.2 %",
+      "valor": "93.3 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "64",
+      "valor": "79",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "28-12",
-      "valor": 44.0
+      "valor": 51.0
     }
   ],
   "cumplimiento": [
@@ -167,7 +167,7 @@
     },
     {
       "label": "DIC",
-      "valor": 93.2
+      "valor": 93.3
     }
   ],
   "picking_mensual": [
@@ -217,7 +217,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2075.0
+      "valor": 2082.0
     }
   ],
   "promedio_ruta": [
@@ -309,7 +309,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1561.0
+      "valor": 1565.0
     }
   ],
   "fillrate_mensual": [
@@ -365,7 +365,7 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1633",
+      "total": "1635",
       "porcentaje": "23.5 %"
     },
     {
@@ -375,12 +375,12 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "715",
+      "total": "718",
       "porcentaje": "10.3 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "715",
+      "total": "717",
       "porcentaje": "10.3 %"
     },
     {
@@ -400,15 +400,22 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "13",
-      "unidades": "4125",
+      "tareas": "15",
+      "unidades": "4545",
       "ordenes": "2"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
+      "tareas": "8",
+      "unidades": "1552",
+      "ordenes": "6"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
       "tareas": "6",
-      "unidades": "1350",
+      "unidades": "133",
       "ordenes": "4"
     },
     {
@@ -417,13 +424,6 @@
       "tareas": "4",
       "unidades": "2004",
       "ordenes": "3"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "3",
-      "unidades": "124",
-      "ordenes": "1"
     }
   ],
   "ocupacion": [

@@ -1,5 +1,5 @@
 {
-  "timestamp": "29/12/2026 11:15",
+  "timestamp": "29/12/2026 11:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "50",
+      "valor": "71",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "36",
+      "valor": "68",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -121,7 +121,7 @@
     },
     {
       "label": "29-12",
-      "valor": 50.0
+      "valor": 71.0
     }
   ],
   "cumplimiento": [
@@ -221,13 +221,13 @@
     },
     {
       "label": "DIC",
-      "valor": 2170.0
+      "valor": 2191.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1051.0
+      "valor": 1053.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -235,7 +235,7 @@
     },
     {
       "label": "SUCURSAL.FINNING",
-      "valor": 260.0
+      "valor": 261.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -369,51 +369,51 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1645",
+      "total": "1647",
       "porcentaje": "23.3 %"
     },
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1564",
+      "total": "1568",
       "porcentaje": "22.2 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "756",
-      "porcentaje": "10.7 %"
+      "total": "760",
+      "porcentaje": "10.8 %"
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "721",
-      "porcentaje": "10.2 %"
+      "total": "727",
+      "porcentaje": "10.3 %"
     },
     {
       "operador": "YEIMY RINCON",
       "total": "687",
-      "porcentaje": "9.8 %"
+      "porcentaje": "9.7 %"
     }
   ],
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "47",
-      "unidades": "4619",
-      "ordenes": "32"
+      "tareas": "51",
+      "unidades": "5025",
+      "ordenes": "35"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "28",
-      "unidades": "3228",
+      "tareas": "32",
+      "unidades": "3361",
       "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "25",
-      "unidades": "12148",
-      "ordenes": "3"
+      "tareas": "27",
+      "unidades": "12196",
+      "ordenes": "4"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -425,9 +425,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "9",
-      "unidades": "184",
-      "ordenes": "7"
+      "tareas": "15",
+      "unidades": "197",
+      "ordenes": "10"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "JRODO",
+      "tareas": "6",
+      "unidades": "366",
+      "ordenes": "1"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -435,13 +442,6 @@
       "tareas": "5",
       "unidades": "2012",
       "ordenes": "4"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "JRODO",
-      "tareas": "1",
-      "unidades": "100",
-      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -468,9 +468,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1094",
-      "disponibles": "245",
-      "porcentaje": "81.7 %"
+      "ocupadas": "1091",
+      "disponibles": "248",
+      "porcentaje": "81.5 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -504,9 +504,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "200",
-      "disponibles": "209",
-      "porcentaje": "48.9 %"
+      "ocupadas": "202",
+      "disponibles": "207",
+      "porcentaje": "49.4 %"
     }
   ]
 }

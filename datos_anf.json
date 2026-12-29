@@ -1,5 +1,5 @@
 {
-  "timestamp": "29/12/2026 08:16",
+  "timestamp": "29/12/2026 09:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "3",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -118,6 +118,10 @@
     {
       "label": "28-12",
       "valor": 89.0
+    },
+    {
+      "label": "29-12",
+      "valor": 3.0
     }
   ],
   "cumplimiento": [
@@ -217,7 +221,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2120.0
+      "valor": 2124.0
     }
   ],
   "promedio_ruta": [
@@ -366,16 +370,16 @@
     {
       "operador": "ZOAR CARVAJAL",
       "total": "1641",
-      "porcentaje": "23.5 %"
+      "porcentaje": "23.4 %"
     },
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1538",
+      "total": "1541",
       "porcentaje": "22.0 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "740",
+      "total": "741",
       "porcentaje": "10.6 %"
     },
     {
@@ -393,9 +397,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "31",
-      "unidades": "1898",
-      "ordenes": "19"
+      "tareas": "32",
+      "unidades": "1998",
+      "ordenes": "20"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -420,17 +424,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LCARRIZO",
+      "tareas": "5",
+      "unidades": "787",
+      "ordenes": "2"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
       "tareas": "4",
       "unidades": "2004",
       "ordenes": "3"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LCARRIZO",
-      "tareas": "2",
-      "unidades": "326",
-      "ordenes": "1"
     }
   ],
   "ocupacion": [
@@ -493,9 +497,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "195",
-      "disponibles": "214",
-      "porcentaje": "47.7 %"
+      "ocupadas": "196",
+      "disponibles": "213",
+      "porcentaje": "47.9 %"
     }
   ]
 }

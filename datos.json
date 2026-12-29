@@ -1,5 +1,5 @@
 {
-  "timestamp": "29/12/2026 13:01",
+  "timestamp": "29/12/2026 13:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "54",
+      "valor": "64",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "87.4 %",
+      "valor": "87.2 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "34",
+      "valor": "38",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "56",
+      "valor": "76",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "29-12",
-      "valor": 54.0
+      "valor": 64.0
     }
   ],
   "cumplimiento": [
@@ -167,7 +167,7 @@
     },
     {
       "label": "DIC",
-      "valor": 87.4
+      "valor": 87.2
     }
   ],
   "picking_mensual": [
@@ -217,13 +217,13 @@
     },
     {
       "label": "DIC",
-      "valor": 3262.0
+      "valor": 3272.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1662.0
+      "valor": 1663.0
     },
     {
       "label": "SITRANS",
@@ -321,7 +321,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1228.0
+      "valor": 1230.0
     }
   ],
   "fillrate_mensual": [
@@ -378,7 +378,7 @@
     {
       "operador": "DIEGO GANDO",
       "total": "1819",
-      "porcentaje": "17.2 %"
+      "porcentaje": "17.1 %"
     },
     {
       "operador": "LUCIANO ALFARO",
@@ -392,7 +392,7 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1473",
+      "total": "1478",
       "porcentaje": "13.9 %"
     },
     {
@@ -405,16 +405,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "174",
-      "unidades": "14693",
-      "ordenes": "76"
+      "tareas": "179",
+      "unidades": "14946",
+      "ordenes": "80"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "72",
-      "unidades": "12979",
-      "ordenes": "36"
+      "tareas": "77",
+      "unidades": "13195",
+      "ordenes": "38"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -492,8 +492,8 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1709",
-      "ocupadas": "876",
-      "disponibles": "833",
+      "ocupadas": "877",
+      "disponibles": "832",
       "porcentaje": "51.3 %"
     },
     {
@@ -528,9 +528,9 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "460",
-      "ocupadas": "160",
-      "disponibles": "300",
-      "porcentaje": "34.8 %"
+      "ocupadas": "158",
+      "disponibles": "302",
+      "porcentaje": "34.3 %"
     },
     {
       "region": "BODEGA SANTIAGO",

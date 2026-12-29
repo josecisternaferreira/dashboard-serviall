@@ -1,5 +1,5 @@
 {
-  "timestamp": "29/12/2026 13:31",
+  "timestamp": "29/12/2026 14:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "64",
+      "valor": "73",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "38",
+      "valor": "47",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "76",
+      "valor": "82",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "29-12",
-      "valor": 64.0
+      "valor": 73.0
     }
   ],
   "cumplimiento": [
@@ -217,7 +217,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3272.0
+      "valor": 3281.0
     }
   ],
   "promedio_ruta": [
@@ -321,7 +321,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1230.0
+      "valor": 1231.0
     }
   ],
   "fillrate_mensual": [
@@ -392,8 +392,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1478",
-      "porcentaje": "13.9 %"
+      "total": "1482",
+      "porcentaje": "14.0 %"
     },
     {
       "operador": "FREYNER ESTUPIÑAN",
@@ -405,16 +405,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "179",
-      "unidades": "14946",
-      "ordenes": "80"
+      "tareas": "183",
+      "unidades": "15076",
+      "ordenes": "82"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "77",
-      "unidades": "13195",
-      "ordenes": "38"
+      "tareas": "82",
+      "unidades": "13672",
+      "ordenes": "43"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -483,9 +483,9 @@
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "78",
-      "ocupadas": "14",
-      "disponibles": "64",
-      "porcentaje": "17.9 %"
+      "ocupadas": "16",
+      "disponibles": "62",
+      "porcentaje": "20.5 %"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -537,9 +537,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "505",
-      "disponibles": "765",
-      "porcentaje": "39.8 %"
+      "ocupadas": "511",
+      "disponibles": "759",
+      "porcentaje": "40.2 %"
     }
   ]
 }

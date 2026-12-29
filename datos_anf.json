@@ -1,5 +1,5 @@
 {
-  "timestamp": "29/12/2026 10:16",
+  "timestamp": "29/12/2026 10:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "32",
+      "valor": "37",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "26",
+      "valor": "28",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -121,7 +121,7 @@
     },
     {
       "label": "29-12",
-      "valor": 32.0
+      "valor": 37.0
     }
   ],
   "cumplimiento": [
@@ -221,7 +221,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2152.0
+      "valor": 2157.0
     }
   ],
   "promedio_ruta": [
@@ -374,12 +374,12 @@
     },
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1555",
+      "total": "1556",
       "porcentaje": "22.1 %"
     },
     {
       "operador": "LUIS ARDILES",
-      "total": "750",
+      "total": "753",
       "porcentaje": "10.7 %"
     },
     {
@@ -397,9 +397,16 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "LARDILES",
-      "tareas": "41",
-      "unidades": "2671",
-      "ordenes": "28"
+      "tareas": "44",
+      "unidades": "2729",
+      "ordenes": "29"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "AAVALOS",
+      "tareas": "24",
+      "unidades": "2980",
+      "ordenes": "6"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -410,17 +417,10 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "AAVALOS",
-      "tareas": "23",
-      "unidades": "2180",
-      "ordenes": "6"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
-      "tareas": "19",
-      "unidades": "2095",
-      "ordenes": "2"
+      "tareas": "20",
+      "unidades": "2225",
+      "ordenes": "3"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -497,9 +497,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "197",
-      "disponibles": "212",
-      "porcentaje": "48.2 %"
+      "ocupadas": "198",
+      "disponibles": "211",
+      "porcentaje": "48.4 %"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "timestamp": "29/12/2026 17:31",
+  "timestamp": "29/12/2026 18:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "31",
+      "valor": "32",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "139",
+      "valor": "155",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "86.6 %",
+      "valor": "86.3 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "78",
+      "valor": "79",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "93",
+      "valor": "94",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "192",
+      "valor": "215",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -117,7 +117,7 @@
     },
     {
       "label": "29-12",
-      "valor": 139.0
+      "valor": 155.0
     }
   ],
   "cumplimiento": [
@@ -167,7 +167,7 @@
     },
     {
       "label": "DIC",
-      "valor": 86.6
+      "valor": 86.3
     }
   ],
   "picking_mensual": [
@@ -217,7 +217,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3347.0
+      "valor": 3363.0
     }
   ],
   "promedio_ruta": [
@@ -239,7 +239,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 110.0
+      "valor": 111.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -321,7 +321,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1249.0
+      "valor": 1254.0
     }
   ],
   "fillrate_mensual": [
@@ -392,8 +392,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1528",
-      "porcentaje": "14.3 %"
+      "total": "1537",
+      "porcentaje": "14.4 %"
     },
     {
       "operador": "FREYNER ESTUPIÑAN",
@@ -405,16 +405,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "229",
-      "unidades": "17317",
+      "tareas": "238",
+      "unidades": "17596",
       "ordenes": "92"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "102",
-      "unidades": "14686",
-      "ordenes": "47"
+      "tareas": "109",
+      "unidades": "14802",
+      "ordenes": "48"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -537,9 +537,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "495",
-      "disponibles": "775",
-      "porcentaje": "39.0 %"
+      "ocupadas": "498",
+      "disponibles": "772",
+      "porcentaje": "39.2 %"
     }
   ]
 }

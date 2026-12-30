@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 09:45",
+  "timestamp": "30/12/2026 10:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "9",
+      "valor": "15",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "2",
+      "valor": "5",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "2",
+      "valor": "4",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - LA NEGRA"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "16",
+      "valor": "28",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "label": "30-12",
-      "valor": 9.0
+      "valor": 15.0
     }
   ],
   "cumplimiento": [
@@ -225,7 +225,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2326.0
+      "valor": 2332.0
     }
   ],
   "promedio_ruta": [
@@ -243,7 +243,7 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 217.0
+      "valor": 218.0
     },
     {
       "label": "ESTAFETA",
@@ -388,8 +388,8 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "692",
-      "porcentaje": "10.2 %"
+      "total": "698",
+      "porcentaje": "10.3 %"
     },
     {
       "operador": "YEIMY RINCON",
@@ -422,8 +422,8 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "45",
-      "unidades": "1411",
+      "tareas": "51",
+      "unidades": "1472",
       "ordenes": "16"
     },
     {
@@ -486,9 +486,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1081",
-      "disponibles": "258",
-      "porcentaje": "80.7 %"
+      "ocupadas": "1075",
+      "disponibles": "264",
+      "porcentaje": "80.3 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -522,9 +522,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "198",
-      "disponibles": "211",
-      "porcentaje": "48.4 %"
+      "ocupadas": "195",
+      "disponibles": "214",
+      "porcentaje": "47.7 %"
     }
   ]
 }

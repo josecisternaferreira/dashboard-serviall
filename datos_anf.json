@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 10:15",
+  "timestamp": "30/12/2026 10:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "15",
+      "valor": "28",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "28",
+      "valor": "46",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "label": "30-12",
-      "valor": 15.0
+      "valor": 28.0
     }
   ],
   "cumplimiento": [
@@ -225,7 +225,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2332.0
+      "valor": 2345.0
     }
   ],
   "promedio_ruta": [
@@ -243,11 +243,11 @@
     },
     {
       "label": "CLIENTE RETIRA",
-      "valor": 218.0
+      "valor": 219.0
     },
     {
       "label": "ESTAFETA",
-      "valor": 119.0
+      "valor": 120.0
     },
     {
       "label": "SITRANS",
@@ -373,22 +373,22 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1552",
+      "total": "1555",
       "porcentaje": "22.9 %"
     },
     {
       "operador": "LESLIE CARRIZO",
-      "total": "1462",
-      "porcentaje": "21.6 %"
+      "total": "1463",
+      "porcentaje": "21.5 %"
+    },
+    {
+      "operador": "OSCAR ROJAS",
+      "total": "707",
+      "porcentaje": "10.4 %"
     },
     {
       "operador": "LUIS ARDILES",
       "total": "699",
-      "porcentaje": "10.3 %"
-    },
-    {
-      "operador": "OSCAR ROJAS",
-      "total": "698",
       "porcentaje": "10.3 %"
     },
     {
@@ -400,17 +400,24 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "LCARRIZO",
-      "tareas": "58",
-      "unidades": "5002",
-      "ordenes": "4"
+      "usuario": "ZCARVAJAL",
+      "tareas": "61",
+      "unidades": "22613",
+      "ordenes": "10"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
-      "usuario": "ZCARVAJAL",
-      "tareas": "58",
-      "unidades": "22483",
-      "ordenes": "7"
+      "usuario": "OROJAS",
+      "tareas": "60",
+      "unidades": "1538",
+      "ordenes": "16"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
+      "usuario": "LCARRIZO",
+      "tareas": "59",
+      "unidades": "5003",
+      "ordenes": "5"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -418,13 +425,6 @@
       "tareas": "51",
       "unidades": "5025",
       "ordenes": "35"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "51",
-      "unidades": "1472",
-      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

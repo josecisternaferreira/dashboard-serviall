@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 12:15",
+  "timestamp": "30/12/2026 12:46",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "31",
+      "valor": "34",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "label": "30-12",
-      "valor": 31.0
+      "valor": 34.0
     }
   ],
   "cumplimiento": [
@@ -225,7 +225,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2348.0
+      "valor": 2351.0
     }
   ],
   "promedio_ruta": [
@@ -373,7 +373,7 @@
   "top5_operadores": [
     {
       "operador": "ZOAR CARVAJAL",
-      "total": "1557",
+      "total": "1558",
       "porcentaje": "22.9 %"
     },
     {
@@ -393,7 +393,7 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "665",
+      "total": "667",
       "porcentaje": "9.8 %"
     }
   ],
@@ -401,9 +401,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "ZCARVAJAL",
-      "tareas": "63",
-      "unidades": "22620",
-      "ordenes": "12"
+      "tareas": "64",
+      "unidades": "22624",
+      "ordenes": "13"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -450,9 +450,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "YRINCON",
-      "tareas": "8",
-      "unidades": "2079",
-      "ordenes": "7"
+      "tareas": "10",
+      "unidades": "2148",
+      "ordenes": "9"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -522,9 +522,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "196",
-      "disponibles": "213",
-      "porcentaje": "47.9 %"
+      "ocupadas": "194",
+      "disponibles": "215",
+      "porcentaje": "47.4 %"
     }
   ]
 }

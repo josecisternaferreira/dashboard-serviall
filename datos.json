@@ -1,19 +1,19 @@
 {
-  "timestamp": "30/12/2026 14:31",
+  "timestamp": "30/12/2026 15:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "5",
+      "valor": "9",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "116",
+      "valor": "125",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "85.7 %",
+      "valor": "85.6 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "11",
+      "valor": "16",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "146",
+      "valor": "160",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -121,7 +121,7 @@
     },
     {
       "label": "30-12",
-      "valor": 116.0
+      "valor": 125.0
     }
   ],
   "cumplimiento": [
@@ -171,7 +171,7 @@
     },
     {
       "label": "DIC",
-      "valor": 85.7
+      "valor": 85.6
     }
   ],
   "picking_mensual": [
@@ -221,7 +221,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3514.0
+      "valor": 3523.0
     }
   ],
   "promedio_ruta": [
@@ -239,7 +239,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 332.0
+      "valor": 333.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -325,7 +325,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1287.0
+      "valor": 1299.0
     }
   ],
   "fillrate_mensual": [
@@ -386,13 +386,13 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1634",
-      "porcentaje": "15.8 %"
+      "total": "1639",
+      "porcentaje": "15.9 %"
     },
     {
       "operador": "DIEGO GANDO",
       "total": "1554",
-      "porcentaje": "15.1 %"
+      "porcentaje": "15.0 %"
     },
     {
       "operador": "CRISTHOFER CORTEZ",
@@ -409,16 +409,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "335",
-      "unidades": "22375",
-      "ordenes": "116"
+      "tareas": "340",
+      "unidades": "22825",
+      "ordenes": "119"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "162",
-      "unidades": "19017",
-      "ordenes": "71"
+      "tareas": "166",
+      "unidades": "19139",
+      "ordenes": "73"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -487,9 +487,9 @@
       "area": "Z-CONSIG",
       "tipo": "RESERVA",
       "total": "78",
-      "ocupadas": "14",
-      "disponibles": "64",
-      "porcentaje": "17.9 %"
+      "ocupadas": "15",
+      "disponibles": "63",
+      "porcentaje": "19.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",

@@ -1,14 +1,14 @@
 {
-  "timestamp": "30/12/2026 13:31",
+  "timestamp": "30/12/2026 14:31",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
-      "valor": "4",
+      "valor": "5",
       "subtitulo": "ASN RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "80",
+      "valor": "116",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "16",
+      "valor": "19",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_RECEPCIONADAS_HOY",
-      "valor": "8",
+      "valor": "11",
       "subtitulo": "LINEAS RECEPCIONADAS HOY - SANTIAGO"
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "108",
+      "valor": "146",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -121,7 +121,7 @@
     },
     {
       "label": "30-12",
-      "valor": 80.0
+      "valor": 116.0
     }
   ],
   "cumplimiento": [
@@ -221,13 +221,13 @@
     },
     {
       "label": "DIC",
-      "valor": 3478.0
+      "valor": 3514.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "CONSOLIDADO",
-      "valor": 1675.0
+      "valor": 1676.0
     },
     {
       "label": "SITRANS",
@@ -239,7 +239,7 @@
     },
     {
       "label": "ESTAFETA",
-      "valor": 330.0
+      "valor": 332.0
     },
     {
       "label": "CLIENTE RETIRA",
@@ -325,7 +325,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1279.0
+      "valor": 1287.0
     }
   ],
   "fillrate_mensual": [
@@ -386,8 +386,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1608",
-      "porcentaje": "15.6 %"
+      "total": "1634",
+      "porcentaje": "15.8 %"
     },
     {
       "operador": "DIEGO GANDO",
@@ -397,7 +397,7 @@
     {
       "operador": "CRISTHOFER CORTEZ",
       "total": "1548",
-      "porcentaje": "15.1 %"
+      "porcentaje": "15.0 %"
     },
     {
       "operador": "FREYNER ESTUPIÑAN",
@@ -409,16 +409,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "309",
-      "unidades": "21761",
+      "tareas": "335",
+      "unidades": "22375",
       "ordenes": "116"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "152",
-      "unidades": "18725",
-      "ordenes": "67"
+      "tareas": "162",
+      "unidades": "19017",
+      "ordenes": "71"
     },
     {
       "region": "BODEGA SANTIAGO",
@@ -541,9 +541,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "492",
-      "disponibles": "778",
-      "porcentaje": "38.7 %"
+      "ocupadas": "498",
+      "disponibles": "772",
+      "porcentaje": "39.2 %"
     }
   ]
 }

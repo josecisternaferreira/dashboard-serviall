@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 09:01",
+  "timestamp": "30/12/2026 10:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "0",
+      "valor": "4",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "0",
+      "valor": "5",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "0",
+      "valor": "6",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -118,6 +118,10 @@
     {
       "label": "29-12",
       "valor": 190.0
+    },
+    {
+      "label": "30-12",
+      "valor": 4.0
     }
   ],
   "cumplimiento": [
@@ -217,7 +221,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3398.0
+      "valor": 3402.0
     }
   ],
   "promedio_ruta": [
@@ -321,7 +325,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1263.0
+      "valor": 1264.0
     }
   ],
   "fillrate_mensual": [
@@ -412,9 +416,9 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "120",
-      "unidades": "15451",
-      "ordenes": "49"
+      "tareas": "124",
+      "unidades": "15759",
+      "ordenes": "50"
     },
     {
       "region": "BODEGA SANTIAGO",

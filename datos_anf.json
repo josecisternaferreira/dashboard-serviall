@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 14:16",
+  "timestamp": "30/12/2026 14:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "46",
+      "valor": "53",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "64",
+      "valor": "74",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "label": "30-12",
-      "valor": 46.0
+      "valor": 53.0
     }
   ],
   "cumplimiento": [
@@ -225,7 +225,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2363.0
+      "valor": 2370.0
     }
   ],
   "promedio_ruta": [
@@ -255,7 +255,7 @@
     },
     {
       "label": "SQM_MRP",
-      "valor": 76.0
+      "valor": 77.0
     },
     {
       "label": "AGUNSA",
@@ -383,8 +383,8 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "707",
-      "porcentaje": "10.4 %"
+      "total": "714",
+      "porcentaje": "10.5 %"
     },
     {
       "operador": "LUIS ARDILES",
@@ -400,6 +400,13 @@
   "semana_actual": [
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "OROJAS",
+      "tareas": "67",
+      "unidades": "2262",
+      "ordenes": "19"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "LCARRIZO",
       "tareas": "66",
       "unidades": "9573",
@@ -411,13 +418,6 @@
       "tareas": "64",
       "unidades": "22624",
       "ordenes": "13"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "OROJAS",
-      "tareas": "60",
-      "unidades": "1538",
-      "ordenes": "16"
     },
     {
       "region": "BODEGA ANTOFAGASTA",

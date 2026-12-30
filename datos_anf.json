@@ -1,5 +1,5 @@
 {
-  "timestamp": "30/12/2026 17:16",
+  "timestamp": "30/12/2026 17:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "89",
+      "valor": "95",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "19",
+      "valor": "23",
       "subtitulo": "LINEAS ALMACENADAS HOY - LA NEGRA"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "label": "30-12",
-      "valor": 89.0
+      "valor": 95.0
     }
   ],
   "cumplimiento": [
@@ -225,13 +225,13 @@
     },
     {
       "label": "DIC",
-      "valor": 2406.0
+      "valor": 2412.0
     }
   ],
   "promedio_ruta": [
     {
       "label": "REPO.CONTRATOS",
-      "valor": 1060.0
+      "valor": 1061.0
     },
     {
       "label": "DESPACHO-CLIENTE",
@@ -393,8 +393,8 @@
     },
     {
       "operador": "YEIMY RINCON",
-      "total": "673",
-      "porcentaje": "9.8 %"
+      "total": "679",
+      "porcentaje": "9.9 %"
     }
   ],
   "semana_actual": [
@@ -442,17 +442,17 @@
     },
     {
       "region": "BODEGA ANTOFAGASTA",
+      "usuario": "YRINCON",
+      "tareas": "22",
+      "unidades": "4183",
+      "ordenes": "13"
+    },
+    {
+      "region": "BODEGA ANTOFAGASTA",
       "usuario": "JRODO",
       "tareas": "21",
       "unidades": "2175",
       "ordenes": "1"
-    },
-    {
-      "region": "BODEGA ANTOFAGASTA",
-      "usuario": "YRINCON",
-      "tareas": "16",
-      "unidades": "2983",
-      "ordenes": "12"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -522,9 +522,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "200",
-      "disponibles": "209",
-      "porcentaje": "48.9 %"
+      "ocupadas": "198",
+      "disponibles": "211",
+      "porcentaje": "48.4 %"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "31/12/2026 09:45",
+  "timestamp": "31/12/2026 10:15",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,12 +8,12 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "11",
+      "valor": "17",
       "subtitulo": "TAREAS REALIZADAS HOY - LA NEGRA"
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "93.9 %",
+      "valor": "93.4 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA LA NEGRA"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "33",
+      "valor": "34",
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
@@ -129,7 +129,7 @@
     },
     {
       "label": "31-12",
-      "valor": 11.0
+      "valor": 17.0
     }
   ],
   "cumplimiento": [
@@ -179,7 +179,7 @@
     },
     {
       "label": "DIC",
-      "valor": 93.9
+      "valor": 93.4
     }
   ],
   "picking_mensual": [
@@ -229,7 +229,7 @@
     },
     {
       "label": "DIC",
-      "valor": 2423.0
+      "valor": 2429.0
     }
   ],
   "promedio_ruta": [
@@ -321,7 +321,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1594.0
+      "valor": 1596.0
     }
   ],
   "fillrate_mensual": [
@@ -387,8 +387,8 @@
     },
     {
       "operador": "OSCAR ROJAS",
-      "total": "735",
-      "porcentaje": "10.7 %"
+      "total": "741",
+      "porcentaje": "10.8 %"
     },
     {
       "operador": "LUIS ARDILES",
@@ -405,9 +405,9 @@
     {
       "region": "BODEGA ANTOFAGASTA",
       "usuario": "OROJAS",
-      "tareas": "88",
-      "unidades": "2761",
-      "ordenes": "25"
+      "tareas": "94",
+      "unidades": "2907",
+      "ordenes": "26"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -490,9 +490,9 @@
       "area": "Z-MULTI",
       "tipo": "ACTIVO",
       "total": "1339",
-      "ocupadas": "1070",
-      "disponibles": "269",
-      "porcentaje": "79.9 %"
+      "ocupadas": "1072",
+      "disponibles": "267",
+      "porcentaje": "80.1 %"
     },
     {
       "region": "BODEGA ANTOFAGASTA",
@@ -526,9 +526,9 @@
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "409",
-      "ocupadas": "197",
-      "disponibles": "212",
-      "porcentaje": "48.2 %"
+      "ocupadas": "195",
+      "disponibles": "214",
+      "porcentaje": "47.7 %"
     }
   ]
 }

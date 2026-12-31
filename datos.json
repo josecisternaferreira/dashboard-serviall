@@ -1,5 +1,5 @@
 {
-  "timestamp": "31/12/2026 10:31",
+  "timestamp": "31/12/2026 11:01",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -8,7 +8,7 @@
     },
     {
       "titulo": "TOTAL_TAREAS_TERMINADAS_HOY",
-      "valor": "30",
+      "valor": "44",
       "subtitulo": "TAREAS REALIZADAS HOY - SANTIAGO"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
-      "valor": "5",
+      "valor": "6",
       "subtitulo": "LINEAS ALMACENADAS HOY - SANTIAGO"
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "titulo": "LINEAS_EMBALADAS_HOY",
-      "valor": "28",
+      "valor": "44",
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
@@ -125,7 +125,7 @@
     },
     {
       "label": "31-12",
-      "valor": 30.0
+      "valor": 44.0
     }
   ],
   "cumplimiento": [
@@ -175,7 +175,7 @@
     },
     {
       "label": "DIC",
-      "valor": 83.4
+      "valor": 83.5
     }
   ],
   "picking_mensual": [
@@ -225,7 +225,7 @@
     },
     {
       "label": "DIC",
-      "valor": 3563.0
+      "valor": 3577.0
     }
   ],
   "promedio_ruta": [
@@ -235,7 +235,7 @@
     },
     {
       "label": "SITRANS",
-      "valor": 432.0
+      "valor": 433.0
     },
     {
       "label": "AGUNSA",
@@ -329,7 +329,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1363.0
+      "valor": 1371.0
     }
   ],
   "fillrate_mensual": [
@@ -390,8 +390,8 @@
     },
     {
       "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1663",
-      "porcentaje": "16.0 %"
+      "total": "1669",
+      "porcentaje": "16.1 %"
     },
     {
       "operador": "DIEGO GANDO",
@@ -404,8 +404,8 @@
       "porcentaje": "14.9 %"
     },
     {
-      "operador": "FREYNER ESTUPIÑAN",
-      "total": "1287",
+      "operador": "LEONARDO SAEZ",
+      "total": "1291",
       "porcentaje": "12.4 %"
     }
   ],
@@ -413,16 +413,16 @@
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "JMELGAR",
-      "tareas": "364",
-      "unidades": "26961",
-      "ordenes": "130"
+      "tareas": "370",
+      "unidades": "27172",
+      "ordenes": "136"
     },
     {
       "region": "BODEGA SANTIAGO",
       "usuario": "LSAEZ",
-      "tareas": "182",
-      "unidades": "21318",
-      "ordenes": "83"
+      "tareas": "190",
+      "unidades": "21796",
+      "ordenes": "91"
     },
     {
       "region": "BODEGA SANTIAGO",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "31/12/2026 08:01",
+  "timestamp": "31/12/2026 09:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -13,7 +13,7 @@
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "85.2 %",
+      "valor": "84.8 %",
       "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
     },
     {
@@ -171,7 +171,7 @@
     },
     {
       "label": "DIC",
-      "valor": 85.2
+      "valor": 84.8
     }
   ],
   "picking_mensual": [
@@ -325,7 +325,7 @@
     },
     {
       "label": "DIC",
-      "valor": 1328.0
+      "valor": 1337.0
     }
   ],
   "fillrate_mensual": [
@@ -532,18 +532,18 @@
       "area": "Z-RACK",
       "tipo": "ACTIVO",
       "total": "460",
-      "ocupadas": "163",
-      "disponibles": "297",
-      "porcentaje": "35.4 %"
+      "ocupadas": "162",
+      "disponibles": "298",
+      "porcentaje": "35.2 %"
     },
     {
       "region": "BODEGA SANTIAGO",
       "area": "Z-RACK",
       "tipo": "RESERVA",
       "total": "1270",
-      "ocupadas": "527",
-      "disponibles": "743",
-      "porcentaje": "41.5 %"
+      "ocupadas": "526",
+      "disponibles": "744",
+      "porcentaje": "41.4 %"
     }
   ]
 }

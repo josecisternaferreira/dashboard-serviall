@@ -1,5 +1,5 @@
 {
-  "timestamp": "31/12/2026 20:30",
+  "timestamp": "31/12/2026 21:00",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -13,18 +13,18 @@
     },
     {
       "titulo": "CUMPLIMIENTO_ON_TIME_MES_ACTUAL",
-      "valor": "83.3 %",
-      "subtitulo": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO"
+      "valor": "CUMPLIMIENTO OPERACIONAL MES EN CURSO - BODEGA SANTIAGO",
+      "subtitulo": ""
     },
     {
       "titulo": "FILL_RATE_MES_ACTUAL",
-      "valor": "99.8 %",
-      "subtitulo": "FILLRATE MES ACTUAL - BODEGA SANTIAGO"
+      "valor": "FILLRATE MES ACTUAL - BODEGA SANTIAGO",
+      "subtitulo": ""
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
-      "valor": "2.6 días",
-      "subtitulo": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD SANTIAGO"
+      "valor": "PROMEDIO DÍAS ENTRE PICKEADO A DESPACHADO - CLD SANTIAGO",
+      "subtitulo": ""
     },
     {
       "titulo": "LINEAS_ALMACENADAS",
@@ -42,142 +42,8 @@
       "subtitulo": "LINEAS EMBALADAS HOY - SANTIAGO"
     }
   ],
-  "tareas_por_dia": [
-    {
-      "label": "01-12",
-      "valor": 170.0
-    },
-    {
-      "label": "02-12",
-      "valor": 195.0
-    },
-    {
-      "label": "03-12",
-      "valor": 116.0
-    },
-    {
-      "label": "04-12",
-      "valor": 152.0
-    },
-    {
-      "label": "05-12",
-      "valor": 76.0
-    },
-    {
-      "label": "07-12",
-      "valor": 68.0
-    },
-    {
-      "label": "09-12",
-      "valor": 263.0
-    },
-    {
-      "label": "10-12",
-      "valor": 197.0
-    },
-    {
-      "label": "11-12",
-      "valor": 31.0
-    },
-    {
-      "label": "14-12",
-      "valor": 233.0
-    },
-    {
-      "label": "15-12",
-      "valor": 279.0
-    },
-    {
-      "label": "16-12",
-      "valor": 259.0
-    },
-    {
-      "label": "17-12",
-      "valor": 107.0
-    },
-    {
-      "label": "21-12",
-      "valor": 346.0
-    },
-    {
-      "label": "22-12",
-      "valor": 48.0
-    },
-    {
-      "label": "23-12",
-      "valor": 217.0
-    },
-    {
-      "label": "24-12",
-      "valor": 43.0
-    },
-    {
-      "label": "28-12",
-      "valor": 398.0
-    },
-    {
-      "label": "29-12",
-      "valor": 190.0
-    },
-    {
-      "label": "30-12",
-      "valor": 135.0
-    },
-    {
-      "label": "31-12",
-      "valor": 78.0
-    }
-  ],
-  "cumplimiento": [
-    {
-      "label": "ENE",
-      "valor": 90.4
-    },
-    {
-      "label": "FEB",
-      "valor": 93.9
-    },
-    {
-      "label": "MAR",
-      "valor": 90.1
-    },
-    {
-      "label": "ABR",
-      "valor": 86.9
-    },
-    {
-      "label": "MAY",
-      "valor": 95.7
-    },
-    {
-      "label": "JUN",
-      "valor": 96.1
-    },
-    {
-      "label": "JUL",
-      "valor": 92.1
-    },
-    {
-      "label": "AGO",
-      "valor": 93.6
-    },
-    {
-      "label": "SEP",
-      "valor": 91.9
-    },
-    {
-      "label": "OCT",
-      "valor": 89.0
-    },
-    {
-      "label": "NOV",
-      "valor": 91.7
-    },
-    {
-      "label": "DIC",
-      "valor": 83.3
-    }
-  ],
+  "tareas_por_dia": [],
+  "cumplimiento": [],
   "picking_mensual": [
     {
       "label": "ENE",
@@ -332,81 +198,12 @@
       "valor": 1379.0
     }
   ],
-  "fillrate_mensual": [
-    {
-      "label": "ENE",
-      "valor": 100.0
-    },
-    {
-      "label": "FEB",
-      "valor": 100.0
-    },
-    {
-      "label": "MAR",
-      "valor": 100.0
-    },
-    {
-      "label": "ABR",
-      "valor": 100.0
-    },
-    {
-      "label": "MAY",
-      "valor": 100.0
-    },
-    {
-      "label": "JUN",
-      "valor": 100.0
-    },
-    {
-      "label": "JUL",
-      "valor": 100.0
-    },
-    {
-      "label": "AGO",
-      "valor": 100.0
-    },
-    {
-      "label": "SEP",
-      "valor": 100.0
-    },
-    {
-      "label": "OCT",
-      "valor": 99.9
-    },
-    {
-      "label": "NOV",
-      "valor": 100.0
-    },
-    {
-      "label": "DIC",
-      "valor": 99.8
-    }
-  ],
+  "fillrate_mensual": [],
   "top5_operadores": [
     {
-      "operador": "LUCIANO ALFARO",
-      "total": "1763",
-      "porcentaje": "16.9 %"
-    },
-    {
-      "operador": "JUAN DANIEL MELGAR SEGOVIA",
-      "total": "1680",
-      "porcentaje": "16.1 %"
-    },
-    {
-      "operador": "DIEGO GANDO",
-      "total": "1554",
-      "porcentaje": "14.9 %"
-    },
-    {
-      "operador": "CRISTHOFER CORTEZ",
-      "total": "1548",
-      "porcentaje": "14.9 %"
-    },
-    {
-      "operador": "LEONARDO SAEZ",
-      "total": "1309",
-      "porcentaje": "12.6 %"
+      "operador": "",
+      "total": "",
+      "porcentaje": ""
     }
   ],
   "semana_actual": [

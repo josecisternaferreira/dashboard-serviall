@@ -1,5 +1,5 @@
 {
-  "timestamp": "31/12/2026 20:45",
+  "timestamp": "31/12/2026 21:45",
   "kpis": [
     {
       "titulo": "TOTAL_ASN_HOY",
@@ -18,8 +18,8 @@
     },
     {
       "titulo": "FILL_RATE_MES_ACTUAL",
-      "valor": "99.4 %",
-      "subtitulo": "FILLRATE MES ACTUAL - BODEGA LA NEGRA"
+      "valor": "FILLRATE MES ACTUAL - BODEGA LA NEGRA",
+      "subtitulo": ""
     },
     {
       "titulo": "DIAS_PROMEDIO_PICKING_DESPACHO",
@@ -42,146 +42,8 @@
       "subtitulo": "LINEAS EMBALADAS HOY - LA NEGRA"
     }
   ],
-  "tareas_por_dia": [
-    {
-      "label": "01-12",
-      "valor": 51.0
-    },
-    {
-      "label": "02-12",
-      "valor": 91.0
-    },
-    {
-      "label": "03-12",
-      "valor": 65.0
-    },
-    {
-      "label": "07-12",
-      "valor": 193.0
-    },
-    {
-      "label": "08-12",
-      "valor": 24.0
-    },
-    {
-      "label": "09-12",
-      "valor": 93.0
-    },
-    {
-      "label": "10-12",
-      "valor": 74.0
-    },
-    {
-      "label": "11-12",
-      "valor": 56.0
-    },
-    {
-      "label": "14-12",
-      "valor": 271.0
-    },
-    {
-      "label": "15-12",
-      "valor": 158.0
-    },
-    {
-      "label": "16-12",
-      "valor": 110.0
-    },
-    {
-      "label": "17-12",
-      "valor": 173.0
-    },
-    {
-      "label": "18-12",
-      "valor": 46.0
-    },
-    {
-      "label": "21-12",
-      "valor": 161.0
-    },
-    {
-      "label": "22-12",
-      "valor": 233.0
-    },
-    {
-      "label": "23-12",
-      "valor": 132.0
-    },
-    {
-      "label": "24-12",
-      "valor": 39.0
-    },
-    {
-      "label": "26-12",
-      "valor": 59.0
-    },
-    {
-      "label": "28-12",
-      "valor": 89.0
-    },
-    {
-      "label": "29-12",
-      "valor": 197.0
-    },
-    {
-      "label": "30-12",
-      "valor": 95.0
-    },
-    {
-      "label": "31-12",
-      "valor": 48.0
-    }
-  ],
-  "cumplimiento": [
-    {
-      "label": "ENE",
-      "valor": 94.7
-    },
-    {
-      "label": "FEB",
-      "valor": 75.2
-    },
-    {
-      "label": "MAR",
-      "valor": 90.4
-    },
-    {
-      "label": "ABR",
-      "valor": 93.1
-    },
-    {
-      "label": "MAY",
-      "valor": 95.2
-    },
-    {
-      "label": "JUN",
-      "valor": 95.4
-    },
-    {
-      "label": "JUL",
-      "valor": 95.9
-    },
-    {
-      "label": "AGO",
-      "valor": 89.3
-    },
-    {
-      "label": "SEP",
-      "valor": 96.7
-    },
-    {
-      "label": "OCT",
-      "valor": 98.7
-    },
-    {
-      "label": "NOV",
-      "valor": 97.8
-    },
-    {
-      "label": "DIC",
-      "valor": 93.2
-    }
-  ],
+  "tareas_por_dia": [],
+  "cumplimiento": [],
   "picking_mensual": [
     {
       "label": "ENE",
@@ -324,81 +186,12 @@
       "valor": 1602.0
     }
   ],
-  "fillrate_mensual": [
-    {
-      "label": "ENE",
-      "valor": 99.6
-    },
-    {
-      "label": "FEB",
-      "valor": 99.3
-    },
-    {
-      "label": "MAR",
-      "valor": 99.0
-    },
-    {
-      "label": "ABR",
-      "valor": 99.9
-    },
-    {
-      "label": "MAY",
-      "valor": 99.8
-    },
-    {
-      "label": "JUN",
-      "valor": 99.9
-    },
-    {
-      "label": "JUL",
-      "valor": 99.8
-    },
-    {
-      "label": "AGO",
-      "valor": 99.9
-    },
-    {
-      "label": "SEP",
-      "valor": 99.7
-    },
-    {
-      "label": "OCT",
-      "valor": 99.7
-    },
-    {
-      "label": "NOV",
-      "valor": 100.0
-    },
-    {
-      "label": "DIC",
-      "valor": 99.4
-    }
-  ],
+  "fillrate_mensual": [],
   "top5_operadores": [
     {
-      "operador": "ZOAR CARVAJAL",
-      "total": "1558",
-      "porcentaje": "22.6 %"
-    },
-    {
-      "operador": "LESLIE CARRIZO",
-      "total": "1487",
-      "porcentaje": "21.5 %"
-    },
-    {
-      "operador": "OSCAR ROJAS",
-      "total": "766",
-      "porcentaje": "11.1 %"
-    },
-    {
-      "operador": "LUIS ARDILES",
-      "total": "707",
-      "porcentaje": "10.2 %"
-    },
-    {
-      "operador": "YEIMY RINCON",
-      "total": "680",
-      "porcentaje": "9.8 %"
+      "operador": "",
+      "total": "",
+      "porcentaje": ""
     }
   ],
   "semana_actual": [
